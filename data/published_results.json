@@ -5839,6 +5839,104 @@
           }
         ]
       }
+    },
+    "ienw|TZ202610-140|2026D61973": {
+      "sleutel": "ienw|TZ202610-140|2026D61973",
+      "eerste_signalering": "2026-11-30T12:44:34.266553+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02811",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Openbaar vervoer en taxi",
+      "activiteitdatum": "2026-10-15T10:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-140",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D61973",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "documentonderwerp": "Internationaal reizigersvervoer per spoor",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie geven over de gesprekken met de Koninklijke Marechaussee en het ministerie van Justitie en Veiligheid over de inzet van e-Gates bij de Eurostar op station Amsterdam Centraal."
+      ],
+      "ontbrekende_onderdelen": [
+        "Het informeren over de daadwerkelijk gemaakte afspraken in een voortgangsrapportage voor de kerst (het document vermeldt dat wordt gewerkt aan planvorming en voorbereidingen en dat de Kamer nader wordt geïnformeerd zodra begin volgend jaar de benodigde informatie beschikbaar is)."
+      ],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat OV en Taxi op 15 oktober jl. heb ik toegezegd de Kamer te informeren over afspraken gemaakt omtrent e-Gates bij de Eurostar op station Amsterdam Centraal.",
+        "Op dit moment wordt versneld gewerkt aan de planvorming waarin onder meer de planning, uitvoerbaarheid en financiering van de inzet van innovatieve grensinstrumenten, waaronder e-Gates nader worden uitgewerkt.",
+        "Zodra hierover begin volgend jaar de benodigde informatie beschikbaar is, zal ik de Kamer nader informeren."
+      ],
+      "motivering": "De staatssecretaris gaat in het document in op de toezegging rondom de e-Gates op Amsterdam Centraal en meldt dat zij in gesprek is met de Koninklijke Marechaussee en het ministerie van Justitie en Veiligheid. Hiermee is de toezegging deels aan de orde gesteld. Echter, de toezegging behelst het informeren over de gemaakte afspraken voor de kerst in een voortgangsrapportage. Het document stelt juist dat er op dit moment wordt gewerkt aan planvorming en dat de Kamer nader wordt geïnformeerd zodra begin volgend jaar de benodigde informatie beschikbaar is. De daadwerkelijke afspraken en definitieve informatie zijn dus nog niet geleverd, waardoor de toezegging niet zeker afgedaan is.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat OV en Taxi op 15 oktober jl. heb ik toegezegd de Kamer te informeren over afspraken gemaakt omtrent e-Gates bij de Eurostar op station Amsterdam Centraal.",
+            "geldig": true
+          },
+          {
+            "fragment": "Op dit moment wordt versneld gewerkt aan de planvorming waarin onder meer de planning, uitvoerbaarheid en financiering van de inzet van innovatieve grensinstrumenten, waaronder e-Gates nader worden uitgewerkt.",
+            "geldig": true
+          },
+          {
+            "fragment": "Zodra hierover begin volgend jaar de benodigde informatie beschikbaar is, zal ik de Kamer nader informeren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202610-023|2026D61975": {
+      "sleutel": "biza|TZ202610-023|2026D61975",
+      "eerste_signalering": "2026-11-30T12:46:42.164062+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A02603",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Burgerschap en participatieve democratie ",
+      "activiteitdatum": "2026-10-01T13:30:00+02:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202610-023",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D61975",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "documentonderwerp": "Verzoek voorlichting RvS passief kiesrecht",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De minister van BZK zal de Kamer informeren over het passief kiesrecht van vrouwen en daarbij de uitspraak van de Hoge Raad betrekken."
+      ],
+      "ontbrekende_onderdelen": [
+        "De Kamer wordt vóór het einde van 2026 nader geïnformeerd over de verdere uitwerking hiervan."
+      ],
+      "bewijsfragmenten": [
+        "Met deze brief reageer ik op de mogelijkheden die door mijn ambtsvoorganger zijn geschetst en licht ik toe hoe ik met dit vraagstuk zal omgaan."
+      ],
+      "motivering": "De minister informeert de Kamer in deze brief over het passief kiesrecht voor vrouwen en betrekt daarbij de uitspraak van de Hoge Raad. Echter wordt ten aanzien van de verdere uitwerking en te nemen maatregelen aangekondigd dat de Kamer pas wordt geïnformeerd nadat de Raad van State voorlichting heeft uitgebracht ('Nadat de voorlichting is uitgebracht zal ik uw Kamer informeren over de maatregelen die ik voornemens ben te nemen'). Daarmee is dit onderdeel nog niet afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief reageer ik op de mogelijkheden die door mijn ambtsvoorganger zijn geschetst en licht ik toe hoe ik met dit vraagstuk zal omgaan.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
