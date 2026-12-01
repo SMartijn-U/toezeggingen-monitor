@@ -5937,6 +5937,183 @@
           }
         ]
       }
+    },
+    "jenv|TZ202304-178|2026D62146": {
+      "sleutel": "jenv|TZ202304-178|2026D62146",
+      "eerste_signalering": "2026-12-01T04:52:16.439894+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2023A02954",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over het rapport van de Onderzoeksraad voor Veiligheid over de beveiliging rond en de moord op de broer, advocaat en vertrouwenspersoon van een kroongetuige (voortzetting)",
+      "activiteitdatum": "2023-04-20T17:20:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202304-178",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62146",
+      "documentsoort": "Memorie van toelichting",
+      "documentdatum": "2026-11-25T00:00:00+01:00",
+      "documentonderwerp": "Memorie van toelichting ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Stand van zaken over de verbetering van de kroongetuigenregeling naar de Kamer sturen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Dit wetsvoorstel strekt tot verbetering, waaronder verbreding voor een bepaalde categorie van getuigen, van de wettelijke regeling om toezeggingen te kunnen doen aan getuigen in strafzaken die tevens verdachte of veroordeelde zijn (kroongetuigenregeling)."
+      ],
+      "motivering": "Het document is de memorie van toelichting bij het wetsvoorstel tot verbetering van de kroongetuigenregeling, waarmee de stand van zaken en de uitvoering van de verbetervoorstellen formeel aan de Kamer worden gezonden.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Dit wetsvoorstel strekt tot verbetering, waaronder verbreding voor een bepaalde categorie van getuigen, van de wettelijke regeling om toezeggingen te kunnen doen aan getuigen in strafzaken die tevens verdachte of veroordeelde zijn (kroongetuigenregeling).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kgg|TZ202609-025|2026D62144": {
+      "sleutel": "kgg|TZ202609-025|2026D62144",
+      "eerste_signalering": "2026-12-01T04:52:35.328185+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2026A05607",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Circulaire economie (voortzetting, tweede termijn)",
+      "activiteitdatum": "2026-09-08T18:00:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202609-025",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62144",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "documentonderwerp": "Voortgang periodieke rapportage Circulaire Economie en toezegging budgetten en instrumenten",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de inzet of besluitvorming rond een IBO (Interdepartementaal Beleidsonderzoek)"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie specifiek rond Prinsjesdag geleverd"
+      ],
+      "bewijsfragmenten": [
+        "Inmiddels is besloten een Interdepartementaal Beleidsonderzoek (IBO) Circulaire Economie uit te voeren."
+      ],
+      "motivering": "Het document meldt dat er is besloten een IBO Circulaire Economie uit te voeren, maar dit wordt niet gekoppeld aan het moment rond Prinsjesdag en het betreft een aankondiging van verder onderzoek dat pas in juli 2027 wordt afgerond.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Inmiddels is besloten een Interdepartementaal Beleidsonderzoek (IBO) Circulaire Economie uit te voeren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202611-129|2026D62189": {
+      "sleutel": "vro|TZ202611-129|2026D62189",
+      "eerste_signalering": "2026-12-01T04:53:10.430964+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A07869",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Staat van de Volkshuisvesting",
+      "activiteitdatum": "2026-11-19T15:00:00+01:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202611-129",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62189",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "documentonderwerp": "Voortzetten en versterken: voortgang Nationaal Programma Leefbaarheid en Veiligheid (NPLV) zomer 2025 – najaar 2026 ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Voortgangsbrief NPLV",
+        "Aandacht voor vrije toewijzingsruimte"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief informeer ik uw Kamer op hoofdlijnen over de voortgang van het NPLV in de periode van de zomer 2025 tot het najaar 2026.",
+        "De motie van lid de Hoop c.s. voor het toewijzen van woningen aan mensen met een maatschappelijk beroep, de motie van lid Nobel c.s. over het inzetten op toevoegen van middenhuurwoningen bij herstructurering en nieuwbouw en de motie van de leden Grinwis en Steen over het benutten van de vrije toewijzingsruimte voor corporaties neem ik mee in deze gesprekken, zoals ook toegezegd aan uw Kamer."
+      ],
+      "motivering": "De minister heeft de voortgangsbrief NPLV uitgebracht en daarin expliciet aandacht besteed aan de vrije toewijzingsruimte voor corporaties in verband met de motie van de leden Grinwis en Steen, waarmee aan alle onderdelen van de toezegging is voldaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief informeer ik uw Kamer op hoofdlijnen over de voortgang van het NPLV in de periode van de zomer 2025 tot het najaar 2026.",
+            "geldig": true
+          },
+          {
+            "fragment": "De motie van lid de Hoop c.s. voor het toewijzen van woningen aan mensen met een maatschappelijk beroep, de motie van lid Nobel c.s. over het inzetten op toevoegen van middenhuurwoningen bij herstructurering en nieuwbouw en de motie van de leden Grinwis en Steen over het benutten van de vrije toewijzingsruimte voor corporaties neem ik mee in deze gesprekken, zoals ook toegezegd aan uw Kamer.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202609-079|2026D62173": {
+      "sleutel": "szw|TZ202609-079|2026D62173",
+      "eerste_signalering": "2026-12-01T04:53:28.446307+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2026A00998",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Pensioenonderwerpen",
+      "activiteitdatum": "2026-09-10T10:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202609-079",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62173",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "documentonderwerp": "Advies Regeringscommissaris Transitie Pensioenen over compensatie bij pensioentransitie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Advies vragen aan de regeringscommissaris aangaande het compensatiegat",
+        "Het gevraagde advies naar de Kamer sturen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hierbij bied ik u het Advies gemiste doorsneecompensatie van de regeringscommissaris transitie pensioenen aan (hierna: de regeringscommissaris)."
+      ],
+      "motivering": "De minister heeft het advies van de regeringscommissaris over de gemiste doorsneecompensatie (het compensatiegat) ontvangen en direct aan de Kamer aangeboden in deze brief, waarmee het advies is opgevraagd en toegezonden.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hierbij bied ik u het Advies gemiste doorsneecompensatie van de regeringscommissaris transitie pensioenen aan (hierna: de regeringscommissaris).",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

@@ -3814,6 +3814,97 @@
       "onderwerp": "Toezegging voortgang assetmanagement en inzicht materiele productie RWS",
       "commissie_slug": "ienw",
       "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D62146": {
+      "datum_verwerkt": "2026-12-01T04:52:16.439871+00:00",
+      "documentdatum": "2026-11-25T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting ",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "kgg|2026D62144": {
+      "datum_verwerkt": "2026-12-01T04:52:35.328168+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Voortgang periodieke rapportage Circulaire Economie en toezegging budgetten en instrumenten",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "lvvn|2026D62181": {
+      "datum_verwerkt": "2026-12-01T04:52:52.458094+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Reactie op de gewijzigde motie van het lid Beckerman over voorkomen dat de Waddenzee op de lijst van bedreigd werelderfgoed komt (t.v.v. 37020-XIV-76)",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "vro|2026D62189": {
+      "datum_verwerkt": "2026-12-01T04:53:10.430943+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Voortzetten en versterken: voortgang Nationaal Programma Leefbaarheid en Veiligheid (NPLV) zomer 2025 – najaar 2026 ",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "szw|2026D62173": {
+      "datum_verwerkt": "2026-12-01T04:53:28.446288+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Advies Regeringscommissaris Transitie Pensioenen over compensatie bij pensioentransitie",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "fin|2026D62062": {
+      "datum_verwerkt": "2026-12-01T04:53:46.361557+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Beantwoording vragen van de rapporteurs over de begroting Financiën en Nationale Schuld 2027 (Kamerstuk 37020-IX)",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "ienw|2026D62022": {
+      "datum_verwerkt": "2026-12-01T04:54:04.938909+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Gewijzigde appreciatie op de motie van het lid Boelsma-Hoekstra c.s. over een rijksstrategie voor regionale havens (Kamerstuk 37020-J-14)",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "lvvn|2026D62051": {
+      "datum_verwerkt": "2026-12-01T04:54:21.816845+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Appreciaties van moties ingediend tijdens het wetgevingsoverleg Water van 24 november 2026",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "vro|2026D62194": {
+      "datum_verwerkt": "2026-12-01T04:54:38.736585+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Standen van de uitvoering VRO 2025",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "szw|2026D62162": {
+      "datum_verwerkt": "2026-12-01T04:54:56.208824+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoeken commissie naar aanleiding van het begrotingsonderzoek naar de (ontwerp)begroting Sociale Zaken en Werkgelegenheid 2027",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "ienw|2026D62069": {
+      "datum_verwerkt": "2026-12-01T04:55:14.271671+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Kwartaalrapportage lopende EU-dossiers milieu en transport – derde kwartaal 2026",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "lvvn|2026D62116": {
+      "datum_verwerkt": "2026-12-01T04:55:30.921879+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over 'aantal levende dieren tussen ter destructie aangeboden kadavers daalt niet!'",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "ienw|2026D62051": {
+      "datum_verwerkt": "2026-12-01T04:55:49.485402+00:00",
+      "documentdatum": "2026-11-30T00:00:00+01:00",
+      "onderwerp": "Appreciaties van moties ingediend tijdens het wetgevingsoverleg Water van 24 november 2026",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
     }
   },
   "wacht_op_herhaling": {
