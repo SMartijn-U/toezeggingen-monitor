@@ -3905,6 +3905,13 @@
       "onderwerp": "Appreciaties van moties ingediend tijdens het wetgevingsoverleg Water van 24 november 2026",
       "commissie_slug": "ienw",
       "commissie_afkorting": "I&W"
+    },
+    "diza|2026D62233": {
+      "datum_verwerkt": "2026-12-01T09:42:29.948687+00:00",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "onderwerp": "Toestemming voor deelname aan technische briefing over strategie online kinderrechten op 3 december 2026",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
     }
   },
   "wacht_op_herhaling": {
@@ -3946,6 +3953,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "ienw"
+    "laatste_commissie_slug": "diza"
   }
 }
