@@ -6573,6 +6573,136 @@
           }
         ]
       }
+    },
+    "vro|TZ202611-130|2026D62758": {
+      "sleutel": "vro|TZ202611-130|2026D62758",
+      "eerste_signalering": "2026-12-02T16:35:59.503728+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A07869",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Staat van de Volkshuisvesting",
+      "activiteitdatum": "2026-11-19T15:00:00+01:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202611-130",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62758",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-02T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling van Volkshuisvesting en Ruimtelijke Ordening op 1 december 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In gesprek gaan met de minister van Werk en Participatie over een taaleis naar Vlaams model",
+        "Terugkomen in een brief voor de kerst"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ik ga hierover, zoals ik tijdens het Commissiedebat Staat van de Volkshuisvesting van 19 november 2026 aan u heb toegezegd, in gesprek met de minister van Werk en Participatie en ik kom hierop terug voor de kerst."
+      ],
+      "motivering": "De minister bevestigt in de brief expliciet dat zij in gesprek gaat met de minister van Werk en Participatie over de taaleis naar Vlaams model en dat zij hier voor de kerst op terugkomt, waarmee de toezegging is afgedaan in deze antwoordenbrief.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ik ga hierover, zoals ik tijdens het Commissiedebat Staat van de Volkshuisvesting van 19 november 2026 aan u heb toegezegd, in gesprek met de minister van Werk en Participatie en ik kom hierop terug voor de kerst.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202610-255|2026D62758": {
+      "sleutel": "vro|TZ202610-255|2026D62758",
+      "eerste_signalering": "2026-12-02T16:35:59.503749+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A01796",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Klimaatbeleid gebouwde omgeving",
+      "activiteitdatum": "2026-10-14T10:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202610-255",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62758",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-02T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling van Volkshuisvesting en Ruimtelijke Ordening op 1 december 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informeren van de Kamer voor het einde van het jaar over groen in en om de stad",
+        "Ingaan op de uitvoering van de motie-Kostić"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Binnenkort informeer ik u over de handreiking GIOS 2.0. Hiermee geef ik invulling aan de motie van lid Kostic (Tweede Kamer, vergaderjaar 2025-2026, Kamerstuk 32847, nr. 1459)."
+      ],
+      "motivering": "De minister geeft in het document expliciet aan dat zij invulling geeft aan de motie van lid Kostić en binnenkort informeert over de handreiking GIOS 2.0 ten aanzien van groen in en om de stad.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Binnenkort informeer ik u over de handreiking GIOS 2.0. Hiermee geef ik invulling aan de motie van lid Kostic (Tweede Kamer, vergaderjaar 2025-2026, Kamerstuk 32847, nr. 1459).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202605-016|2026D62460": {
+      "sleutel": "ienw|TZ202605-016|2026D62460",
+      "eerste_signalering": "2026-12-02T16:37:27.866358+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02581",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Luchtvaart",
+      "activiteitdatum": "2026-04-21T16:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-016",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62460",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Actieagenda publiek belang internationale verbondenheid: Connect NL",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over het gelijk speelveld ten aanzien van de vliegbelasting (vliegtaks) en het betrekken van Duits niveau"
+      ],
+      "ontbrekende_onderdelen": [
+        "Expliciet gesprek met collega's in België en de uitkomsten daarvan"
+      ],
+      "bewijsfragmenten": [
+        "Denk hierbij aan de verlaging van het hoogste tarief van de vliegbelasting naar Duits niveau die reeds in het Belastingplan 2027 is opgenomen."
+      ],
+      "motivering": "Het document gaat in op het gelijke speelveld en de vliegbelasting (verlaging naar Duits niveau), waarmee een deel van het onderwerp wordt geadresseerd, maar er wordt niets vermeld over een specifiek gesprek met de collega's in België.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Denk hierbij aan de verlaging van het hoogste tarief van de vliegbelasting naar Duits niveau die reeds in het Belastingplan 2027 is opgenomen.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
