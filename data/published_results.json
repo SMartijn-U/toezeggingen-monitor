@@ -6114,6 +6114,465 @@
           }
         ]
       }
+    },
+    "szw|TZ202610-002|2026D62481": {
+      "sleutel": "szw|TZ202610-002|2026D62481",
+      "eerste_signalering": "2026-12-02T12:40:54.571874+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2025A08402",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Uitvoering Sociale Zekerheid",
+      "activiteitdatum": "2026-09-23T10:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202610-002",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62481",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Dekkingsopties objectief partnerbegrip AOW ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "het sturen van een brief met dekkingsopties voor het objectieve partnerbegrip binnen het AOW-domein"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief doe ik uw Kamer een aantal dekkingsopties toekomen."
+      ],
+      "motivering": "De minister heeft in de brief dekkingsopties voor het objectieve partnerbegrip binnen het AOW-domein naar de Kamer gestuurd, waarmee hiermee volledig is voldaan aan de toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief doe ik uw Kamer een aantal dekkingsopties toekomen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "eu|TZ202302-004|2026D62615": {
+      "sleutel": "eu|TZ202302-004|2026D62615",
+      "eerste_signalering": "2026-12-02T12:41:12.453091+00:00",
+      "commissie_id": "c58607ca-914d-4c14-b911-76ee39ca3dda",
+      "commissie_afkorting": "EU",
+      "commissie_naam": "Vaste commissie voor Europese Zaken",
+      "commissie_slug": "eu",
+      "selectiereden": "EU is voortouwcommissie",
+      "activiteitnummer": "2022A10191",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Raad Algemene Zaken d.d. 6 februari 2023 / Rechtsstatelijke ontwikkelingen in de Europese Unie",
+      "activiteitdatum": "2023-02-01T10:00:00+01:00",
+      "activiteitvoortouw": "EU",
+      "toezeggingnummer": "TZ202302-004",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62615",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-02T00:00:00+01:00",
+      "documentonderwerp": "Voorlopige beoordeling RRF betaalverzoek Hongarije",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "het proactief informeren van de Kamer over uitbetalingen aan Hongarije gerelateerd aan de mijlpalen van het herstelplan"
+      ],
+      "ontbrekende_onderdelen": [
+        "het proactief informeren van de Kamer over uitbetalingen aan Polen gerelateerd aan de mijlpalen van het herstelplan",
+        "het specifiek informeren van de commissie Europese Zaken"
+      ],
+      "bewijsfragmenten": [
+        "Ook is op 1 februari 2023 toegezegd dat uw Kamer proactief wordt geïnformeerd over uitbetalingen aan Hongarije gerelateerd aan de mijlpalen van het herstelplan.",
+        "Bijgaand ontvangt u de voorlopige beoordeling van het betaalverzoek van Hongarije, die op 20 november jl. door de Commissie is gepubliceerd."
+      ],
+      "motivering": "De toezegging ziet op het proactief informeren van de commissie Europese Zaken over uitbetalingen aan zowel Polen als Hongarije gerelateerd aan de mijlpalen van het herstelplan. In het document wordt expliciet verwezen naar de toezegging van 1 februari 2023 en wordt de Kamer geïnformeerd over de voorlopige beoordeling van het betaalverzoek van Hongarije. Informatie over Polen ontbreekt echter in het document, waardoor de toezegging slechts deels is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ook is op 1 februari 2023 toegezegd dat uw Kamer proactief wordt geïnformeerd over uitbetalingen aan Hongarije gerelateerd aan de mijlpalen van het herstelplan.",
+            "geldig": true
+          },
+          {
+            "fragment": "Bijgaand ontvangt u de voorlopige beoordeling van het betaalverzoek van Hongarije, die op 20 november jl. door de Commissie is gepubliceerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202611-055|2026D62340": {
+      "sleutel": "jenv|TZ202611-055|2026D62340",
+      "eerste_signalering": "2026-12-02T12:42:29.091845+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A08070",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Voortzetting wetgevingsoverleg begrotingsonderdeel politie (artikel 31)",
+      "activiteitdatum": "2026-11-10T18:30:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202611-055",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62340",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief vuurwerk",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "brief over de jaarwisseling en vuurwerk",
+        "vragen over de educatieve maatregel"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief wordt u geïnformeerd over de implementatie van de Wet veilige jaarwisseling en de uitwerking van de gestelde voorwaarden bij de wet.",
+        "Met betrekking tot de verplichte educatieve maatregel bij geweld tegen politie, hulpverleners en andere personen met een publieke taak heeft de minister van Justitie en Veiligheid in de Kamerbrief van 30 juni in paragraaf 3.5, aangegeven dat hij van mening is dat “de huidige wetgeving verschillende mogelijkheden [biedt] voor het opleggen van educatieve maatregelen en gedragsinterventies”."
+      ],
+      "motivering": "De brief is een verzamelbrief over vuurwerk en de jaarwisseling, en in paragraaf 4.1 wordt specifiek ingegaan op de vragen rondom de educatieve maatregel bij geweld tegen hulpverleners.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief wordt u geïnformeerd over de implementatie van de Wet veilige jaarwisseling en de uitwerking van de gestelde voorwaarden bij de wet.",
+            "geldig": true
+          },
+          {
+            "fragment": "Met betrekking tot de verplichte educatieve maatregel bij geweld tegen politie, hulpverleners en andere personen met een publieke taak heeft de minister van Justitie en Veiligheid in de Kamerbrief van 30 juni in paragraaf 3.5, aangegeven dat hij van mening is dat “de huidige wetgeving verschillende mogelijkheden [biedt] voor het opleggen van educatieve maatregelen en gedragsinterventies”.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202504-071|2026D62340": {
+      "sleutel": "jenv|TZ202504-071|2026D62340",
+      "eerste_signalering": "2026-12-02T12:42:29.091863+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2025A01486",
+      "activiteitsoort": "Plenair debat (initiatiefwetgeving)",
+      "activiteitonderwerp": "Voorstel van wet van de leden Klaver en Ouwehand tot wijziging van de Wet milieubeheer en de Wet op de economische delicten in verband met de invoering van een vuurwerkverbod voor consumenten (Wet veilige jaarwisseling) (35386) re- en dupliek",
+      "activiteitdatum": "2025-04-03T18:30:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202504-071",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62340",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief vuurwerk",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "stand van zaken uitvoering motie over meldplicht voor mensen die zich schuldig hebben gemaakt aan jaarwisselingsgerelateerde strafbare feiten"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens dit debat is de motie van het lid Coenradie c.s. ingediend, waarin wordt verzocht om makkelijker en sneller gebruik te maken van een (digitale) meldplicht of huisarrest voor daders van geweld tegen hulpverleners.",
+        "Uit deze verkenning blijkt dat de inzet van de digitale meldplicht tijdens de komende jaarwisseling vanwege benodigde technische en organisatorische wijzigingen niet op een verantwoorde wijze kan worden gerealiseerd."
+      ],
+      "motivering": "In de brief wordt in paragraaf 4.2 uitgebreid gerapporteerd over de verkenning en de stand van zaken rondom de inzet van een (digitale) meldplicht of huisarrest tijdens de jaarwisseling naar aanleiding van de ingediende motie.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens dit debat is de motie van het lid Coenradie c.s. ingediend, waarin wordt verzocht om makkelijker en sneller gebruik te maken van een (digitale) meldplicht of huisarrest voor daders van geweld tegen hulpverleners.",
+            "geldig": true
+          },
+          {
+            "fragment": "Uit deze verkenning blijkt dat de inzet van de digitale meldplicht tijdens de komende jaarwisseling vanwege benodigde technische en organisatorische wijzigingen niet op een verantwoorde wijze kan worden gerealiseerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202501-127|2026D62340": {
+      "sleutel": "jenv|TZ202501-127|2026D62340",
+      "eerste_signalering": "2026-12-02T12:42:29.091877+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2025A00170",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over de ongeregeldheden tijdens de jaarwisseling ",
+      "activiteitdatum": "2025-01-28T16:30:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202501-127",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62340",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief vuurwerk",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "overzicht van de maatregelen die genomen worden naar aanleiding van de ongeregeldheden tijdens de jaarwisseling"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief wordt u geïnformeerd over de implementatie van de Wet veilige jaarwisseling en de uitwerking van de gestelde voorwaarden bij de wet.",
+        "De politie bereidt zich voor op grootschalige inzet tijdens de jaarwisseling."
+      ],
+      "motivering": "De brief geeft een brede en gedetailleerde weergave van alle voorbereidingen, handhavingsplannen en maatregelen die worden getroffen voor de komende jaarwisseling naar aanleiding van eerdere ongeregeldheden.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief wordt u geïnformeerd over de implementatie van de Wet veilige jaarwisseling en de uitwerking van de gestelde voorwaarden bij de wet.",
+            "geldig": true
+          },
+          {
+            "fragment": "De politie bereidt zich voor op grootschalige inzet tijdens de jaarwisseling.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202603-161|2026D62340": {
+      "sleutel": "jenv|TZ202603-161|2026D62340",
+      "eerste_signalering": "2026-12-02T12:42:29.091891+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A08075",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Politie",
+      "activiteitdatum": "2026-03-25T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202603-161",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62340",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief vuurwerk",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "herziening van de eenduidige landelijke afspraken (ELA)"
+      ],
+      "ontbrekende_onderdelen": [
+        "rapportage voor de zomer (deze brief is van december 2026)"
+      ],
+      "bewijsfragmenten": [
+        "In het afgelopen jaar zijn hier in algemene zin stappen in gezet. Zo zijn de Eenduidige Landelijke Afspraken (hierna: ELA) geëvalueerd en herzien."
+      ],
+      "motivering": "De brief meldt weliswaar dat de ELA zijn geëvalueerd en herzien, maar deze brief is pas van december 2026 en dient niet als de toegezegde brief vóór de zomer.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het afgelopen jaar zijn hier in algemene zin stappen in gezet. Zo zijn de Eenduidige Landelijke Afspraken (hierna: ELA) geëvalueerd en herzien.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202502-212|2026D62340": {
+      "sleutel": "jenv|TZ202502-212|2026D62340",
+      "eerste_signalering": "2026-12-02T12:42:29.091903+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2024A09213",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Brandweer en crisisbeheersing",
+      "activiteitdatum": "2025-02-19T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202502-212",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62340",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief vuurwerk",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "reactie op het aanvullend onderzoek naar de opslag van vuurwerk in woonwijken"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarbij kan ook, gegeven het uitgevoerde onderzoek, de optie op tafel komen te liggen om vuurwerkopslagen te weren uit woonwijken door middel van aanpassing van het Omgevingsplan.",
+        "De staatssecretaris van IenW heeft hen ook gevraagd om daarbij aan te geven welk type vuurwerk er ligt."
+      ],
+      "motivering": "De brief gaat in op de risico's van vuurwerkopslagen, het TNO-onderzoek, de rol van de ILT en de optie om vuurwerkopslagen te weren uit woonwijken middels aanpassing van het Omgevingsplan door gemeenten en provincies.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarbij kan ook, gegeven het uitgevoerde onderzoek, de optie op tafel komen te liggen om vuurwerkopslagen te weren uit woonwijken door middel van aanpassing van het Omgevingsplan.",
+            "geldig": true
+          },
+          {
+            "fragment": "De staatssecretaris van IenW heeft hen ook gevraagd om daarbij aan te geven welk type vuurwerk er ligt.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202603-058|2026D62340": {
+      "sleutel": "jenv|TZ202603-058|2026D62340",
+      "eerste_signalering": "2026-12-02T12:42:29.091916+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A01324",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "BOA - stelsel",
+      "activiteitdatum": "2026-03-12T14:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202603-058",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62340",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-01T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief vuurwerk",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "informatie over herziening eenduidige landelijke afspraken"
+      ],
+      "ontbrekende_onderdelen": [
+        "brief voor de zomer sturen (deze brief is van december)"
+      ],
+      "bewijsfragmenten": [
+        "Zo zijn de Eenduidige Landelijke Afspraken (hierna: ELA) geëvalueerd en herzien."
+      ],
+      "motivering": "De brief rapporteert over de herziening van de ELA, maar is gedateerd in december 2026 in plaats van vóór de zomer.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zo zijn de Eenduidige Landelijke Afspraken (hierna: ELA) geëvalueerd en herzien.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202601-081|2026D62736": {
+      "sleutel": "ocw|TZ202601-081|2026D62736",
+      "eerste_signalering": "2026-12-02T12:43:23.215694+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2025A07656",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "OCW-begroting, onderdeel Media ",
+      "activiteitdatum": "2026-01-26T15:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202601-081",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62736",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-02T00:00:00+01:00",
+      "documentonderwerp": "Appreciatie amendement van de leden Mohandis en Van der Maas over het schrappen van de eis van 50.000 leden voor individuele omroepen binnen een samenwerkingsomroep (Kamerstuk 36995-6)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "een toelichting op hoe het ledencriterium voor omroepen een plek vindt in de hervorming van het wetsvoorstel"
+      ],
+      "ontbrekende_onderdelen": [
+        "reactie op reeds bestaande verkenningen en onderzoeken",
+        "stand van zaken van aangenomen moties",
+        "brede verkenning naar het toezichtmodel",
+        "constructies rondom dubbele functies",
+        "afkoeltermijn voor bestuurders"
+      ],
+      "bewijsfragmenten": [
+        "Ik deel de wens van de indieners dat het, gelet op de voornemens voor de hervorming van de landelijke publieke omroep, onnodige tijd en middelen zou kosten om te voldoen aan de huidige ledeneis, terwijl die met het nieuwe bestel zal worden losgelaten."
+      ],
+      "motivering": "Het document gaat wel in op het ledencriterium in relatie tot de hervorming van het bestel, maar de overige vereiste onderdelen van de brede brief over de hervorming ontbreken.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ik deel de wens van de indieners dat het, gelet op de voornemens voor de hervorming van de landelijke publieke omroep, onnodige tijd en middelen zou kosten om te voldoen aan de huidige ledeneis, terwijl die met het nieuwe bestel zal worden losgelaten.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202610-223|2026D62690": {
+      "sleutel": "jenv|TZ202610-223|2026D62690",
+      "eerste_signalering": "2026-12-02T12:44:37.682463+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A02851",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Criminaliteitsbestrijding, ondermijning en georganiseerde criminaliteit",
+      "activiteitdatum": "2026-10-15T14:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202610-223",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62690",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-02T00:00:00+01:00",
+      "documentonderwerp": "WODC-rapport ‘Gegevensdeling (ex-)gedetineerden met lokale buitenlandse autoriteiten’",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "brief met beleidsmatige reactie en planning"
+      ],
+      "bewijsfragmenten": [
+        "In het eerste kwartaal van 2027 zal ik een brief aan uw Kamer versturen waarin ik een beleidsmatige reactie geef op het rapport."
+      ],
+      "motivering": "Het document kondigt aan dat in het eerste kwartaal van 2027 een brief met een beleidsmatige reactie zal worden verstuurd. De toezegging is hiermee nog niet afgedaan, maar het document kondigt de reactie wel aan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het eerste kwartaal van 2027 zal ik een brief aan uw Kamer versturen waarin ik een beleidsmatige reactie geef op het rapport.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
