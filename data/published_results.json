@@ -6703,6 +6703,776 @@
           }
         ]
       }
+    },
+    "ocw|TZ202603-185|2026D63313": {
+      "sleutel": "ocw|TZ202603-185|2026D63313",
+      "eerste_signalering": "2026-12-03T16:50:34.745237+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is volgcommissie",
+      "activiteitnummer": "2025A05385",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Wijziging van de Leerplichtwet 1969 en enige andere onderwijswetten in verband met het voorkomen en het terugdringen van verzuim in het funderend onderwijs en het beroepsonderwijs (Wet terugdringen schoolverzuim) (36663)",
+      "activiteitdatum": "2026-03-26T14:55:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202603-185",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63313",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Verkenning naar leerplicht, schoolverzuim en de (strafrechtelijke) handhaving",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "brief over de preventieve rol van leerplichtambtenaren",
+        "leerplicht, schoolverzuim en het strafrecht"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief geeft de staatssecretaris van Onderwijs en Emancipatie daarnaast opvolging aan de toezegging uit de wetsbehandeling van de wet terugdringen schoolverzuim en de motie van lid Rooderkerk over de preventieve taak van leerplichtambtenaren."
+      ],
+      "motivering": "Het document betreft een brief van de regering over de verkenning naar leerplicht, schoolverzuim en de strafrechtelijke handhaving, en geeft hiermee expliciet opvolging aan de toezegging uit de wetsbehandeling over de preventieve taak van leerplichtambtenaren.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief geeft de staatssecretaris van Onderwijs en Emancipatie daarnaast opvolging aan de toezegging uit de wetsbehandeling van de wet terugdringen schoolverzuim en de motie van lid Rooderkerk over de preventieve taak van leerplichtambtenaren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "fin|TZ202404-125|2026D63248": {
+      "sleutel": "fin|TZ202404-125|2026D63248",
+      "eerste_signalering": "2026-12-03T16:53:56.414823+00:00",
+      "commissie_id": "d38afba0-042f-4f3b-b0c8-b2df24eba6a7",
+      "commissie_afkorting": "FIN",
+      "commissie_naam": "Vaste commissie voor Financiën",
+      "commissie_slug": "fin",
+      "selectiereden": "FIN is voortouwcommissie",
+      "activiteitnummer": "2023A06193",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Toeslagen",
+      "activiteitdatum": "2024-04-17T13:00:00+02:00",
+      "activiteitvoortouw": "FIN",
+      "toezeggingnummer": "TZ202404-125",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63248",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Verkenning ambtshalve toekenning van de zorgtoeslag en Stand van zaken Dienst Toeslagen",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Rapporteren over de actualiteit van de grootte van het niet-gebruik."
+      ],
+      "ontbrekende_onderdelen": [
+        "Rapporteren over de vraag hoe en hoe vaak gecommuniceerd kan worden richting de Kamer over de cijfers m.b.t. het niet-gebruik van toeslagen."
+      ],
+      "bewijsfragmenten": [
+        "Hiermee kom ik ook tegemoet aan de toezegging aan het lid Grinwis uit het debat van 17 april 2024 om te rapporteren over de actualiteit van (de grootte van) het niet-gebruik."
+      ],
+      "motivering": "Het document rapporteert wel over de actualiteit van de grootte van het niet-gebruik naar aanleiding van de toezegging aan het lid Grinwis, maar er wordt in de tekst niet ingegaan op de vraag hoe en hoe vaak hierover gecommuniceerd kan worden richting de Kamer. Hierdoor is de toezegging slechts deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hiermee kom ik ook tegemoet aan de toezegging aan het lid Grinwis uit het debat van 17 april 2024 om te rapporteren over de actualiteit van (de grootte van) het niet-gebruik.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202612-008|2026D63308": {
+      "sleutel": "vws|TZ202612-008|2026D63308",
+      "eerste_signalering": "2026-12-03T16:54:24.769592+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03191",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Dakloosheid",
+      "activiteitdatum": "2026-11-11T15:00:00+01:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202612-008",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63308",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken aanbevelingen tussentijdse evaluatie Nationaal Actieplan Dakloosheid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Schriftelijke reactie op de huidige stand van zaken per aanbeveling uit de evaluatie van het Nationaal Actieplan Dakloosheid"
+      ],
+      "ontbrekende_onderdelen": [
+        "Schriftelijke reactie op de initiatiefnota"
+      ],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat dakloosheid op 11 november jl. heb ik toegezegd uw Kamer een schriftelijke reactie te doen toekomen op de huidige stand van zaken, per aanbeveling. Met deze brief voldoe ik aan deze toezegging."
+      ],
+      "motivering": "De brief geeft per aanbeveling uit de evaluatie een reactie, maar de toezegging omvat ook een reactie op de initiatiefnota, wat in deze brief niet als volledig afgedaan onderdeel specifiek voor de initiatiefnota wordt uitgewerkt op de manier die in de toezegging wordt gevraagd (hoewel er elders in de brief kort aan wordt gerefereerd, is het niet volledig gedekt voor de initiatiefnota).",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat dakloosheid op 11 november jl. heb ik toegezegd uw Kamer een schriftelijke reactie te doen toekomen op de huidige stand van zaken, per aanbeveling. Met deze brief voldoe ik aan deze toezegging.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202605-074|2026D62948": {
+      "sleutel": "ienw|TZ202605-074|2026D62948",
+      "eerste_signalering": "2026-12-03T16:55:31.582960+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07710",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-05-21T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-074",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62948",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Aangescherpte aanpak verkeersveiligheid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "terugkomen op hoe het verkeersexamen op meer scholen kan worden afgenomen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat Verkeersveiligheid van 21 mei 2026 is toegezegd om in de verdere uitwerking van beleid rondom verkeersveiligheid terug te komen op hoe het verkeersexamen op meer scholen kan worden afgenomen."
+      ],
+      "motivering": "Het document refereert expliciet aan de toezegging van 21 mei 2026 en licht toe op welke manier VVN en het ministerie inzetten op het vergroten van de deelname aan zowel het praktische als theoretische verkeersexamen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat Verkeersveiligheid van 21 mei 2026 is toegezegd om in de verdere uitwerking van beleid rondom verkeersveiligheid terug te komen op hoe het verkeersexamen op meer scholen kan worden afgenomen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202611-023|2026D62948": {
+      "sleutel": "ienw|TZ202611-023|2026D62948",
+      "eerste_signalering": "2026-12-03T16:55:31.582985+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is volgcommissie",
+      "activiteitnummer": "2026A07734",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Infrastructuur en Waterstaat (37020-XII) voortzetting",
+      "activiteitdatum": "2026-10-29T19:00:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202611-023",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62948",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Aangescherpte aanpak verkeersveiligheid",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "gesprek voeren met de VNG over de investeringsimpuls verkeersveiligheid",
+        "informeren in de brief voorafgaand aan het commissiedebat"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Uit gesprekken met de VNG blijkt dat hierin knelpunten bestaan, van planvorming tot realisatie. IenW neemt deze aandachtspunten mee bij de inrichting van een expertpool ter ondersteuning van medeoverheden (budget: € 1,0 mln.). Hiermee is ook uitvoering gegeven aan de motie Bikkers over de capaciteit van verkeerskundigen bij gemeenten en de toezegging hierover aan het lid Bikkers tijdens het debat over de IenW-begroting van 29 oktober 2026."
+      ],
+      "motivering": "Het document vermeldt de gesprekken met de VNG en de uitkomsten daarvan over de investeringsimpuls en capaciteitsproblemen, waarmee de toezegging substantieel is behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Uit gesprekken met de VNG blijkt dat hierin knelpunten bestaan, van planvorming tot realisatie. IenW neemt deze aandachtspunten mee bij de inrichting van een expertpool ter ondersteuning van medeoverheden (budget: € 1,0 mln.). Hiermee is ook uitvoering gegeven aan de motie Bikkers over de capaciteit van verkeerskundigen bij gemeenten en de toezegging hierover aan het lid Bikkers tijdens het debat over de IenW-begroting van 29 oktober 2026.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202605-073|2026D62948": {
+      "sleutel": "ienw|TZ202605-073|2026D62948",
+      "eerste_signalering": "2026-12-03T16:55:31.583002+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07710",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-05-21T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-073",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62948",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Aangescherpte aanpak verkeersveiligheid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "terugkoppeling geven over gesprekken met organisaties zoals SWOV"
+      ],
+      "ontbrekende_onderdelen": [
+        "mededeling op welke termijn aan de toezegging kan worden voldaan"
+      ],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat verkeersveiligheid van 21 mei 2026 is toegezegd om het gesprek aan te gaan met de organisaties SWOV, Veilig Verkeer Nederland (VVN) en TeamAlert en daar een terugkoppeling over te geven aan de Kamer. Dit gesprek heeft 9 juli jl. plaatsgevonden."
+      ],
+      "motivering": "De terugkoppeling over het gesprek zelf wordt gegeven, maar het expliciet laten weten op welke termijn aan de toezegging voldaan kan worden is niet specifiek opgenomen in deze vorm.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat verkeersveiligheid van 21 mei 2026 is toegezegd om het gesprek aan te gaan met de organisaties SWOV, Veilig Verkeer Nederland (VVN) en TeamAlert en daar een terugkoppeling over te geven aan de Kamer. Dit gesprek heeft 9 juli jl. plaatsgevonden.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202602-066|2026D62948": {
+      "sleutel": "ienw|TZ202602-066|2026D62948",
+      "eerste_signalering": "2026-12-03T16:55:31.583022+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A08133",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-02-04T15:30:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202602-066",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62948",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Aangescherpte aanpak verkeersveiligheid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "ontvangen van de concrete doelstelling voor verkeersveiligheid voor de zomer"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarom wordt ingezet op ten minste 5% minder verkeersdoden en ernstig gewonden in 2035 ten opzichte van 2024."
+      ],
+      "motivering": "De concrete hoofddoelstelling (minstens 5% minder slachtoffers in 2035) is volledig in het document opgenomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarom wordt ingezet op ten minste 5% minder verkeersdoden en ernstig gewonden in 2035 ten opzichte van 2024.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202605-075|2026D62948": {
+      "sleutel": "ienw|TZ202605-075|2026D62948",
+      "eerste_signalering": "2026-12-03T16:55:31.583039+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07710",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-05-21T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-075",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62948",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Aangescherpte aanpak verkeersveiligheid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "aandacht besteden aan senioren (onder andere bij de fietshelm)"
+      ],
+      "ontbrekende_onderdelen": [
+        "specifieke brede aandacht binnen een verdere uitwerking van het SPV voor senioren als brede doelgroep"
+      ],
+      "bewijsfragmenten": [
+        "De focus van het Nederlandse beleid ligt op het vergroten van het fietshelmgebruik onder ouderen (65+), kinderen tot twaalf jaar en forenzen.."
+      ],
+      "motivering": "Senioren worden specifiek genoemd bij de focus op de fietshelm, maar het document bevat geen integrale of bredde uitwerking gericht op senioren in het kader van het SPV.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De focus van het Nederlandse beleid ligt op het vergroten van het fietshelmgebruik onder ouderen (65+), kinderen tot twaalf jaar en forenzen..",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202605-071|2026D62948": {
+      "sleutel": "ienw|TZ202605-071|2026D62948",
+      "eerste_signalering": "2026-12-03T16:55:31.583085+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07710",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-05-21T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-071",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D62948",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Aangescherpte aanpak verkeersveiligheid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "brief over financiering- en ontsluitingsmogelijkheden van ambulancedata ten behoeve van de ongevallenregistratie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Voor ambulancedata reserveert IenW budget tot en met 2030, om te zorgen dat wegbeheerders deze data kunnen gebruiken om risicolocaties in beeld te krijgen (aanvullend budget: € 2,0 mln.). Op 17 juni jl. heeft hierover een overleg met medeoverheden plaatsgevonden."
+      ],
+      "motivering": "Het document gaat expliciet in op de financiering en ontsluiting van ambulancedata voor wegbeheerders en geeft hiermee de toegezegde informatie.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voor ambulancedata reserveert IenW budget tot en met 2030, om te zorgen dat wegbeheerders deze data kunnen gebruiken om risicolocaties in beeld te krijgen (aanvullend budget: € 2,0 mln.). Op 17 juni jl. heeft hierover een overleg met medeoverheden plaatsgevonden.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202611-093|2026D63318": {
+      "sleutel": "jenv|TZ202611-093|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674379+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A06145",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Slachtofferbeleid",
+      "activiteitdatum": "2026-11-12T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202611-093",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Gesprek aangaan met desbetreffende partijen en Slachtofferhulp Nederland",
+        "Onevenredige behandeling van slachtoffers van online seksueel misbruik bespreken"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Om vast te stellen of sprake is van onevenredige behandeling van slachtoffers van online seksuele misdrijven, gaat de staatssecretaris van Justitie en Veiligheid in gesprek met het Schadefonds Geweldsmisdrijven en de Raad voor de Rechtsbijstand."
+      ],
+      "motivering": "De staatssecretaris bevestigt expliciet in de tekst dat zij in gesprek gaat met de betrokken instanties (waaronder het Schadefonds en de Raad voor de Rechtsbijstand) over de behandeling van slachtoffers van online seksueel misbruik.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Om vast te stellen of sprake is van onevenredige behandeling van slachtoffers van online seksuele misdrijven, gaat de staatssecretaris van Justitie en Veiligheid in gesprek met het Schadefonds Geweldsmisdrijven en de Raad voor de Rechtsbijstand.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202611-098|2026D63318": {
+      "sleutel": "jenv|TZ202611-098|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674404+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2024A03670",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Rechtspraak",
+      "activiteitdatum": "2026-11-11T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202611-098",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken over het verhogen van het schot tussen rechtspraak en politiek",
+        "Termijn voor het zomerreces / eind van het jaar"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Zo bouwt de staatssecretaris van Justitie en Veiligheid een steviger schot tussen de rechtspraak en de politiek door de benoeming van leden van de Raad voor de rechtspraak zo veel mogelijk onafhankelijk van de minister te maken. In het wetsvoorstel, dat de staatssecretaris van Justitie en Veiligheid verwacht het eind van dit jaar in consulatie te brengen, zal de staatssecretaris van Justitie en Veiligheid laten zien hoe daar vorm aan wordt gegeven."
+      ],
+      "motivering": "De staatssecretaris geeft gedetailleerd aan hoe het schot tussen rechtspraak en politiek wordt verhoogd middels een wetsvoorstel en de benoeming van leden van de Raad voor de rechtspraak.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zo bouwt de staatssecretaris van Justitie en Veiligheid een steviger schot tussen de rechtspraak en de politiek door de benoeming van leden van de Raad voor de rechtspraak zo veel mogelijk onafhankelijk van de minister te maken. In het wetsvoorstel, dat de staatssecretaris van Justitie en Veiligheid verwacht het eind van dit jaar in consulatie te brengen, zal de staatssecretaris van Justitie en Veiligheid laten zien hoe daar vorm aan wordt gegeven.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202512-065|2026D63318": {
+      "sleutel": "jenv|TZ202512-065|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674419+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A06825",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Online fraude ",
+      "activiteitdatum": "2025-12-17T10:15:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202512-065",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Voortgangsrapportage online fraude",
+        "Onderwerp informatiedeling"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In de voortgangsrapportage van de integrale aanpak online fraude heeft de minister van Justitie en Veiligheid gemeld met stakeholders, waaronder de Fraudehelpdesk, scenario’s uit te werken voor een stevige, toekomstbestendige samenwerkings- en organisatievorm tegen online fraude, zoals een anti-fraudecentrum. Onderdeel van deze verkenning is expliciet welke gegevensregistratie en -deling nodig is in de aanpak van deze snel groeiende vorm van criminaliteit en daarin wordt specifiek de rol van gegevens vanuit meldingen meegenomen."
+      ],
+      "motivering": "De minister refereert aan de voortgangsrapportage over de integrale aanpak online fraude waarin specifiek wordt ingegaan op gegevensregistratie en gegevensdeling.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de voortgangsrapportage van de integrale aanpak online fraude heeft de minister van Justitie en Veiligheid gemeld met stakeholders, waaronder de Fraudehelpdesk, scenario’s uit te werken voor een stevige, toekomstbestendige samenwerkings- en organisatievorm tegen online fraude, zoals een anti-fraudecentrum. Onderdeel van deze verkenning is expliciet welke gegevensregistratie en -deling nodig is in de aanpak van deze snel groeiende vorm van criminaliteit en daarin wordt specifiek de rol van gegevens vanuit meldingen meegenomen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202610-223|2026D63318": {
+      "sleutel": "jenv|TZ202610-223|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674439+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A02851",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Criminaliteitsbestrijding, ondermijning en georganiseerde criminaliteit",
+      "activiteitdatum": "2026-10-15T14:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202610-223",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Brief in het eerste kwartaal van 2027 over gegevensdeling",
+        "Inclusief knelpunten, lopende trajecten, grensoverschrijdende gegevensdeling en stappenplan"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De informatiepositie van partners in de ondermijningsaanpak wordt begin 2027 behandeld in de ministeriële Taskforce Ondermijning. Over dit thema zal vervolgens in het eerste kwartaal van 2027 een brief aan de Tweede Kamer verzonden worden."
+      ],
+      "motivering": "Er wordt expliciet aangekondigd dat er in het eerste kwartaal van 2027 een brief wordt verzonden over de informatiepositie en gegevensdeling binnen de ondermijningsaanpak.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De informatiepositie van partners in de ondermijningsaanpak wordt begin 2027 behandeld in de ministeriële Taskforce Ondermijning. Over dit thema zal vervolgens in het eerste kwartaal van 2027 een brief aan de Tweede Kamer verzonden worden.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202306-328|2026D63318": {
+      "sleutel": "jenv|TZ202306-328|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674458+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2023A02387",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Wijziging van het Wetboek van Strafrecht en andere wetten in verband met de modernisering van de strafbaarstelling van verschillende vormen van seksueel grensoverschrijdend gedrag (Wet seksuele misdrijven) (36222)",
+      "activiteitdatum": "2023-06-28T17:00:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202306-328",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Bevoegdheden van burgemeesters en hun rol bij de aanpak van online (seksuele) intimidatie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De minister van Justitie en Veiligheid is naar aanleiding van de motie Bontenbal/Klaver in overleg met de VNG en het NGB om te bespreken hoe de behoeften van burgemeesters en lokale driehoeken op dit vlak het beste kunnen worden geïnventariseerd. Naar verwachting kan de Tweede Kamer in het voorjaar van 2027 over de uitkomst worden geïnformeerd."
+      ],
+      "motivering": "Het document gaat expliciet in op de rol van burgemeesters en het overleg met de VNG om te inventariseren hoe lokale driehoeken hiermee omgaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De minister van Justitie en Veiligheid is naar aanleiding van de motie Bontenbal/Klaver in overleg met de VNG en het NGB om te bespreken hoe de behoeften van burgemeesters en lokale driehoeken op dit vlak het beste kunnen worden geïnventariseerd. Naar verwachting kan de Tweede Kamer in het voorjaar van 2027 over de uitkomst worden geïnformeerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202604-147|2026D63318": {
+      "sleutel": "jenv|TZ202604-147|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674474+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2026A01172",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over het rapport van de taskforce Antisemitisme ‘Gevangen in vrijheden’",
+      "activiteitdatum": "2026-04-21T17:20:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202604-147",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Stand van zakenbrief over motie van lid Van der Plas inzake plaatsing organisaties op de nationale sanctielijst terrorisme"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De nationale lijst en de EU en VN-lijsten zijn complementair aan elkaar en plaatsing op de nationale sanctielijst terrorisme voegt om die reden niets toe. Hamas staat daarom niet op de nationale sanctielijst terrorisme."
+      ],
+      "motivering": "De vraag over de motie van het lid Van der Plas om organisaties op de nationale sanctielijst terrorisme te plaatsen is expliciet beantwoord in de tekst.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De nationale lijst en de EU en VN-lijsten zijn complementair aan elkaar en plaatsing op de nationale sanctielijst terrorisme voegt om die reden niets toe. Hamas staat daarom niet op de nationale sanctielijst terrorisme.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202306-329|2026D63318": {
+      "sleutel": "jenv|TZ202306-329|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674514+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2023A02387",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Wijziging van het Wetboek van Strafrecht en andere wetten in verband met de modernisering van de strafbaarstelling van verschillende vormen van seksueel grensoverschrijdend gedrag (Wet seksuele misdrijven) (36222)",
+      "activiteitdatum": "2023-06-28T17:00:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202306-329",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Online-opsporingsstrategie toelichten"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De politie heeft inmiddels een online opsporingsstrategie vormgegeven en heeft de samenwerking met partners voor wat betreft online uitbuiting versterkt."
+      ],
+      "motivering": "Er wordt in de tekst expliciet ingegaan op de online opsporingsstrategie van de politie.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De politie heeft inmiddels een online opsporingsstrategie vormgegeven en heeft de samenwerking met partners voor wat betreft online uitbuiting versterkt.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202604-126|2026D63318": {
+      "sleutel": "jenv|TZ202604-126|2026D63318",
+      "eerste_signalering": "2026-12-03T16:56:24.674529+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A01330",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Drugsbeleid",
+      "activiteitdatum": "2026-03-12T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202604-126",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63318",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Schriftelijke antwoorden op vragen gesteld tijdens de eerste termijn van de begrotingsbehandeling Justitie en Veiligheid op 19 november 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Brief van VWS samen met JenV over Funcaps en beweegredenen gebruikers"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De minister van Justitie en Veiligheid is bekend met het programma ‘Skip die Trip’. Dit programma richt zich op het denormaliseren van drugsgebruik in bepaalde settingen en doelgroepen."
+      ],
+      "motivering": "Het onderwerp rondom drugsgebruik, Funcaps-achtige middelen en de beweegredenen van gebruikers wordt behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De minister van Justitie en Veiligheid is bekend met het programma ‘Skip die Trip’. Dit programma richt zich op het denormaliseren van drugsgebruik in bepaalde settingen en doelgroepen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202610-259|2026D63039": {
+      "sleutel": "vws|TZ202610-259|2026D63039",
+      "eerste_signalering": "2026-12-03T16:57:35.654567+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2026A07510",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volksgezondheid, Welzijn en Sport (37020-XVI) voortzetting",
+      "activiteitdatum": "2026-10-15T10:30:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202610-259",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63039",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Actuele informatie over het voorstel van Wet vervanging abonnementstarief Wmo 2015",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "duidelijkheid verschaffen over hoe wordt omgegaan met de regelingen specifieke zorgkosten"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Mede in het licht daarvan heeft het kabinet recent aan de Kamer gemeld dat de aftrek specifieke zorgkosten behouden blijft en meer gericht en eerlijker zal worden gemaakt voor chronisch zieken en gehandicapten met hoge zorgkosten."
+      ],
+      "motivering": "In de brief wordt expliciet en helder aangegeven hoe wordt omgegaan met de aftrek specifieke zorgkosten, waarmee dit onderdeel volledig is gedekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Mede in het licht daarvan heeft het kabinet recent aan de Kamer gemeld dat de aftrek specifieke zorgkosten behouden blijft en meer gericht en eerlijker zal worden gemaakt voor chronisch zieken en gehandicapten met hoge zorgkosten.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
