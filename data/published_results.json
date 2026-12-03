@@ -7473,6 +7473,94 @@
           }
         ]
       }
+    },
+    "lvvn|TZ202607-047|2026D63259": {
+      "sleutel": "lvvn|TZ202607-047|2026D63259",
+      "eerste_signalering": "2026-12-03T20:51:48.984683+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is volgcommissie",
+      "activiteitnummer": "2026A02765",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over de Samenhangende aanpak landbouw, natuur en stikstof",
+      "activiteitdatum": "2026-07-01T13:31:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202607-047",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63259",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Geborgd natuurherstel en beheer",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over natuurbeheer en natuurherstel en de vormgeving hiervan."
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke bevestiging dat deze brief precies voor 1 januari 2027 wordt gestuurd in het kader van deze specifieke toezegging, en de volledige dekking van alle aspecten van de geborgde vormgeving."
+      ],
+      "bewijsfragmenten": [
+        "In deze brief wil ik u primair informeren over de voortgang op het gebied van natuurbeheer en –herstel van Natura 2000-gebieden en de afronding van het Natuurnetwerk Nederland (NNN)."
+      ],
+      "motivering": "De brief gaat in op de voortgang van natuurbeheer en natuurherstel, wat sterk aansluit bij het onderwerp van de toezegging, maar er is geen expliciete vermelding van de toezegging of de specifieke deadline van 1 januari 2027 als zijnde gehaald met deze brief.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief wil ik u primair informeren over de voortgang op het gebied van natuurbeheer en –herstel van Natura 2000-gebieden en de afronding van het Natuurnetwerk Nederland (NNN).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202602-004|2026D63161": {
+      "sleutel": "vws|TZ202602-004|2026D63161",
+      "eerste_signalering": "2026-12-03T20:55:09.384819+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2025A06680",
+      "activiteitsoort": "Plenair debat (tweeminutendebat)",
+      "activiteitonderwerp": "Tweeminutendebat Hulp- en geneesmiddelenbeleid (CD 1/10)",
+      "activiteitdatum": "2025-11-26T11:30:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202602-004",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63161",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-03T00:00:00+01:00",
+      "documentonderwerp": "Publicatie Europese Geneesmiddelenregelgeving",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de beschikbaarheid en leveringszekerheid van geneesmiddelen en geneesmiddelentekorten"
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke informatie over het centraal informatiepunt over geneesmiddelentekorten"
+      ],
+      "bewijsfragmenten": [
+        "Uiteraard werkt het kabinet daarnaast in den brede, ook nationaal, verder aan het verbeteren van de beschikbaarheid en leveringszekerheid van geneesmiddelen voor patiënten. De Kamer wordt daarover in het voorjaar van 2027 opnieuw geïnformeerd."
+      ],
+      "motivering": "Het document behandelt maatregelen rond de beschikbaarheid van geneesmiddelen en tekorten en kondigt een volgende brief in het voorjaar van 2027 aan, maar het specifieke 'centraal informatiepunt over geneesmiddelentekorten' wordt in deze tekst niet expliciet uitgewerkt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Uiteraard werkt het kabinet daarnaast in den brede, ook nationaal, verder aan het verbeteren van de beschikbaarheid en leveringszekerheid van geneesmiddelen voor patiënten. De Kamer wordt daarover in het voorjaar van 2027 opnieuw geïnformeerd.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
