@@ -7561,6 +7561,609 @@
           }
         ]
       }
+    },
+    "biza|TZ202603-153|2026D63676": {
+      "sleutel": "biza|TZ202603-153|2026D63676",
+      "eerste_signalering": "2026-12-04T22:08:42.960191+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A01879",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Regio's en grensoverschrijdende samenwerking",
+      "activiteitdatum": "2026-03-25T14:00:00+01:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202603-153",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63676",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Uitwerking Werkwijze Strategische Agenda's regio en rijk",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "informeren van de Kamer over de uitwerking van de strategische agenda’s voor de regio’s"
+      ],
+      "ontbrekende_onderdelen": [
+        "de brief vóór het zomerreces aan de Kamer sturen"
+      ],
+      "bewijsfragmenten": [
+        "Hiermee beschouw ik de toezegging, gedaan tijdens het commissiedebat Regio's en grensoverschrijdende samenwerking van 25 maart 2026, om uw Kamer te informeren over de uitwerking van de strategische agenda's voor deze regio's, als afgedaan."
+      ],
+      "motivering": "Het document licht de uitwerking van de strategische agenda's voor de regio's toe en verwijst expliciet naar de toezegging van 25 maart 2026. Echter is de brief niet vóór het zomerreces gestuurd (de datum van de brief is 4 december 2026), waardoor de termijnafspraak niet is nagekomen en de toezegging daarmee niet volledig als zeker afgedaan kan worden beschouwd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hiermee beschouw ik de toezegging, gedaan tijdens het commissiedebat Regio's en grensoverschrijdende samenwerking van 25 maart 2026, om uw Kamer te informeren over de uitwerking van de strategische agenda's voor deze regio's, als afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kgg|TZ202610-149|2026D63662": {
+      "sleutel": "kgg|TZ202610-149|2026D63662",
+      "eerste_signalering": "2026-12-04T22:09:43.106258+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2026A07200",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Energie voor huishoudens (voortzetting)",
+      "activiteitdatum": "2026-10-13T19:00:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202610-149",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63662",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Kabinetsreactie IBO nieuwe energie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Kabinetsreactie op het IBO"
+      ],
+      "ontbrekende_onderdelen": [
+        "Vragen vanuit de Kamer over het Waarborgfonds",
+        "Terugkoppeling over de gesprekken die zij met de sector heeft gevoerd"
+      ],
+      "bewijsfragmenten": [
+        "In de rest van deze brief volgt, mede namens de minister van Klimaat en Groene Groei, eerst een korte samenvatting van de analyse en aanbevelingen uit het IBO. Gevolgd door een kabinetsreactie."
+      ],
+      "motivering": "Het document bevat wel een kabinetsreactie op het IBO, maar er wordt niet ingegaan op het Waarborgfonds of een terugkoppeling over de gesprekken met de sector.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de rest van deze brief volgt, mede namens de minister van Klimaat en Groene Groei, eerst een korte samenvatting van de analyse en aanbevelingen uit het IBO. Gevolgd door een kabinetsreactie.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202501-093|2026D63592": {
+      "sleutel": "vws|TZ202501-093|2026D63592",
+      "eerste_signalering": "2026-12-04T22:12:05.322589+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2024A06540",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over het VN-verdrag voor de rechten van personen met een handicap ",
+      "activiteitdatum": "2024-12-10T16:15:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202501-093",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63592",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "stand-van-zakenbrief over de nationale strategie",
+        "voortgang van de werkagenda"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief ontvangt u de eerste voortgangsrapportage over de uitvoering van de maatregelen in de werkagenda vanaf de tweede helft van 2025 en 2026, zie bijlage 2.",
+        "De eerste monitorrapportage over de nationale strategie vindt u in bijlage 4 van deze brief.",
+        "Met deze brief is de volgende toezegging afgedaan: De staatssecretaris stuurt de Kamer in het laatste kwartaal van 2026 een stand-van-zakenbrief over de nationale strategie en de voortgang van de werkagenda en uitvoering daarvan."
+      ],
+      "motivering": "De brief bevat de voortgangsrapportage van de werkagenda en de eerste monitorrapportage over de nationale strategie. Het document stelt expliciet dat de toezegging met deze brief is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief ontvangt u de eerste voortgangsrapportage over de uitvoering van de maatregelen in de werkagenda vanaf de tweede helft van 2025 en 2026, zie bijlage 2.",
+            "geldig": true
+          },
+          {
+            "fragment": "De eerste monitorrapportage over de nationale strategie vindt u in bijlage 4 van deze brief.",
+            "geldig": true
+          },
+          {
+            "fragment": "Met deze brief is de volgende toezegging afgedaan: De staatssecretaris stuurt de Kamer in het laatste kwartaal van 2026 een stand-van-zakenbrief over de nationale strategie en de voortgang van de werkagenda en uitvoering daarvan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202607-154|2026D63592": {
+      "sleutel": "vws|TZ202607-154|2026D63592",
+      "eerste_signalering": "2026-12-04T22:12:05.322603+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03129",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Initiatiefnota van het lid Westerveld: ons land is beperkt ",
+      "activiteitdatum": "2026-06-22T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202607-154",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63592",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "geborgaande aandacht voor kwetsbaarheid van mensen met een LVB in de uitvoering"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze maatregelen is geborgd dat in de uitvoering blijvend aandacht is voor de specifieke kwetsbaarheden van mensen met een LVB. De toezegging is hiermee afgedaan."
+      ],
+      "motivering": "Het document geeft aan hoe de aandacht voor mensen met een LVB is geborgd via diverse trajecten en kennisverspreiding, en stelt expliciet dat de toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze maatregelen is geborgd dat in de uitvoering blijvend aandacht is voor de specifieke kwetsbaarheden van mensen met een LVB. De toezegging is hiermee afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202509-040|2026D63592": {
+      "sleutel": "vws|TZ202509-040|2026D63592",
+      "eerste_signalering": "2026-12-04T22:12:05.322613+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2025A04615",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over het VN-verdrag voor de rechten van personen met een handicap ",
+      "activiteitdatum": "2025-09-09T17:40:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202509-040",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63592",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "informatie over rijksbrede afspraken over samenwerken met en vergoeden van ervaringsdeskundigen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Er is een handreiking gemaakt over het inzetten en vergoeden van ervaringsdeskundigen voor beleidsmedewerkers binnen de Rijksoverheid.",
+        "Hiermee geef ik invulling aan deze motie en de toezegging om uw Kamer in deze voortgangsrapportage te informeren over het maken van Rijksbrede afspraken over het samenwerken met en het vergoeden van ervaringsdeskundigen."
+      ],
+      "motivering": "Het document meldt de totstandkoming van de handreiking en geeft aan dat hiermee invulling is gegeven aan de toezegging om de Kamer hierover te informeren.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Er is een handreiking gemaakt over het inzetten en vergoeden van ervaringsdeskundigen voor beleidsmedewerkers binnen de Rijksoverheid.",
+            "geldig": true
+          },
+          {
+            "fragment": "Hiermee geef ik invulling aan deze motie en de toezegging om uw Kamer in deze voortgangsrapportage te informeren over het maken van Rijksbrede afspraken over het samenwerken met en het vergoeden van ervaringsdeskundigen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202509-049|2026D63592": {
+      "sleutel": "vws|TZ202509-049|2026D63592",
+      "eerste_signalering": "2026-12-04T22:12:05.322623+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2025A04615",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over het VN-verdrag voor de rechten van personen met een handicap ",
+      "activiteitdatum": "2025-09-09T17:40:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202509-049",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63592",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "actueel overzicht van bepalingen uit het VN-handicapverdrag met rechtstreekse werking"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Naar aanleiding van de motie heeft opnieuw een analyse plaatsgevonden van de bepalingen van het verdrag. Uit deze analyse komt naar voren dat in aanvulling op wat al in de memorie van toelichting is gemeld en de rechter reeds heeft vastgesteld, er bepalingen zijn die naar de inschatting van de regering mogelijk een ieder verbindend zijn.",
+        "Voor het toetsingskader en de analyse verwijs ik u naar bijlage 5."
+      ],
+      "motivering": "Er is een nieuwe analyse uitgevoerd en opgenomen in bijlage 5, conform de motie en toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Naar aanleiding van de motie heeft opnieuw een analyse plaatsgevonden van de bepalingen van het verdrag. Uit deze analyse komt naar voren dat in aanvulling op wat al in de memorie van toelichting is gemeld en de rechter reeds heeft vastgesteld, er bepalingen zijn die naar de inschatting van de regering mogelijk een ieder verbindend zijn.",
+            "geldig": true
+          },
+          {
+            "fragment": "Voor het toetsingskader en de analyse verwijs ik u naar bijlage 5.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202607-156|2026D63592": {
+      "sleutel": "vws|TZ202607-156|2026D63592",
+      "eerste_signalering": "2026-12-04T22:12:05.322629+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03129",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Initiatiefnota van het lid Westerveld: ons land is beperkt ",
+      "activiteitdatum": "2026-06-22T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202607-156",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63592",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "stand van zaken indicatiestelling hulpmiddelen"
+      ],
+      "ontbrekende_onderdelen": [
+        "concreet plan voor vereenvoudiging"
+      ],
+      "bewijsfragmenten": [
+        "De signalen over problemen met indicatiestelling van hulpmiddelen worden niet systematisch bijgehouden. Ik neem deze signalen serieus en gebruik de signalen om met de belangenorganisaties en de VNG in overleg te gaan over hoe het beter kan.",
+        "In deze pilot wordt een nieuw format functioneel advies in de praktijk bij gemeenten getest met als doel om te kijken of dit format leidt tot verbetering van de hulpmiddelendienstverlening."
+      ],
+      "motivering": "De brief geeft een stand van zaken over de signalen en een lopende pilot, maar presenteert nog geen vereenvoudiging van het proces als definitief resultaat.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De signalen over problemen met indicatiestelling van hulpmiddelen worden niet systematisch bijgehouden. Ik neem deze signalen serieus en gebruik de signalen om met de belangenorganisaties en de VNG in overleg te gaan over hoe het beter kan.",
+            "geldig": true
+          },
+          {
+            "fragment": "In deze pilot wordt een nieuw format functioneel advies in de praktijk bij gemeenten getest met als doel om te kijken of dit format leidt tot verbetering van de hulpmiddelendienstverlening.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202607-152|2026D63592": {
+      "sleutel": "vws|TZ202607-152|2026D63592",
+      "eerste_signalering": "2026-12-04T22:12:05.322635+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03129",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Initiatiefnota van het lid Westerveld: ons land is beperkt ",
+      "activiteitdatum": "2026-06-22T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202607-152",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63592",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "inzichtelijk maken welke nieuwe budgetten zijn toegekend"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Voor 2027 betreft dit een bedrag van € 145 miljoen. In 2025 is in totaal € 920,5 miljoen beschikbaar gemaakt voor de werkagenda in de periode 2025-2030",
+        "Hiermee geef ik invulling aan de toezegging aan het lid Dobbe dat het financiële kader in stand blijft en verder is aangevuld."
+      ],
+      "motivering": "De brief bevat inzicht in de financiële middelen en de aanvullingen daarop, inclusief een expliciete verwijzing naar de toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voor 2027 betreft dit een bedrag van € 145 miljoen. In 2025 is in totaal € 920,5 miljoen beschikbaar gemaakt voor de werkagenda in de periode 2025-2030",
+            "geldig": true
+          },
+          {
+            "fragment": "Hiermee geef ik invulling aan de toezegging aan het lid Dobbe dat het financiële kader in stand blijft en verder is aangevuld.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202302-032|2026D63592": {
+      "sleutel": "vws|TZ202302-032|2026D63592",
+      "eerste_signalering": "2026-12-04T22:12:05.322641+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2022A06992",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over de implementatie van het VN-verdrag voor de rechten van mensen met een beperking",
+      "activiteitdatum": "2022-12-22T14:15:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202302-032",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63592",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "CBS-gegevens over sociaal-economische situatie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In de monitor wordt ook de financiële positie en het gestandaardiseerd huishoudinkomen van mensen met een beperking weergegeven.",
+        "Met de opname van deze indicator in de monitor wordt voldaan aan de toezegging van de voormalig staatssecretaris van Langdurige en Maatschappelijke zorg Vicky Maeijer om te onderzoeken of de financiële positie en het besteedbaar inkomen van mensen met een beperking gemonitord wordt."
+      ],
+      "motivering": "Het document bevat de gevraagde monitoringsgegevens en refereert expliciet aan de toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de monitor wordt ook de financiële positie en het gestandaardiseerd huishoudinkomen van mensen met een beperking weergegeven.",
+            "geldig": true
+          },
+          {
+            "fragment": "Met de opname van deze indicator in de monitor wordt voldaan aan de toezegging van de voormalig staatssecretaris van Langdurige en Maatschappelijke zorg Vicky Maeijer om te onderzoeken of de financiële positie en het besteedbaar inkomen van mensen met een beperking gemonitord wordt.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kr|TZ202610-110|2026D63586": {
+      "sleutel": "kr|TZ202610-110|2026D63586",
+      "eerste_signalering": "2026-12-04T22:12:40.909660+00:00",
+      "commissie_id": "af1f56ee-1f1f-4bed-b0ab-31097ecdddef",
+      "commissie_afkorting": "KR",
+      "commissie_naam": "Vaste commissie voor Koninkrijksrelaties",
+      "commissie_slug": "kr",
+      "selectiereden": "KR is volgcommissie",
+      "activiteitnummer": "2026A07312",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Koninkrijksrelaties (37020-IV) (voortzetting)",
+      "activiteitdatum": "2026-10-08T16:30:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202610-110",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63586",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Voortgang samenwerking met Aruba, Curaçao en Sint Maarten op Landspakketten",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken over de uitkomsten van de gesprekken over de landspakketten en de verlenging van de samenwerking."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief wil ik u graag informeren over de voortgang van de hervormingen, en over de laatste ontwikkelingen met betrekking tot de verlenging van de samenwerking."
+      ],
+      "motivering": "De brief informeert de Kamer uitgebreid over de voortgang van de hervormingen uit de landspakketten en de verlenging van de Onderlinge Regeling Samenwerking bij Hervormingen, inclusief de ondertekening hiervan met Sint Maarten.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief wil ik u graag informeren over de voortgang van de hervormingen, en over de laatste ontwikkelingen met betrekking tot de verlenging van de samenwerking.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202604-036|2026D63662": {
+      "sleutel": "vro|TZ202604-036|2026D63662",
+      "eerste_signalering": "2026-12-04T22:14:05.631623+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2025A03529",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Klimaatbeleid gebouwde omgeving",
+      "activiteitdatum": "2026-03-25T10:00:00+01:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202604-036",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63662",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Kabinetsreactie IBO nieuwe energie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Het Interdepartementaal Beleidsonderzoek (IBO) Energietransitie van de woningvoorraad richting 2050 (waarbij het document vermeldt: U heeft dit IBO op 16 november jl. ontvangen en in deze brief wordt een samenvatting en kabinetsreactie gegeven)."
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke aandacht voor de NPLV-gebieden als onderdeel van het IBO (het document vermeldt juist expliciet: \"In het IBO ligt de focus op bestaande koop- en huurwoningen. Het onderzoek richt zich op de warmtetransitie en koelvraag. Het lokaal opwekken van energie, duurzame mobiliteit en materiaal-gebonden emissies vallen buiten de scope, net als nieuwbouw en maatregel 29 van Nij Begun voor de provincie Groningen en enkele Noord-Drentse gemeenten.\")."
+      ],
+      "bewijsfragmenten": [
+        "Tegen deze achtergrond is een interdepartementaal beleidsonderzoek (hierna: IBO) uitgevoerd naar de energietransitie van de woningvoorraad richting 2050.",
+        "U heeft dit IBO op 16 november jl. ontvangen."
+      ],
+      "motivering": "Het IBO over de energietransitie van de woningvoorraad richting 2050 is toegezonden en behandeld in de brief. Echter, de toezegging vraagt specifiek om aandacht voor de NPLV-gebieden, terwijl het document expliciet vermeldt dat onderwerpen zoals maatregelen in de NPLV-gebieden buiten de scope van het IBO vallen. Daarmee is dit onderdeel niet geleverd, en is de toezegging slechts mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tegen deze achtergrond is een interdepartementaal beleidsonderzoek (hierna: IBO) uitgevoerd naar de energietransitie van de woningvoorraad richting 2050.",
+            "geldig": true
+          },
+          {
+            "fragment": "U heeft dit IBO op 16 november jl. ontvangen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202609-013|2026D63739": {
+      "sleutel": "lvvn|TZ202609-013|2026D63739",
+      "eerste_signalering": "2026-12-04T22:15:02.968155+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2026A05874",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Commissiedebat Ontwerp-Natuurplan ",
+      "activiteitdatum": "2026-09-03T11:15:00+02:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202609-013",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63739",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Uitkomsten van de 17e Conferentie van Partijen van het  VN-Biodiversiteitsverdrag ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een brief aan de Kamer in het najaar waarin wordt ingegaan op hervorming van schadelijke subsidies en fiscale prikkels"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hierbij informeer ik u, mede namens de Minister van Buitenlandse Handel en Ontwikkelingssamenwerking en de Staatssecretaris van Infrastructuur en Waterstaat, over de uitkomsten van de 17de Conferentie van Partijen (COP17) van het VN‑Biodiversiteitsverdrag (CBD)",
+        "Ik heb aangekondigd om in samenwerking met de private en financiële sector een nationaal transitieplan op te stellen voor de aanpak van financiële en fiscale prikkels die onbedoeld schade toebrengen aan de biodiversiteit."
+      ],
+      "motivering": "De brief informeert de Kamer over de uitkomsten van COP17 en gaat in op de hervorming van schadelijke financiële en fiscale prikkels (actiedoel 18), inclusief de aankondiging van een nationaal transitieplan in samenwerking met de private en financiële sector als opvolging van eerdere toezeggingen en de Rli-natuurverkenning.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hierbij informeer ik u, mede namens de Minister van Buitenlandse Handel en Ontwikkelingssamenwerking en de Staatssecretaris van Infrastructuur en Waterstaat, over de uitkomsten van de 17de Conferentie van Partijen (COP17) van het VN‑Biodiversiteitsverdrag (CBD)",
+            "geldig": true
+          },
+          {
+            "fragment": "Ik heb aangekondigd om in samenwerking met de private en financiële sector een nationaal transitieplan op te stellen voor de aanpak van financiële en fiscale prikkels die onbedoeld schade toebrengen aan de biodiversiteit.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202509-038|2026D63729": {
+      "sleutel": "ienw|TZ202509-038|2026D63729",
+      "eerste_signalering": "2026-12-04T22:15:23.145476+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A04795",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid (incl. CBR)",
+      "activiteitdatum": "2025-09-04T15:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202509-038",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63729",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Vervolg Aanpak Fatbikes",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De AMvB voor de helmplicht voor jongeren op een elektrische fiets is aan de Kamer aangeboden"
+      ],
+      "ontbrekende_onderdelen": [
+        "Expliciete vermelding of dit is gebeurd nadat het advies van de Raad van State is ontvangen"
+      ],
+      "bewijsfragmenten": [
+        "Deze regelgeving is medio november in het kader van de voorhangprocedure aan uw Kamer aangeboden."
+      ],
+      "motivering": "Het document vermeldt dat de regelgeving voor de helmplicht medio november in het kader van de voorhangprocedure aan de Kamer is aangeboden, waarmee de kern van de toezegging (het voorleggen) wordt geraakt. Er wordt echter niet expliciet benoemd of dit na ontvangst van het advies van de Raad van State is gedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Deze regelgeving is medio november in het kader van de voorhangprocedure aan uw Kamer aangeboden.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
