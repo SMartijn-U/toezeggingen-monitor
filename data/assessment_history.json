@@ -4717,6 +4717,69 @@
       "onderwerp": "Kabinetsappreciatie uitbreidingspakket 2026",
       "commissie_slug": "eu",
       "commissie_afkorting": "EU"
+    },
+    "vws|2026D63681": {
+      "datum_verwerkt": "2026-12-05T22:01:28.112824+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "NZa-advies opschaling van digitale en hybride zorg in de wijkverpleging, de verpleegzorg en de gehandicaptenzorg",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D63562": {
+      "datum_verwerkt": "2026-12-05T22:01:45.167404+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Toezending en beleidsreactie WODC scoping review over criminaliteitspreventie onder ondernemers",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ienw|2026D63751": {
+      "datum_verwerkt": "2026-12-05T22:02:03.850834+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op rapport Versnellingsnetwerk Weerbaarheid Fysieke Leefomgeving inzake PNT-weerbaarheid",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "eu|2026D63636": {
+      "datum_verwerkt": "2026-12-05T22:02:20.582323+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "EU-uitbreiding - sluiting hoofdstukken Montenegro en Albanië",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "vws|2026D63753": {
+      "datum_verwerkt": "2026-12-05T22:02:37.762833+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Appreciaties op de amendementen die na de plenaire behandeling van de VWS- begroting zijn ingediend",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D63555": {
+      "datum_verwerkt": "2026-12-05T22:02:58.572486+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Ruimte voor de Rivier 2.0 – aanwijzing globale locaties voor binnendijkse reserveringen",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "eu|2026D63620": {
+      "datum_verwerkt": "2026-12-05T22:03:15.616702+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Fiche: Verordening Europese Grens- en Kustwacht",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "vws|2026D63559": {
+      "datum_verwerkt": "2026-12-05T22:03:33.083291+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Nieuwe gegevens over donorconceptie in het (recente) verleden",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D63717": {
+      "datum_verwerkt": "2026-12-05T22:03:50.744483+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Klimaatzaak Bonaire",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
     }
   },
   "wacht_op_herhaling": {
@@ -4758,6 +4821,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "eu"
+    "laatste_commissie_slug": "ienw"
   }
 }

@@ -8253,6 +8253,94 @@
           }
         ]
       }
+    },
+    "vws|TZ202607-124|2026D63681": {
+      "sleutel": "vws|TZ202607-124|2026D63681",
+      "eerste_signalering": "2026-12-05T22:01:28.112850+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A00218",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Integraal Zorgakkoord (IZA) / Aanvullend Zorg- en Welzijnsakkoord (AZWA)",
+      "activiteitdatum": "2026-07-01T12:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202607-124",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63681",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "NZa-advies opschaling van digitale en hybride zorg in de wijkverpleging, de verpleegzorg en de gehandicaptenzorg",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Delen van het NZa-advies over de bekostiging van digitale en hybride zorg in de wijkverpleging, verpleegzorg en gehandicaptenzorg."
+      ],
+      "ontbrekende_onderdelen": [
+        "Het volledige onderzoek en de brede uitkomsten over verbeteringen in de bekostiging zoals toegezegd."
+      ],
+      "bewijsfragmenten": [
+        "Graag deelt het kabinet met u het advies dat de Nederlandse Zorgautoriteit (NZa) op 13 augustus 2026 heeft gepubliceerd naar aanleiding van het verzoek om de huidige wijze van bekostiging voor digitale en hybride zorg in de wijkverpleging (Zorgverzekeringswet, Zvw), de verpleegzorg en de gehandicaptenzorg (Wet langdurige zorg, Wlz) tegen het licht te houden."
+      ],
+      "motivering": "Het document deelt het NZa-advies over digitale en hybride zorg in de wijkverpleging, verpleegzorg en gehandicaptenzorg. Dit sluit aan bij het thema van de toezegging, maar de toezegging spreekt specifiek over de uitkomsten van het NZa-onderzoek naar verbeteringen in de bekostiging aan het einde van het jaar of begin 2027. Het document behandelt dit advies wel, maar de volledige scope van de toezegging wordt niet expliciet als zodanig gedekt gepresenteerd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Graag deelt het kabinet met u het advies dat de Nederlandse Zorgautoriteit (NZa) op 13 augustus 2026 heeft gepubliceerd naar aanleiding van het verzoek om de huidige wijze van bekostiging voor digitale en hybride zorg in de wijkverpleging (Zorgverzekeringswet, Zvw), de verpleegzorg en de gehandicaptenzorg (Wet langdurige zorg, Wlz) tegen het licht te houden.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-150|2026D63681": {
+      "sleutel": "vws|TZ202606-150|2026D63681",
+      "eerste_signalering": "2026-12-05T22:01:28.112875+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A03692",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Ouderenzorg (incl. ouderenhuisvesting)",
+      "activiteitdatum": "2026-06-04T12:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-150",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63681",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "NZa-advies opschaling van digitale en hybride zorg in de wijkverpleging, de verpleegzorg en de gehandicaptenzorg",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over het aanvullend Hoofdlijnenakkoord Ouderenzorg (HLO)."
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke aandacht voor de financiering van gemeenschapsvorming in de brief over het HLO."
+      ],
+      "bewijsfragmenten": [
+        "In het kader van het HLO wordt bekeken hoe kan worden toegewerkt naar een nieuwe leveringsvorm thuis."
+      ],
+      "motivering": "Het document gaat in op het Hoofdlijnenakkoord ouderenzorg (HLO) in relatie tot de Wlz en digitale zorg, maar het behandelt niet specifiek de financiering van gemeenschapsvorming zoals in de toezegging is opgenomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het kader van het HLO wordt bekeken hoe kan worden toegewerkt naar een nieuwe leveringsvorm thuis.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
