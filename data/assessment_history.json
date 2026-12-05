@@ -4577,6 +4577,146 @@
       "onderwerp": "Geannoteerde agenda voor de Europese Raad van 17 en 18 december 2026 ",
       "commissie_slug": "eu",
       "commissie_afkorting": "EU"
+    },
+    "fin|2026D63672": {
+      "datum_verwerkt": "2026-12-05T02:46:38.911401+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Beleidsreactie periodieke rapportage Toeslagen",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "vws|2026D63702": {
+      "datum_verwerkt": "2026-12-05T02:47:27.936124+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "37060-XVI Verslag houdende een lijst van vragen en antwoorden inzake wijziging van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn en Sport (XVI) voor het jaar 2026 (wijziging samenhangende met de Najaarsnota) ",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D63620": {
+      "datum_verwerkt": "2026-12-05T02:47:51.027530+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Fiche: Verordening Europese Grens- en Kustwacht",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D63651": {
+      "datum_verwerkt": "2026-12-05T02:48:31.744268+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Nederlandse input toetsingscyclus rechtsstaat 2027",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "def|2026D63617": {
+      "datum_verwerkt": "2026-12-05T02:48:55.662983+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Reactie op een burgerbrief over bezwaar tegen uitspraak van minister van Defensie over Rusland",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "vro|2026D63555": {
+      "datum_verwerkt": "2026-12-05T02:49:19.924394+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Ruimte voor de Rivier 2.0 – aanwijzing globale locaties voor binnendijkse reserveringen",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "bho|2026D63739": {
+      "datum_verwerkt": "2026-12-05T02:50:00.505589+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Uitkomsten van de 17e Conferentie van Partijen van het  VN-Biodiversiteitsverdrag ",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "lvvn|2026D63555": {
+      "datum_verwerkt": "2026-12-05T02:50:18.273973+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Ruimte voor de Rivier 2.0 – aanwijzing globale locaties voor binnendijkse reserveringen",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "ienw|2026D63670": {
+      "datum_verwerkt": "2026-12-05T02:50:40.282293+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Vlootvernieuwing Rijksrederij",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "biza|2026D63651": {
+      "datum_verwerkt": "2026-12-05T02:51:01.421475+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Nederlandse input toetsingscyclus rechtsstaat 2027",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "kgg|2026D63725": {
+      "datum_verwerkt": "2026-12-05T02:51:20.730901+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Geannoteerde agenda voor de formele Energieraad van 10 december 2026",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "buza|2026D63625": {
+      "datum_verwerkt": "2026-12-05T02:51:43.755068+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Geannoteerde agenda voor de Europese Raad van 17 en 18 december 2026 ",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "eu|2026D63651": {
+      "datum_verwerkt": "2026-12-05T02:52:04.481938+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Nederlandse input toetsingscyclus rechtsstaat 2027",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "vws|2026D63644": {
+      "datum_verwerkt": "2026-12-05T02:52:42.980306+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Vervolg sectoroverstijgende prestatie",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D63628": {
+      "datum_verwerkt": "2026-12-05T02:53:26.905245+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Fiche: Verordening Digitalisering terugkeerprocedure",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D63630": {
+      "datum_verwerkt": "2026-12-05T02:53:44.454572+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Fiche: Besluit actie van de Unie voor de lijst van Europees erfgoed",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "lvvn|2026D63690": {
+      "datum_verwerkt": "2026-12-05T02:54:06.000220+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Appreciatie van de RDA zienswijze ‘(Was)Beren op de weg’ ",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "ienw|2026D63739": {
+      "datum_verwerkt": "2026-12-05T02:54:27.745749+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Uitkomsten van de 17e Conferentie van Partijen van het  VN-Biodiversiteitsverdrag ",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "buza|2026D63632": {
+      "datum_verwerkt": "2026-12-05T02:54:51.603849+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Kabinetsappreciatie uitbreidingspakket 2026",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "eu|2026D63632": {
+      "datum_verwerkt": "2026-12-05T02:55:32.870495+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Kabinetsappreciatie uitbreidingspakket 2026",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
     }
   },
   "wacht_op_herhaling": {

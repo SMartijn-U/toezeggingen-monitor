@@ -8164,6 +8164,95 @@
           }
         ]
       }
+    },
+    "ienw|TZ202610-128|2026D63670": {
+      "sleutel": "ienw|TZ202610-128|2026D63670",
+      "eerste_signalering": "2026-12-05T02:50:40.282310+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is volgcommissie",
+      "activiteitnummer": "2026A07278",
+      "activiteitsoort": "Plenair debat (tweeminutendebat)",
+      "activiteitonderwerp": "Tweeminutendebat Maritiem (CD 30/9)",
+      "activiteitdatum": "2026-10-08T19:35:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202610-128",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63670",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Vlootvernieuwing Rijksrederij",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "informeren over de voortgang van het vlootvervangingsprogramma van de Rijksrederij"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief wordt u uitgebreider geïnformeerd en krijgt u inzicht in de aanpak en de meerjarige programmering van de vernieuwingsopgave."
+      ],
+      "motivering": "De brief geeft uitgebreid inzicht in de aanpak en de meerjarige programmering van de vlootvernieuwing van de Rijksrederij, waarmee de toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief wordt u uitgebreider geïnformeerd en krijgt u inzicht in de aanpak en de meerjarige programmering van de vernieuwingsopgave.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202501-100|2026D63644": {
+      "sleutel": "vws|TZ202501-100|2026D63644",
+      "eerste_signalering": "2026-12-05T02:52:42.980330+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2024A00916",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Integraal Zorgakkoord",
+      "activiteitdatum": "2024-12-04T13:00:00+01:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202501-100",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63644",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "documentonderwerp": "Vervolg sectoroverstijgende prestatie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken aan de Kamer met betrekking tot de sectoroverstijgende prestaties"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief geeft het kabinet invulling aan beide toezeggingen.",
+        "De conclusie is dat de introductie van een sectoroverstijgende prestatie op dit moment niet de gewenste meerwaarde zou opleveren."
+      ],
+      "motivering": "De brief informeert de Tweede Kamer volledig over de uitkomsten en het vervolg van het traject rondom de sectoroverstijgende prestatie, waarmee deze toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief geeft het kabinet invulling aan beide toezeggingen.",
+            "geldig": true
+          },
+          {
+            "fragment": "De conclusie is dat de introductie van een sectoroverstijgende prestatie op dit moment niet de gewenste meerwaarde zou opleveren.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
