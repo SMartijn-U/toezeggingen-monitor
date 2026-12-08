@@ -8341,6 +8341,395 @@
           }
         ]
       }
+    },
+    "biza|TZ202612-016|2026D64237": {
+      "sleutel": "biza|TZ202612-016|2026D64237",
+      "eerste_signalering": "2026-12-08T03:43:11.880280+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A07447",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Begrotingsonderdeel Herstel Groningen ",
+      "activiteitdatum": "2026-11-30T16:00:00+01:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202612-016",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64237",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Moties en toezeggingen Herstel Groningen ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "juridische analyse sturen over voorwaardelijke finaliteit bij het maatwerktraject als onderdeel van het nieuwe aanvraagproces van het Instituut Mijnbouwschade Groningen",
+        "civielrechtelijke en bestuursrechtelijke kaders betrekken",
+        "reactie van de oud-bestuursvoorzitter van het IMG betrekken"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ik heb toegezegd om uw Kamer een juridische analyse te sturen over voorwaardelijke finaliteit bij het maatwerktraject als onderdeel van het nieuwe aanvraagproces van het Instituut Mijnbouwschade Groningen (hierna: IMG).",
+        "Ter uitvoering van de toezegging heb ik het bestuur van het IMG gevraagd om in een analyse nader te duiden hoe voorwaardelijke finaliteit zich verhoudt tot de civielrechtelijke en bestuursrechtelijke kaders. Ik heb het bestuur ook gevraagd om de reactie van de oud-bestuursvoorzitter van het IMG, waaraan tijdens het debat werd gerefereerd, in deze analyse te betrekken. Deze analyse van het IMG vindt u bijgevoegd."
+      ],
+      "motivering": "De minister heeft de toegezegde juridische analyse over voorwaardelijke finaliteit bij het maatwerktraject van het IMG als bijlage bij de brief gevoegd. In de analyse zijn zowel de civielrechtelijke als de bestuursrechtelijke kaders en de reactie van de oud-bestuursvoorzitter betrokken. Daarmee zijn alle onderdelen van de toezegging nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ik heb toegezegd om uw Kamer een juridische analyse te sturen over voorwaardelijke finaliteit bij het maatwerktraject als onderdeel van het nieuwe aanvraagproces van het Instituut Mijnbouwschade Groningen (hierna: IMG).",
+            "geldig": true
+          },
+          {
+            "fragment": "Ter uitvoering van de toezegging heb ik het bestuur van het IMG gevraagd om in een analyse nader te duiden hoe voorwaardelijke finaliteit zich verhoudt tot de civielrechtelijke en bestuursrechtelijke kaders. Ik heb het bestuur ook gevraagd om de reactie van de oud-bestuursvoorzitter van het IMG, waaraan tijdens het debat werd gerefereerd, in deze analyse te betrekken. Deze analyse van het IMG vindt u bijgevoegd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202604-058|2026D63910": {
+      "sleutel": "jenv|TZ202604-058|2026D63910",
+      "eerste_signalering": "2026-12-08T03:44:51.491878+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A01207",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verward/onbegrepen gedrag en veiligheid",
+      "activiteitdatum": "2026-04-09T10:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202604-058",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63910",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage verward onbegrepen gedrag",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Overzicht van de voortgang op de aanbevelingen uit de Parlementaire verkenning",
+        "Overzicht van de financiële stromen"
+      ],
+      "ontbrekende_onderdelen": [
+        "Volledige rapportage specifiek gericht op alle punten inclusief de uitwerking per prioritaire thema's zoals gevraagd in de toezegging"
+      ],
+      "bewijsfragmenten": [
+        "Overzicht van de voortgang op de aanbevelingen uit de Parlementaire verkenning;",
+        "Geactualiseerd overzicht van de financiële stromen voor de aanpak van personen met verward of onbegrepen gedrag."
+      ],
+      "motivering": "Het document biedt wel een overzicht van de voortgang op de aanbevelingen uit de Parlementaire verkenning en een geactualiseerd overzicht van de financiële stromen, maar het is een aankondiging en korte bijlage-opsomming in plaats van een volledig uitgewerkte rapportage op alle genoemde punten.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Overzicht van de voortgang op de aanbevelingen uit de Parlementaire verkenning;",
+            "geldig": true
+          },
+          {
+            "fragment": "Geactualiseerd overzicht van de financiële stromen voor de aanpak van personen met verward of onbegrepen gedrag.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-085|2026D64146": {
+      "sleutel": "ocw|TZ202604-085|2026D64146",
+      "eerste_signalering": "2026-12-08T03:45:19.565372+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00476",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitalisering, leermiddelen en ondersteuningsstructuur in het funderend onderwijs",
+      "activiteitdatum": "2026-04-09T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-085",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64146",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Regieplan digitalisering en AI in het funderend onderwijs",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Regieplan digitalisering funderend onderwijs",
+        "Afhankelijkheid van Big Tech",
+        "Professionalisering van leraren",
+        "Richtlijn over AI-gebruik op de basisschool"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief stuur ik uw Kamer daarom het Regieplan Digitalisering Funderend Onderwijs, een samenwerking met de PO-Raad, VO-raad, Kennisnet en SIVON.",
+        "Samen met experts en de onderwijssector werk ik daarom aan landelijke afspraken over AI voor het gehele funderend onderwijs.",
+        "Hiermee geef ik tevens invulling aan mijn eerdere toezegging over een AI-richtlijn voor basisscholen."
+      ],
+      "motivering": "Het Regieplan digitalisering funderend onderwijs is met deze brief aan de Kamer toegezonden. In het document wordt ingegaan op de verschillende onderdelen, waaronder de samenwerking, de afhankelijkheid van commerciële aanbieders (Big Tech), de professionalisering van leraren en landelijke afspraken/richtlijnen omtrent AI-gebruik in het funderend onderwijs.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief stuur ik uw Kamer daarom het Regieplan Digitalisering Funderend Onderwijs, een samenwerking met de PO-Raad, VO-raad, Kennisnet en SIVON.",
+            "geldig": true
+          },
+          {
+            "fragment": "Samen met experts en de onderwijssector werk ik daarom aan landelijke afspraken over AI voor het gehele funderend onderwijs.",
+            "geldig": true
+          },
+          {
+            "fragment": "Hiermee geef ik tevens invulling aan mijn eerdere toezegging over een AI-richtlijn voor basisscholen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202505-100|2026D64146": {
+      "sleutel": "ocw|TZ202505-100|2026D64146",
+      "eerste_signalering": "2026-12-08T03:45:19.565388+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2024A09469",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Passend onderwijs",
+      "activiteitdatum": "2025-05-21T15:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202505-100",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64146",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Regieplan digitalisering en AI in het funderend onderwijs",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Resultaten van de nulmeting naar de toegankelijkheid van leermiddelen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De nulmeting toegankelijkheid leermiddelen, die ik bij deze aan uw Kamer aanbied, laat zien dat toegankelijkheid van leermiddelen nog niet gewaarborgd is."
+      ],
+      "motivering": "De nulmeting naar de toegankelijkheid van leermiddelen is expliciet als bijlage/onderdeel bij de brief aangeboden en wordt in de tekst toegelicht.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De nulmeting toegankelijkheid leermiddelen, die ik bij deze aan uw Kamer aanbied, laat zien dat toegankelijkheid van leermiddelen nog niet gewaarborgd is.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-056|2026D64146": {
+      "sleutel": "ocw|TZ202606-056|2026D64146",
+      "eerste_signalering": "2026-12-08T03:45:19.565402+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00472",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Passend onderwijs",
+      "activiteitdatum": "2026-05-27T09:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-056",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64146",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Regieplan digitalisering en AI in het funderend onderwijs",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Stappen ten behoeve van toegankelijkheid van leermiddelen"
+      ],
+      "ontbrekende_onderdelen": [
+        "Algemene en financiële doelstellingencijfers inclusief onderwijs",
+        "Functioneren samenwerkingsverbanden tot 2035",
+        "Aanbevelingen rapport 'Help(t) inclusief onderwijs?'",
+        "Wetsvoorstellen over passend en inclusief onderwijs"
+      ],
+      "bewijsfragmenten": [
+        "In het voorjaar stuur ik het transitieplan inclusief onderwijs naar uw Kamer, met daarin onder andere de stappen ten behoeve van toegankelijkheid van leermiddelen."
+      ],
+      "motivering": "Het document kondigt aan dat het transitieplan inclusief onderwijs pas in het voorjaar naar de Kamer wordt gestuurd en noemt slechts terloops dat daar de stappen voor toegankelijkheid in zullen staan. De overige elementen van het transitieplan ontbreken in dit document.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het voorjaar stuur ik het transitieplan inclusief onderwijs naar uw Kamer, met daarin onder andere de stappen ten behoeve van toegankelijkheid van leermiddelen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202609-086|2026D64146": {
+      "sleutel": "ocw|TZ202609-086|2026D64146",
+      "eerste_signalering": "2026-12-08T03:45:19.565415+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A05384",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Toetsen en examens",
+      "activiteitdatum": "2026-09-09T13:45:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202609-086",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64146",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Regieplan digitalisering en AI in het funderend onderwijs",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Regieplan digitalisering funderend onderwijs",
+        "Gebruik van mobiele telefoons op school",
+        "Laptopgebruik in de klas"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief stuur ik uw Kamer daarom het Regieplan Digitalisering Funderend Onderwijs",
+        "Het is belangrijk dat leerlingen rustig en geconcentreerd kunnen werken aan hun kennis en vaardigheden. De afleiding van smartphones willen we zoveel mogelijk beperken en daarom is het tijd om samen een volgende stap te zetten",
+        "In het voortgezet onderwijs is het gebruik van laptops en andere devices op scholen inmiddels gemeengoed."
+      ],
+      "motivering": "Het Regieplan is toegezonden en de brief besteedt uitgebreid aandacht aan zowel de maatregelen rondom mobiele telefoons ('thuis of in de kluis') als het gebruik van laptops en devices in de klas.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief stuur ik uw Kamer daarom het Regieplan Digitalisering Funderend Onderwijs",
+            "geldig": true
+          },
+          {
+            "fragment": "Het is belangrijk dat leerlingen rustig en geconcentreerd kunnen werken aan hun kennis en vaardigheden. De afleiding van smartphones willen we zoveel mogelijk beperken en daarom is het tijd om samen een volgende stap te zetten",
+            "geldig": true
+          },
+          {
+            "fragment": "In het voortgezet onderwijs is het gebruik van laptops en andere devices op scholen inmiddels gemeengoed.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-192|2026D64146": {
+      "sleutel": "ocw|TZ202606-192|2026D64146",
+      "eerste_signalering": "2026-12-08T03:45:19.565427+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A02575",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Initiatiefnota van de leden Rooderkerk en Vijlbrief “Lezen voor je leven”",
+      "activiteitdatum": "2026-06-22T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-192",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64146",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Regieplan digitalisering en AI in het funderend onderwijs",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Regieplan digitalisering funderend onderwijs",
+        "Richtlijnen voor het terugdringen van schermgebruik in klaslokalen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief stuur ik uw Kamer daarom het Regieplan Digitalisering Funderend Onderwijs",
+        "Schermgebruik in de klas: een goede balans tussen papier en digitaal"
+      ],
+      "motivering": "Het regieplan is toegezonden en het document bevat een specifieke paragraaf over schermgebruik in de klas en de balans tussen papier en digitaal in reactie op moties en richtlijnen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief stuur ik uw Kamer daarom het Regieplan Digitalisering Funderend Onderwijs",
+            "geldig": true
+          },
+          {
+            "fragment": "Schermgebruik in de klas: een goede balans tussen papier en digitaal",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202302-019|2026D64007": {
+      "sleutel": "def|TZ202302-019|2026D64007",
+      "eerste_signalering": "2026-12-08T03:47:06.485675+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2022A09678",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Defensie Industrie Strategie",
+      "activiteitdatum": "2023-02-01T16:00:00+01:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202302-019",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64007",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Gecombineerd verslag van de Raad Buitenlandse Zaken Defensie, de EDA Steering Board en de Ukraine Defence Contact Group van 17 november 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatievoorziening over de RBZ-Defensie met betrekking tot Europese samenwerking van de defensie-industrie."
+      ],
+      "ontbrekende_onderdelen": [
+        "Overleg met de minister van BuHa-OS over mogelijke vormen van bilaterale samenwerking."
+      ],
+      "bewijsfragmenten": [
+        "De Commissie lichtte het EU-Oekraïne Industrial Defence Partnership (het ‘PACT’) toe, waarin aandacht is voor regelgevende maatregelen zoals export licenties en IP-rechten."
+      ],
+      "motivering": "Het document verslaat de RBZ-Defensie en behandelt Europese samenwerking op defensie-industriële basis (zoals het EDA en het PACT), maar er wordt nergens gerept over een overleg met de minister van BuHa-OS aangaande bilaterale samenwerking.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De Commissie lichtte het EU-Oekraïne Industrial Defence Partnership (het ‘PACT’) toe, waarin aandacht is voor regelgevende maatregelen zoals export licenties en IP-rechten.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

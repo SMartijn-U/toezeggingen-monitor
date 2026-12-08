@@ -4780,6 +4780,146 @@
       "onderwerp": "Klimaatzaak Bonaire",
       "commissie_slug": "ienw",
       "commissie_afkorting": "I&W"
+    },
+    "biza|2026D64237": {
+      "datum_verwerkt": "2026-12-08T03:43:11.880259+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Moties en toezeggingen Herstel Groningen ",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "szw|2026D63859": {
+      "datum_verwerkt": "2026-12-08T03:43:28.302403+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Afschrift van de beantwoording vragen van de Eerste Kamer over de implementatie van de Europese Asbestrichtlijn",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "fin|2026D63899": {
+      "datum_verwerkt": "2026-12-08T03:44:06.606180+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Onderzoek HotHor bias",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "vws|2026D63910": {
+      "datum_verwerkt": "2026-12-08T03:44:26.316548+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Voortgangsrapportage verward onbegrepen gedrag",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D63910": {
+      "datum_verwerkt": "2026-12-08T03:44:51.491857+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Voortgangsrapportage verward onbegrepen gedrag",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D64146": {
+      "datum_verwerkt": "2026-12-08T03:45:19.565353+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Regieplan digitalisering en AI in het funderend onderwijs",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "diza|2026D64146": {
+      "datum_verwerkt": "2026-12-08T03:45:37.914293+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Regieplan digitalisering en AI in het funderend onderwijs",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "ez|2026D64062": {
+      "datum_verwerkt": "2026-12-08T03:45:59.966690+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Appreciatie Voortgangsverslag Invest-NL 2025",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "eu|2026D64227": {
+      "datum_verwerkt": "2026-12-08T03:46:39.630357+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Verslag van de Raad Buitenlandse Zaken Handel van 30 november 2026",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "def|2026D64007": {
+      "datum_verwerkt": "2026-12-08T03:47:06.485655+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Gecombineerd verslag van de Raad Buitenlandse Zaken Defensie, de EDA Steering Board en de Ukraine Defence Contact Group van 17 november 2026",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "bho|2026D64227": {
+      "datum_verwerkt": "2026-12-08T03:47:31.334383+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Verslag van de Raad Buitenlandse Zaken Handel van 30 november 2026",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "kr|2026D63879": {
+      "datum_verwerkt": "2026-12-08T03:47:48.975549+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Drempels voor kiezers bij de Europees Parlementsverkiezingen in Curaçao, Aruba en Sint Maarten",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
+    },
+    "am|2026D64215": {
+      "datum_verwerkt": "2026-12-08T03:48:14.067122+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie inzake uitspraak rechtbank Den Haag over afschaffing rechterlijke dwangsom",
+      "commissie_slug": "am",
+      "commissie_afkorting": "AM"
+    },
+    "lvvn|2026D64050": {
+      "datum_verwerkt": "2026-12-08T03:49:10.864714+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Informeren over voorgenomen subsidieverlenging",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "ienw|2026D63773": {
+      "datum_verwerkt": "2026-12-08T03:49:50.766054+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over reactie Stichting Cralingheroort t.b.v. behandeling begroting Infrastructuur en Waterstaat 2027",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "biza|2026D63879": {
+      "datum_verwerkt": "2026-12-08T03:50:07.984124+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Drempels voor kiezers bij de Europees Parlementsverkiezingen in Curaçao, Aruba en Sint Maarten",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "szw|2026D63910": {
+      "datum_verwerkt": "2026-12-08T03:50:25.287096+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Voortgangsrapportage verward onbegrepen gedrag",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "fin|2026D63848": {
+      "datum_verwerkt": "2026-12-08T03:50:48.899608+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Voorkomen dubbele energiebelasting bij thuisbatterijen",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "vws|2026D64119": {
+      "datum_verwerkt": "2026-12-08T03:51:10.243184+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Middelen voor opleiden in de wijkverpleging",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D64130": {
+      "datum_verwerkt": "2026-12-08T03:51:38.168055+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Voortgangsbrief aanpak seksuele misdrijven",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
     }
   },
   "wacht_op_herhaling": {
@@ -4821,6 +4961,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "ienw"
+    "laatste_commissie_slug": "jenv"
   }
 }
