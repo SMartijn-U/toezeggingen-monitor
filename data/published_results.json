@@ -8730,6 +8730,396 @@
           }
         ]
       }
+    },
+    "ocw|TZ202412-088|2026D63869": {
+      "sleutel": "ocw|TZ202412-088|2026D63869",
+      "eerste_signalering": "2026-12-08T07:01:45.667567+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2024A06300",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "mbo",
+      "activiteitdatum": "2024-12-11T10:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202412-088",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63869",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Pact mbo opleiden voor de arbeidsmarkt van de toekomst",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over het BBL-offensief en de gehanteerde indicator."
+      ],
+      "ontbrekende_onderdelen": [
+        "Onderdeel van het pact voor het opleiden voor de arbeidsmarkt (in de zomer 2025 naar de Kamer te sturen)."
+      ],
+      "bewijsfragmenten": [
+        "De voortgang van het BBL-offensief wordt hoofdzakelijk gevolgd door middel van de indicator ‘aandeel BBL-studenten van het totale aantal mbo-studenten (bol en bbl)’."
+      ],
+      "motivering": "Het document gaat in bijlage 1 (Toezegging 3) in op de voortgang van het BBL-offensief en de gebruikte indicator. Echter, het betreft hier geen vermelding van een pact uit zomer 2025, waardoor niet alle randvoorwaarden van de oorspronkelijke toezegging volledig worden gedekt in de context van de brief.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De voortgang van het BBL-offensief wordt hoofdzakelijk gevolgd door middel van de indicator ‘aandeel BBL-studenten van het totale aantal mbo-studenten (bol en bbl)’.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-022|2026D63869": {
+      "sleutel": "ocw|TZ202606-022|2026D63869",
+      "eerste_signalering": "2026-12-08T07:01:45.667591+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00473",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Mbo en studiefinanciering",
+      "activiteitdatum": "2026-05-28T13:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-022",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63869",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Pact mbo opleiden voor de arbeidsmarkt van de toekomst",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Brief over de uitwerking van het pact opleiden voor de arbeidsmarkt van de toekomst, specifiek voor het mbo, samen met mbo-instellingen en het MKB in het najaar."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief informeer ik uw Kamer over het Pact mbo opleiden voor de arbeidsmarkt van de toekomst (hierna: het Pact)."
+      ],
+      "motivering": "De brief informeert de Kamer over het Pact mbo opleiden voor de arbeidsmarkt van de toekomst, dat in december 2026 is ondertekend met de MBO Raad en VNO NCW/MKB-Nederland, en behandelt daarmee de toezegging volledig.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief informeer ik uw Kamer over het Pact mbo opleiden voor de arbeidsmarkt van de toekomst (hierna: het Pact).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202412-090|2026D63869": {
+      "sleutel": "ocw|TZ202412-090|2026D63869",
+      "eerste_signalering": "2026-12-08T07:01:45.667612+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2024A06300",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "mbo",
+      "activiteitdatum": "2024-12-11T10:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202412-090",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63869",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Pact mbo opleiden voor de arbeidsmarkt van de toekomst",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Expliciet ingaan op de aansluiting van de arbeidsmarkt van de toekomst in het pact."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief informeer ik uw Kamer over het Pact mbo opleiden voor de arbeidsmarkt van de toekomst (hierna: het Pact)."
+      ],
+      "motivering": "Het document en het bijgevoegde Pact gaan expliciet in op het opleiden voor de arbeidsmarkt van de toekomst in het mbo.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief informeer ik uw Kamer over het Pact mbo opleiden voor de arbeidsmarkt van de toekomst (hierna: het Pact).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202404-122|2026D63869": {
+      "sleutel": "ocw|TZ202404-122|2026D63869",
+      "eerste_signalering": "2026-12-08T07:01:45.667626+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2023A05858",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "mbo",
+      "activiteitdatum": "2024-04-16T16:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202404-122",
+      "status_registratie": "Deels Afgedaan",
+      "documentnummer": "2026D63869",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Pact mbo opleiden voor de arbeidsmarkt van de toekomst",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Stand van zaken van het bbl-offensief."
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over het studentenreisproduct voor mbo-studenten."
+      ],
+      "bewijsfragmenten": [
+        "De Kamer is op 4 juli 2025 reeds geïnformeerd over de voortgang van het BBL-offensief."
+      ],
+      "motivering": "Het document bevat informatie over het BBL-offensief, maar er is geen enkele vermelding te vinden over het studentenreisproduct voor mbo-studenten.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De Kamer is op 4 juli 2025 reeds geïnformeerd over de voortgang van het BBL-offensief.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202412-030|2026D63869": {
+      "sleutel": "ocw|TZ202412-030|2026D63869",
+      "eerste_signalering": "2026-12-08T07:01:45.667638+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is volgcommissie",
+      "activiteitnummer": "2024A08553",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2025 (36600-VIII) antwoord 1e termijn + rest",
+      "activiteitdatum": "2024-11-28T10:16:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202412-030",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63869",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Pact mbo opleiden voor de arbeidsmarkt van de toekomst",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Update over het percentage bbl-studenten binnen het mbo richting 35%."
+      ],
+      "ontbrekende_onderdelen": [
+        "Update specifiek van vóór de zomer van 2025 (de huidige brief is van december 2026)."
+      ],
+      "bewijsfragmenten": [
+        "De doelstelling in de werkagenda mbo 2023-2027 is om dit aandeel te verhogen naar 35%."
+      ],
+      "motivering": "De huidige cijfers en het aandeel van BBL-studenten worden weliswaar besproken in het document, maar de timing (voor de zomer van 2025) wijkt af en de toezegging is gedaan in een andere context.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De doelstelling in de werkagenda mbo 2023-2027 is om dit aandeel te verhogen naar 35%.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202610-127|2026D63869": {
+      "sleutel": "ocw|TZ202610-127|2026D63869",
+      "eerste_signalering": "2026-12-08T07:01:45.667650+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04373",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Herziening bekostiging mbo",
+      "activiteitdatum": "2026-09-30T13:15:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202610-127",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D63869",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Pact mbo opleiden voor de arbeidsmarkt van de toekomst",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informeren van de Kamer over de criteria voor regionale samenwerkingsafspraken (regioplannen) zodra deze af zijn."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Voor de regioplannen stel ik criteria op in een regeling die ik in het najaar van 2027 afrond en met uw Kamer deel."
+      ],
+      "motivering": "De minister geeft in het document aan dat de criteria voor de regioplannen in een regeling in het najaar van 2027 worden afgerond en met de Kamer worden gedeeld, wat exact aansluit bij het informeren over deze criteria.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voor de regioplannen stel ik criteria op in een regeling die ik in het najaar van 2027 afrond en met uw Kamer deel.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202607-047|2026D64142": {
+      "sleutel": "lvvn|TZ202607-047|2026D64142",
+      "eerste_signalering": "2026-12-08T07:02:25.895471+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is volgcommissie",
+      "activiteitnummer": "2026A02765",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over de Samenhangende aanpak landbouw, natuur en stikstof",
+      "activiteitdatum": "2026-07-01T13:31:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202607-047",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64142",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Rapport Doelbereik stikstofgevoelige natuur beschermd onder de Vogel- en Habitatrichtlijn",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "aankondiging en vermelding van ontwikkelingen rondom natuurbeheer en -herstel in het Natuurplan en Natuupact 2.0"
+      ],
+      "ontbrekende_onderdelen": [
+        "een volledige uitwerking van hoe het geborgde natuurherstel en natuurbeheer wordt vormgegeven zoals in de toezegging is gevraagd"
+      ],
+      "bewijsfragmenten": [
+        "In het Natuurplan wordt de brede aanpak voor natuurbehoud en herstel gepresenteerd, met nadruk op doelen voor 2030."
+      ],
+      "motivering": "De brief rept wel over de vormgeving via het Natuurplan en het Natuurpact 2.0, maar dit is nog in voorbereiding en vormt geen volledige afdoening van de toezegging om te informeren over hoe het geborgde natuurherstel en natuurbeheer wordt vormgegeven.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het Natuurplan wordt de brede aanpak voor natuurbehoud en herstel gepresenteerd, met nadruk op doelen voor 2030.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-237|2026D64203": {
+      "sleutel": "vws|TZ202606-237|2026D64203",
+      "eerste_signalering": "2026-12-08T07:08:02.437977+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A05471",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Zorgverzekeringsstelsel (incl. Pakketbeheer)",
+      "activiteitdatum": "2026-06-10T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-237",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64203",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Reactie op verzoek commissie over de brief van Verpleegkundigen & Verzorgenden Nederland (V&VN) inzake een wettelijke verankering van passende zorg",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Reactie op de brief van Verpleegkundigen & Verzorgenden Nederland (V&VN) over passende zorg en wettelijke verankering."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een bredere evaluatie of brief over de algehele kwaliteit en toegankelijkheid van passende zorg in het najaar zoals breed toegezegd."
+      ],
+      "bewijsfragmenten": [
+        "Met deze brief voldoet het kabinet aan dit verzoek."
+      ],
+      "motivering": "Het document betreft een reactie op een specifieke commissiebrief over de inbreng van V&VN inzake de wettelijke verankering van passende zorg. Hoewel het thema passende zorg wordt besproken, ontbreekt een volledige en brede behandeling van de kwaliteit en toegankelijkheid van passende zorg zoals in deze toezegging is bedoeld, waardoor de toezegging slechts deels of thematisch wordt geraakt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief voldoet het kabinet aan dit verzoek.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202303-063|2026D64171": {
+      "sleutel": "vws|TZ202303-063|2026D64171",
+      "eerste_signalering": "2026-12-08T07:08:21.447601+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2022A09332",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verduurzaming van de zorg",
+      "activiteitdatum": "2023-03-09T10:00:00+01:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202303-063",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64171",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "documentonderwerp": "Afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de staat en resultaten van verduurzaming in de zorg"
+      ],
+      "ontbrekende_onderdelen": [
+        "Voorstel om te komen tot een specifieke effectrapportage zicht op verduurzaming zoals toegezegd"
+      ],
+      "bewijsfragmenten": [
+        "De afgelopen jaren heeft het RIVM, naast de eerdergenoemde Kennisbasis onder het kopje ‘resultaten’, in opdracht van VWS gewerkt aan de nationale monitor Duurzaamheid en Gezondheid."
+      ],
+      "motivering": "De brief rapporteert uitgebreid over de staat van verduurzaming en de monitoring door het RIVM, maar het specifieke element van het 'voorstel om te komen tot een effectrapportage zicht op verduurzaming' wordt niet expliciet zo behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De afgelopen jaren heeft het RIVM, naast de eerdergenoemde Kennisbasis onder het kopje ‘resultaten’, in opdracht van VWS gewerkt aan de nationale monitor Duurzaamheid en Gezondheid.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
