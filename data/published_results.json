@@ -9669,6 +9669,180 @@
           }
         ]
       }
+    },
+    "ienw|TZ202605-075|2026D64434": {
+      "sleutel": "ienw|TZ202605-075|2026D64434",
+      "eerste_signalering": "2026-12-09T05:16:45.229177+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07710",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-05-21T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-075",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64434",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Verkeersveiligheid oudere verkeersdeelnemers",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Aandacht besteden aan senioren in relatie tot verkeersveiligheid"
+      ],
+      "ontbrekende_onderdelen": [
+        "De specifieke uitwerking binnen het Strategisch Plan Verkeersveiligheid"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast heb ik tijdens het commissiedebat Verkeersveiligheid in mei 2026 toegezegd aandacht te besteden aan senioren bij de uitwerking van het Strategisch Plan Verkeersveiligheid."
+      ],
+      "motivering": "De minister verwijst expliciet naar de toezegging en benoemt dat er brede maatregelen worden getroffen voor oudere verkeersdeelnemers. Echter, de daadwerkelijke uitwerking specifiek binnen het 'Strategisch Plan Verkeersveiligheid' wordt in de brief niet volledig of concreet genoeg gepresenteerd om te spreken van een volledige afdoening; het blijft grotendeels bij een opsomming van reeds bestaande en nieuwe beleidsmaatregelen en programma's.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast heb ik tijdens het commissiedebat Verkeersveiligheid in mei 2026 toegezegd aandacht te besteden aan senioren bij de uitwerking van het Strategisch Plan Verkeersveiligheid.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202505-111|2026D64599": {
+      "sleutel": "ienw|TZ202505-111|2026D64599",
+      "eerste_signalering": "2026-12-09T05:17:45.935257+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2024A06684",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefomgeving",
+      "activiteitdatum": "2025-04-24T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202505-111",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64599",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Toezegging stand van zaken milieuvergunningen Defensie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken over de voortgang en de stand van zaken rond de Defensievergunningen na het afbouwen van de taskforce"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief wordt invulling gegeven aan deze toezegging en wordt ook ingegaan op de relevante ontwikkelingen rond het delen van informatie en de Wet op de defensiegereedheid (Wodg)."
+      ],
+      "motivering": "De brief geeft expliciet aan invulling te geven aan de toezegging gedaan in het commissiedebat Leefomgeving van 24 april 2025 over de stand van zaken rond de Defensievergunningen nadat de Taskforce was afgebouwd. Hiermee zijn alle onderdelen van deze toezegging voldaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief wordt invulling gegeven aan deze toezegging en wordt ook ingegaan op de relevante ontwikkelingen rond het delen van informatie en de Wet op de defensiegereedheid (Wodg).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202505-113|2026D64599": {
+      "sleutel": "ienw|TZ202505-113|2026D64599",
+      "eerste_signalering": "2026-12-09T05:17:45.935267+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2024A06684",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefomgeving",
+      "activiteitdatum": "2025-04-24T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202505-113",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64599",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Toezegging stand van zaken milieuvergunningen Defensie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Stappen om ruimte te creëren voor de vergunningen bij Defensie (via de inzet van de Taskforce, samenwerking en de Wet op de defensiegereedheid)"
+      ],
+      "ontbrekende_onderdelen": [
+        "Uitgebreide of expliciete beantwoording over de vraag of er voldoende wettelijk instrumentarium is voor al deze stappen"
+      ],
+      "bewijsfragmenten": [
+        "Binnen de Wodg worden keuzes gemaakt, die moeten zorgen voor een goed evenwicht tussen het belang van de bescherming van de nationale veiligheid en andere publieke waarden en belangen, zoals de bescherming van de fysieke leefomgeving."
+      ],
+      "motivering": "Het document gaat in op de stappen rondom de vergunningen bij Defensie, de samenwerking met de ILT en de Wet op de defensiegereedheid (Wodg). Het behandelt echter niet expliciet of het volledige wettelijke instrumentarium toereikend is, waardoor dit onderdeel onvoldoende wordt geadresseerd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Binnen de Wodg worden keuzes gemaakt, die moeten zorgen voor een goed evenwicht tussen het belang van de bescherming van de nationale veiligheid en andere publieke waarden en belangen, zoals de bescherming van de fysieke leefomgeving.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-176|2026D64601": {
+      "sleutel": "ienw|TZ202610-176|2026D64601",
+      "eerste_signalering": "2026-12-09T05:18:45.825246+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A05428",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefomgeving",
+      "activiteitdatum": "2026-10-06T16:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-176",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64601",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Koers “gezonde bodems”: Naar een gezonde bodem in Nederland",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Mogelijkheden om de kosten van PFAS-vervuiling te verhalen op de veroorzaker"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie in een novemberbrief over staalslakken of de tijdelijke regeling na januari 2027 wordt verlengd en welke juridische stappen hiertoe worden ondernomen"
+      ],
+      "bewijsfragmenten": [
+        "Uitgangspunt blijft – waar de overheid de bodemsanering oppakt – dat de kosten worden verhaald op aansprakelijke partijen."
+      ],
+      "motivering": "Het document gaat wel in op het principe van kosten verhalen op aansprakelijke partijen, maar het is geen novemberbrief over staalslakken en bevat geen concrete informatie over de verlenging van de tijdelijke regeling na januari 2027 of de juridische stappen daarvoor.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Uitgangspunt blijft – waar de overheid de bodemsanering oppakt – dat de kosten worden verhaald op aansprakelijke partijen.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

@@ -5172,6 +5172,83 @@
       "onderwerp": "Wettelijke evaluatie Defensiematerieelbegrotingsfonds",
       "commissie_slug": "def",
       "commissie_afkorting": "DEF"
+    },
+    "ez|2026D64453": {
+      "datum_verwerkt": "2026-12-09T05:16:06.650466+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over de vragen van de rapporteurs inzake de zevende voortgangsrapportage vervanging onderzeebootcapaciteit",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "lvvn|2026D64601": {
+      "datum_verwerkt": "2026-12-09T05:16:26.678942+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Koers “gezonde bodems”: Naar een gezonde bodem in Nederland",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "ienw|2026D64434": {
+      "datum_verwerkt": "2026-12-09T05:16:45.229153+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Verkeersveiligheid oudere verkeersdeelnemers",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "vro|2026D64599": {
+      "datum_verwerkt": "2026-12-09T05:17:03.315164+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Toezegging stand van zaken milieuvergunningen Defensie",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "ez|2026D64462": {
+      "datum_verwerkt": "2026-12-09T05:17:25.428143+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Voortgang motie van het lid Kathmann c.s. over een interdepartementaal beleidsonderzoek naar de digitale autonomie van de Rijksoverheid (Kamerstuk 26643-1476)",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "ienw|2026D64599": {
+      "datum_verwerkt": "2026-12-09T05:17:45.935236+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Toezegging stand van zaken milieuvergunningen Defensie",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "vro|2026D64264": {
+      "datum_verwerkt": "2026-12-09T05:18:04.292311+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Appreciatie van de gewijzigde motie van het lid Mooiman over de optie openhouden om Bleizo-West toe te voegen als grootschalige woningbouwlocatie (Kamerstuk 37020-XXII-23)",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "ienw|2026D64483": {
+      "datum_verwerkt": "2026-12-09T05:18:22.914148+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Aanpak gehandicaptenvoertuigen",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "ienw|2026D64601": {
+      "datum_verwerkt": "2026-12-09T05:18:45.825222+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Koers “gezonde bodems”: Naar een gezonde bodem in Nederland",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "ienw|2026D64279": {
+      "datum_verwerkt": "2026-12-09T05:19:05.212946+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Non-paper PFAS en onderzoeksrapport over de EU CO2-emmissienormen",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "ienw|2026D64294": {
+      "datum_verwerkt": "2026-12-09T05:19:22.369025+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Ontwikkelingen Aanschafsubsidieregeling Zero-Emissie Trucks (AanZET)",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
     }
   },
   "wacht_op_herhaling": {
@@ -5213,6 +5290,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "def"
+    "laatste_commissie_slug": "ienw"
   }
 }
