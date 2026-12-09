@@ -9120,6 +9120,555 @@
           }
         ]
       }
+    },
+    "diza|TZ202611-072|2026D64462": {
+      "sleutel": "diza|TZ202611-072|2026D64462",
+      "eerste_signalering": "2026-12-09T00:58:56.089776+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A05223",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetgevingsoverleg over de begrotingen van de ministeries EZK, BZK en JenV voor zover het onderwerpen betreft die zien op digitalisering",
+      "activiteitdatum": "2026-11-09T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202611-072",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64462",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Voortgang motie van het lid Kathmann c.s. over een interdepartementaal beleidsonderzoek naar de digitale autonomie van de Rijksoverheid (Kamerstuk 26643-1476)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "het delen van de routekaart digitale autonomie overheid met de Kamer"
+      ],
+      "ontbrekende_onderdelen": [
+        "levering in Q1 van 2027 (de brief is van 8 december 2026 en de planning wijzigt daarmee van termijn)"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast wordt gelijktijdig met deze brief de ‘routekaart digitale autonomie overheid’ met uw Kamer gedeeld."
+      ],
+      "motivering": "De routekaart digitale autonomie overheid wordt gelijktijdig met de brief van 8 december 2026 gedeeld met de Kamer, wat eerder is dan het toegezegde Q1 van 2027. Hiermee is het product wel geleverd, maar wijkt het moment af.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast wordt gelijktijdig met deze brief de ‘routekaart digitale autonomie overheid’ met uw Kamer gedeeld.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "am|TZ202609-069|2026D64527": {
+      "sleutel": "am|TZ202609-069|2026D64527",
+      "eerste_signalering": "2026-12-09T00:59:50.866612+00:00",
+      "commissie_id": "75337852-6240-4696-83ab-c543ee05cf45",
+      "commissie_afkorting": "AM",
+      "commissie_naam": "Vaste commissie voor Asiel en Migratie",
+      "commissie_slug": "am",
+      "selectiereden": "AM is voortouwcommissie",
+      "activiteitnummer": "2026A01920",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Vreemdelingen- en asielbeleid",
+      "activiteitdatum": "2026-09-10T10:00:00+02:00",
+      "activiteitvoortouw": "A&M",
+      "toezeggingnummer": "TZ202609-069",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64527",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Voortgang van het creëren van een wettelijke grondslag voor het zoeken dan wel uitlezen van gegevensdragers",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie geven over stappen om te komen tot een wetsvoorstel voor het kunnen uitlezen van gegevensdragers"
+      ],
+      "ontbrekende_onderdelen": [
+        "Levering specifiek voor de begrotingsbehandeling A&M"
+      ],
+      "bewijsfragmenten": [
+        "In het commissiedebat Vreemdelingen- en asielbeleid op 10 september jl. heb ik de toezegging gedaan om uw Kamer te informeren over welke stappen genomen moeten worden om tot een wetsvoorstel te komen voor het kunnen uitlezen van gegevensdragers."
+      ],
+      "motivering": "Het document behandelt de voortgang en stappen rondom de wettelijke grondslag voor het uitlezen van gegevensdragers, waarmee dit inhoudelijk wordt geadresseerd. Er wordt in de tekst echter niet gerefereerd aan de begrotingsbehandeling A&M als specifieke deadline of context, waardoor het onderdeel over het moment van toezending niet volledig aantoonbaar in de brief is gedekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het commissiedebat Vreemdelingen- en asielbeleid op 10 september jl. heb ik de toezegging gedaan om uw Kamer te informeren over welke stappen genomen moeten worden om tot een wetsvoorstel te komen voor het kunnen uitlezen van gegevensdragers.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202602-067|2026D64317": {
+      "sleutel": "ienw|TZ202602-067|2026D64317",
+      "eerste_signalering": "2026-12-09T01:00:34.683963+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A08133",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-02-04T15:30:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202602-067",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64317",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Stand van Zaken Verkeersveiligheid najaar 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Laten onderzoeken door SWOV of een inhaalverbod voor automobilisten op fietsstraten mogelijk is"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat Verkeersveiligheid van 4 februari 2026 is aan het lid Van Asten toegezegd om de SWOV te laten onderzoeken of een inhaalverbod voor automobilisten op fietsstraten mogelijk is.",
+        "In het bijgevoegde onderzoeksrapport (bijlage 1) beveelt SWOV aan om geen algemeen inhaalverbod op fietsstraten in Nederland in te voeren.",
+        "Hiermee is de toezegging afgedaan."
+      ],
+      "motivering": "Het document vermeldt expliciet de toezegging aan het lid Van Asten om door SWOV te laten onderzoeken of een inhaalverbod voor automobilisten op fietsstraten mogelijk is. Het onderzoeksrapport is als bijlage toegevoegd en de conclusies worden in de brief behandeld. Hiermee is de toezegging volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat Verkeersveiligheid van 4 februari 2026 is aan het lid Van Asten toegezegd om de SWOV te laten onderzoeken of een inhaalverbod voor automobilisten op fietsstraten mogelijk is.",
+            "geldig": true
+          },
+          {
+            "fragment": "In het bijgevoegde onderzoeksrapport (bijlage 1) beveelt SWOV aan om geen algemeen inhaalverbod op fietsstraten in Nederland in te voeren.",
+            "geldig": true
+          },
+          {
+            "fragment": "Hiermee is de toezegging afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202605-072|2026D64317": {
+      "sleutel": "ienw|TZ202605-072|2026D64317",
+      "eerste_signalering": "2026-12-09T01:00:34.683973+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07710",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-05-21T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-072",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64317",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Stand van Zaken Verkeersveiligheid najaar 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Appreciatie van het onderzoek naar de effecten van zwaardere voertuigen (SUV's) op de verkeersveiligheid toesturen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat verkeersveiligheid van 21 mei 2026 is aan het lid De Hoop toegezegd om terug te komen op het SWOV-onderzoek naar de effecten van zwaardere voertuigen op de verkeersveiligheid en zijn vraag over een eventuele SUV-aanpak.",
+        "Hiermee is de toezegging aan het lid De Hoop afgedaan."
+      ],
+      "motivering": "De brief refereert expliciet aan de toezegging aan het lid De Hoop over het SWOV-onderzoek naar zwaardere voertuigen en geeft hier een reactie en appreciatie op. Daarmee is de toezegging zeker afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat verkeersveiligheid van 21 mei 2026 is aan het lid De Hoop toegezegd om terug te komen op het SWOV-onderzoek naar de effecten van zwaardere voertuigen op de verkeersveiligheid en zijn vraag over een eventuele SUV-aanpak.",
+            "geldig": true
+          },
+          {
+            "fragment": "Hiermee is de toezegging aan het lid De Hoop afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202605-071|2026D64317": {
+      "sleutel": "ienw|TZ202605-071|2026D64317",
+      "eerste_signalering": "2026-12-09T01:00:34.683980+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07710",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-05-21T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202605-071",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64317",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Stand van Zaken Verkeersveiligheid najaar 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de financierings- en ontsluitingsmogelijkheden van ambulancedata ten behoeve van de ongevallenregistratie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat Verkeersveiligheid van 21 mei 2026 is aan het lid Van Leijen toegezegd om de Kamer te informeren over de financierings- en ontsluitingsmogelijkheden van ambulancedata voor de ongevallenregistratie.",
+        "Tot en met 2030 is er aanvullend budget vanuit IenW voor de ontsluiting van deze vorm van data.",
+        "Hiermee is de toezegging afgedaan."
+      ],
+      "motivering": "De brief gaat uitvoerig in op de financierings- en ontsluitingsmogelijkheden van ambulancedata (inclusief budget, korte, middellange en lange termijn) als reactie op de toezegging aan het lid Van Leijen. De toezegging is daarmee zeker afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat Verkeersveiligheid van 21 mei 2026 is aan het lid Van Leijen toegezegd om de Kamer te informeren over de financierings- en ontsluitingsmogelijkheden van ambulancedata voor de ongevallenregistratie.",
+            "geldig": true
+          },
+          {
+            "fragment": "Tot en met 2030 is er aanvullend budget vanuit IenW voor de ontsluiting van deze vorm van data.",
+            "geldig": true
+          },
+          {
+            "fragment": "Hiermee is de toezegging afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202602-069|2026D64317": {
+      "sleutel": "ienw|TZ202602-069|2026D64317",
+      "eerste_signalering": "2026-12-09T01:00:34.683985+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A08133",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2026-02-04T15:30:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202602-069",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64317",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Stand van Zaken Verkeersveiligheid najaar 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informeren over het aantal alcoholcontroles en processen-verbaal"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Zoals toegezegd informeert de minister van JenV uw Kamer in elke verzamelbrief verkeersveiligheid over het aantal processen-verbaal en controles voor rijden onder invloed.",
+        "In 2025 zijn in totaal ruim 47.000 geregistreerde misdrijven voor rijden onder invloed (alcohol en/of drugs)(tabel 1). In 2025 zijn er door de politie 1.106 controles uitgevoerd voor rijden onder invloed."
+      ],
+      "motivering": "De brief bevat de cijfers over processen-verbaal en controles met betrekking tot rijden onder invloed, waarmee wordt voldaan aan de toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zoals toegezegd informeert de minister van JenV uw Kamer in elke verzamelbrief verkeersveiligheid over het aantal processen-verbaal en controles voor rijden onder invloed.",
+            "geldig": true
+          },
+          {
+            "fragment": "In 2025 zijn in totaal ruim 47.000 geregistreerde misdrijven voor rijden onder invloed (alcohol en/of drugs)(tabel 1). In 2025 zijn er door de politie 1.106 controles uitgevoerd voor rijden onder invloed.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202502-183|2026D64317": {
+      "sleutel": "ienw|TZ202502-183|2026D64317",
+      "eerste_signalering": "2026-12-09T01:00:34.683992+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2024A08916",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkeersveiligheid",
+      "activiteitdatum": "2025-02-11T16:30:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202502-183",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64317",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Stand van Zaken Verkeersveiligheid najaar 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Vraag of de huidige termijn voor een rijontzegging (10 jaar) kan worden verhoogd"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over of het inzetten van de maatregel rijontzegging wordt gezien als strafverzwaring of juist als geschiktheidsverklaring"
+      ],
+      "bewijsfragmenten": [
+        "Tijdens de plenaire behandeling van het wetsvoorstel verbetering aanpak rijden onder invloed is een amendement ingediend door het lid Schilder waarmee de mogelijkheid voor de rechter wordt gecreëerd om een levenslange rijontzegging of een rijontzegging voor de duur van ten hoogste dertig jaar op te leggen"
+      ],
+      "motivering": "Het document gaat in op de verhoging van de termijn voor een rijontzegging via een amendement, maar behandelt niet het onderdeel of de rijontzegging wordt gezien als strafverzwaring of geschiktheidsverklaring. Daarom is de toezegging slechts deels behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens de plenaire behandeling van het wetsvoorstel verbetering aanpak rijden onder invloed is een amendement ingediend door het lid Schilder waarmee de mogelijkheid voor de rechter wordt gecreëerd om een levenslange rijontzegging of een rijontzegging voor de duur van ten hoogste dertig jaar op te leggen",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202609-094|2026D64270": {
+      "sleutel": "biza|TZ202609-094|2026D64270",
+      "eerste_signalering": "2026-12-09T01:01:16.161069+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A03940",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Integriteit openbaar bestuur ",
+      "activiteitdatum": "2026-09-24T14:00:00+02:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202609-094",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64270",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Borging kwaliteitseisen integriteitsonderzoek",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "informeren over het vervolgtraject inzake het denktraject kwaliteit voor integriteit voor het einde van het jaar"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ik heb daarbij mijn toezegging uit het commissiedebat integriteit openbaar bestuur van 24 september jongstleden herhaald om uw Kamer voor het einde van het jaar te informeren over de concrete stappen die ik daartoe ga zetten."
+      ],
+      "motivering": "De minister informeert de Kamer in deze brief uitgebreid over de concrete stappen en instrumenten (een modelprotocol en een convenant) om de kwaliteit van integriteitsonderzoeken te borgen, waarmee de toezegging over het vervolgtraject van het denktraject kwaliteit voor integriteit volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ik heb daarbij mijn toezegging uit het commissiedebat integriteit openbaar bestuur van 24 september jongstleden herhaald om uw Kamer voor het einde van het jaar te informeren over de concrete stappen die ik daartoe ga zetten.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202612-041|2026D64457": {
+      "sleutel": "vro|TZ202612-041|2026D64457",
+      "eerste_signalering": "2026-12-09T01:01:36.329092+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is volgcommissie",
+      "activiteitnummer": "2026A08908",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volkshuisvesting en Ruimtelijke Ordening (37020-XXII) voortzettting",
+      "activiteitdatum": "2026-12-03T10:16:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202612-041",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64457",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Toezegging, gedaan tijdens de begrotingsbehandeling Volkshuisvesting en Ruimtelijke Ordening op 3 december 2026, over veenweiden en Nota Ruimte",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "schriftelijk nader in te gaan op onderdelen van de Nota Ruimte die kunnen leiden tot voorzienbaarheid en daarmee gevolgen kunnen hebben voor de waarde van grond"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het debat over de begrotingsbehandeling Volkshuisvesting en Ruimtelijke Ordening 2027 van 3 december jl. heb ik aan het lid Wiersma en het lid Grinwis toegezegd (TZ202612-041) om schriftelijk nader in te gaan op onderdelen van de Nota Ruimte die kunnen leiden tot voorzienbaarheid en daarmee gevolgen kunnen hebben voor de waarde van grond."
+      ],
+      "motivering": "De minister heeft in de brief van 8 december 2026 volledig voldaan aan de toezegging door schriftelijk en uitgebreid in te gaan op de onderdelen van de Nota Ruimte over voorzienbaarheid en grondwaarde in veenweidegebieden.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het debat over de begrotingsbehandeling Volkshuisvesting en Ruimtelijke Ordening 2027 van 3 december jl. heb ik aan het lid Wiersma en het lid Grinwis toegezegd (TZ202612-041) om schriftelijk nader in te gaan op onderdelen van de Nota Ruimte die kunnen leiden tot voorzienbaarheid en daarmee gevolgen kunnen hebben voor de waarde van grond.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202610-078|2026D64465": {
+      "sleutel": "diza|TZ202610-078|2026D64465",
+      "eerste_signalering": "2026-12-09T01:03:13.788731+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A01661",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitaliserende overheid en toezicht",
+      "activiteitdatum": "2026-09-30T10:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202610-078",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64465",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Routekaart digitale autonomie overheid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "voortgang binnen de Nederlandse Digitaliseringsstrategie"
+      ],
+      "ontbrekende_onderdelen": [
+        "een brede voortgangsrapportage van de gehele Nederlandse Digitaliseringsstrategie"
+      ],
+      "bewijsfragmenten": [
+        "De komende periode staat in het teken van de verdere uitvoering van de routekaart binnen de Nederlandse Digitaliseringsstrategie (NDS)."
+      ],
+      "motivering": "Het document refereert aan de NDS en de uitvoering daarvan, maar de toezegging betreft een brede voortgangsrapportage van de Nederlandse Digitaliseringsstrategie voor het einde van het jaar, terwijl dit document specifiek over de routekaart digitale autonomie gaat.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De komende periode staat in het teken van de verdere uitvoering van de routekaart binnen de Nederlandse Digitaliseringsstrategie (NDS).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202611-138|2026D64299": {
+      "sleutel": "szw|TZ202611-138|2026D64299",
+      "eerste_signalering": "2026-12-09T01:03:48.764014+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2026A06402",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Inburgering en Integratie (beleidsartikel 13 begroting SZW)",
+      "activiteitdatum": "2026-11-16T10:00:00+01:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202611-138",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64299",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "In-en uitleenverbod vleessector",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Reactie voor het commissiedebat Arbeidsmigratie van 9 december"
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke beantwoording van de vraag van het lid Ceder over taaleisen en werkgevers"
+      ],
+      "bewijsfragmenten": [
+        "Hierbij voldoe ik aan het verzoek van uw commissie van 18 november jl. om, voor het commissiedebat Arbeidsmigratie van 9 december a.s., een reactie te geven op de brief van Vereniging van de Nederlandse Pluimveeverwerkende Industrie (NEPLUVI) te Veenendaal d.d. 29 oktober jl. over het uitzendverbod in de vleessector."
+      ],
+      "motivering": "De brief is weliswaar opgesteld voor het commissiedebat Arbeidsmigratie van 9 december naar aanleiding van een verzoek, maar de inhoud gaat specifiek over het uitzendverbod in de vleessector (naar aanleiding van de NEPLUVI-brief). De specifieke vraag van het lid Ceder over taaleisen en werkgevers wordt in de tekst niet behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hierbij voldoe ik aan het verzoek van uw commissie van 18 november jl. om, voor het commissiedebat Arbeidsmigratie van 9 december a.s., een reactie te geven op de brief van Vereniging van de Nederlandse Pluimveeverwerkende Industrie (NEPLUVI) te Veenendaal d.d. 29 oktober jl. over het uitzendverbod in de vleessector.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202606-126|2026D64608": {
+      "sleutel": "ienw|TZ202606-126|2026D64608",
+      "eerste_signalering": "2026-12-09T01:04:27.166495+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07711",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Externe veiligheid",
+      "activiteitdatum": "2026-06-10T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202606-126",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64608",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief omgevingsveiligheid 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verschaffen over de vraag of het ministerie een overzicht heeft van de nationale koppen op het gebied van de externe veiligheid."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De Kamer heeft gevraagd of er een overzicht is van alle nationale koppen op het gebied van externe veiligheid.",
+        "Bij de invoering en implementatie van deze richtlijn zijn geen aanvullende nationale eisen toegevoegd."
+      ],
+      "motivering": "In de brief wordt expliciet ingegaan op de vraag of er een overzicht is van nationale koppen op het gebied van externe veiligheid. Er wordt toegelicht dat voor externe veiligheid alleen de Europese Seveso III-richtlijn geldt en dat bij de invoering en implementatie hiervan geen aanvullende nationale eisen zijn toegevoegd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De Kamer heeft gevraagd of er een overzicht is van alle nationale koppen op het gebied van externe veiligheid.",
+            "geldig": true
+          },
+          {
+            "fragment": "Bij de invoering en implementatie van deze richtlijn zijn geen aanvullende nationale eisen toegevoegd.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
