@@ -5249,6 +5249,146 @@
       "onderwerp": "Ontwikkelingen Aanschafsubsidieregeling Zero-Emissie Trucks (AanZET)",
       "commissie_slug": "ienw",
       "commissie_afkorting": "I&W"
+    },
+    "kgg|2026D64997": {
+      "datum_verwerkt": "2026-12-10T05:11:01.607790+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Appreciatie amendementen ingediend bij de Ontwerpbegroting 2027 van Klimaat en Groene Groei XXIII",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "eu|2026D64809": {
+      "datum_verwerkt": "2026-12-10T05:11:19.339714+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Opvolging toezeggingen, gedaan tijdens het commissiedebat op 26 november 2026, over EU-uitbreiding ",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "jenv|2026D64983": {
+      "datum_verwerkt": "2026-12-10T05:11:37.610223+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Verslag JBZ-Raad 3-4 december 2026 en overige JBZ-ontwikkelingen",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "am|2026D64983": {
+      "datum_verwerkt": "2026-12-10T05:11:54.488017+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Verslag JBZ-Raad 3-4 december 2026 en overige JBZ-ontwikkelingen",
+      "commissie_slug": "am",
+      "commissie_afkorting": "AM"
+    },
+    "bho|2026D64720": {
+      "datum_verwerkt": "2026-12-10T05:12:12.299696+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Verslag Raad Buitenlandse Zaken Ontwikkeling 1 december 2026",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "lvvn|2026D65014": {
+      "datum_verwerkt": "2026-12-10T05:12:30.084510+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Appreciatie amendement van het lid Flach over middelen voor het vervolg op het praktijkprogramma plantgezondheid (Kamerstuk 37020-XIV-90)",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "biza|2026D64983": {
+      "datum_verwerkt": "2026-12-10T05:12:47.542477+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Verslag JBZ-Raad 3-4 december 2026 en overige JBZ-ontwikkelingen",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "vro|2026D63910": {
+      "datum_verwerkt": "2026-12-10T05:13:04.737455+00:00",
+      "documentdatum": "2026-12-07T00:00:00+01:00",
+      "onderwerp": "Voortgangsrapportage verward onbegrepen gedrag",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "fin|2026D65017": {
+      "datum_verwerkt": "2026-12-10T05:13:23.786488+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Monitoring van de effecten van de aanpak van belastingontwijking",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "diza|2026D64912": {
+      "datum_verwerkt": "2026-12-10T05:13:59.429964+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Inzicht in uitgaven digitalisering",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "def|2026D64943": {
+      "datum_verwerkt": "2026-12-10T05:14:19.572957+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Verzamelbrief ontwikkelingen veiligheid",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "vws|2026D64993": {
+      "datum_verwerkt": "2026-12-10T05:14:41.981906+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Inzet weerbare zorg",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ocw|2026D64928": {
+      "datum_verwerkt": "2026-12-10T05:14:59.570280+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Appreciatie gewijzigd amendement van de leden Stoffer en Van der plas over middelen voor extra opleidingsplaatsen tandheelkunde",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "ienw|2026D64756": {
+      "datum_verwerkt": "2026-12-10T05:15:17.951762+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Appreciatie van de motie van het lid Mathijsen c.s. over pleiten voor een zo snel mogelijk Europees verbod op pfas-houdende bestrijdingsmiddelen (Kamerstuk 21501-08-1069)",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "eu|2026D64720": {
+      "datum_verwerkt": "2026-12-10T05:15:34.701391+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Verslag Raad Buitenlandse Zaken Ontwikkeling 1 december 2026",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "am|2026D65001": {
+      "datum_verwerkt": "2026-12-10T05:15:51.198962+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "WODC-rapport inzake beweegredenen migratie (AMV)",
+      "commissie_slug": "am",
+      "commissie_afkorting": "AM"
+    },
+    "lvvn|2026D64756": {
+      "datum_verwerkt": "2026-12-10T05:16:09.009720+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Appreciatie van de motie van het lid Mathijsen c.s. over pleiten voor een zo snel mogelijk Europees verbod op pfas-houdende bestrijdingsmiddelen (Kamerstuk 21501-08-1069)",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "biza|2026D64912": {
+      "datum_verwerkt": "2026-12-10T05:16:25.808816+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Inzicht in uitgaven digitalisering",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "def|2026D64872": {
+      "datum_verwerkt": "2026-12-10T05:16:43.574690+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Integraal beleid burgerslachtoffers",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "vws|2026D64715": {
+      "datum_verwerkt": "2026-12-10T05:17:02.445870+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Reactie op de petitie ‘Schrap de bezuinigingen op de luisterlijn’",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
     }
   },
   "wacht_op_herhaling": {
@@ -5290,6 +5430,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "ienw"
+    "laatste_commissie_slug": "vws"
   }
 }

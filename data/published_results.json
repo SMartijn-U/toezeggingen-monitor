@@ -9843,6 +9843,455 @@
           }
         ]
       }
+    },
+    "eu|TZ202611-193|2026D64809": {
+      "sleutel": "eu|TZ202611-193|2026D64809",
+      "eerste_signalering": "2026-12-10T05:11:19.339734+00:00",
+      "commissie_id": "c58607ca-914d-4c14-b911-76ee39ca3dda",
+      "commissie_afkorting": "EU",
+      "commissie_naam": "Vaste commissie voor Europese Zaken",
+      "commissie_slug": "eu",
+      "selectiereden": "EU is voortouwcommissie",
+      "activiteitnummer": "2026A06007",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "EU-uitbreiding ",
+      "activiteitdatum": "2026-11-26T13:00:00+01:00",
+      "activiteitvoortouw": "EU",
+      "toezeggingnummer": "TZ202611-193",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64809",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Opvolging toezeggingen, gedaan tijdens het commissiedebat op 26 november 2026, over EU-uitbreiding ",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over de reikwijdte van het Tijdelijk sanctiebesluit en goederen die daaronder vallen."
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke informatie over export van goederen, aangezien de brief expliciet vermeldt dat het besluit geen verbod op uitvoer bevat."
+      ],
+      "bewijsfragmenten": [
+        "Het besluit bevat een douanemaatregel in de vorm van een invoerverbod alsmede diverse markttoezichtmaatregelen: een aankoopverbod, verkoopverbod en het verbod op het verlenen van tussenhandeldiensten.",
+        "Ten slotte bevat het besluit een verbod op omzeiling. Het besluit bevat geen verbod op uitvoer, waarbij uitvoer een douaneterm is die betekent dat goederen buiten het douanegebied van de Unie worden gebracht."
+      ],
+      "motivering": "De minister gaat in de brief in op het Tijdelijk sanctiebesluit onrechtmatige nederzettingen naar aanleiding van vragen tijdens het debat en voor de Europese Top van 17-18 december 2026. Ten aanzien van de specifiek toegezegde 'vraag over export van goederen' meldt de minister echter expliciet dat het besluit geen verbod op uitvoer bevat. Daarmee is dit onderdeel niet geleverd zoals bedoeld in de toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het besluit bevat een douanemaatregel in de vorm van een invoerverbod alsmede diverse markttoezichtmaatregelen: een aankoopverbod, verkoopverbod en het verbod op het verlenen van tussenhandeldiensten.",
+            "geldig": true
+          },
+          {
+            "fragment": "Ten slotte bevat het besluit een verbod op omzeiling. Het besluit bevat geen verbod op uitvoer, waarbij uitvoer een douaneterm is die betekent dat goederen buiten het douanegebied van de Unie worden gebracht.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "eu|TZ202611-191|2026D64809": {
+      "sleutel": "eu|TZ202611-191|2026D64809",
+      "eerste_signalering": "2026-12-10T05:11:19.339742+00:00",
+      "commissie_id": "c58607ca-914d-4c14-b911-76ee39ca3dda",
+      "commissie_afkorting": "EU",
+      "commissie_naam": "Vaste commissie voor Europese Zaken",
+      "commissie_slug": "eu",
+      "selectiereden": "EU is voortouwcommissie",
+      "activiteitnummer": "2026A06007",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "EU-uitbreiding ",
+      "activiteitdatum": "2026-11-26T13:00:00+01:00",
+      "activiteitvoortouw": "EU",
+      "toezeggingnummer": "TZ202611-191",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64809",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Opvolging toezeggingen, gedaan tijdens het commissiedebat op 26 november 2026, over EU-uitbreiding ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Schriftelijke terugkoppeling voor het debat over de Europese Top van 17-18 december over de vragen die zijn gesteld over de veiligheidsrisico’s bij toetreding van Oekraïne tot de EU."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat EU-uitbreiding van 26 november jl. heb ik toegezegd om terug te komen op een aantal onderwerpen, nog voor het plenaire debat op 10 december aanstaande over de Europese Raad van 17-18 december 2026.",
+        "Naar aanleiding van vragen van de leden Markuszower (groep Markuszower) en Van Houwelingen (Forum voor Democratie) informeer ik uw Kamer hierbij over hoe het kabinet aankijkt tegen EU-toetreding van Oekraïne en de eventuele veiligheidsrisico’s voor de Unie die hiermee gepaard gaan."
+      ],
+      "motivering": "De minister is in de brief voorafgaand aan het debat uitgebreid ingegaan op de gestelde vragen over de veiligheidsrisico's bij de toetreding van Oekraïne tot de EU, waarmee alle onderdelen van deze toezegging volledig zijn nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat EU-uitbreiding van 26 november jl. heb ik toegezegd om terug te komen op een aantal onderwerpen, nog voor het plenaire debat op 10 december aanstaande over de Europese Raad van 17-18 december 2026.",
+            "geldig": true
+          },
+          {
+            "fragment": "Naar aanleiding van vragen van de leden Markuszower (groep Markuszower) en Van Houwelingen (Forum voor Democratie) informeer ik uw Kamer hierbij over hoe het kabinet aankijkt tegen EU-toetreding van Oekraïne en de eventuele veiligheidsrisico’s voor de Unie die hiermee gepaard gaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202507-076|2026D64912": {
+      "sleutel": "diza|TZ202507-076|2026D64912",
+      "eerste_signalering": "2026-12-10T05:13:59.429981+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2025A02642",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Slotwet 2024, Jaarverslag 2024 en rapporten resultaten verantwoordingsonderzoek 2024 ARK over de ministeries van BZK en van EZK, voor zover het onderwerpen betreft die zien op digitalisering",
+      "activiteitdatum": "2025-06-30T18:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202507-076",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64912",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Inzicht in uitgaven digitalisering",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Rapportage aan de start van het parlementaire jaar die een vooruitblik geeft op lopende ICT-activiteiten en de uitgaven daaraan."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Aanvullend is aan uw Kamer toegezegd om vanaf 2026 aan de start van het parlementaire jaar een rapportage te sturen die een vooruitblik geeft op de lopende ICT-activiteiten.",
+        "U heeft op 28 oktober jl. de eerste rapportage van mij ontvangen."
+      ],
+      "motivering": "De staatssecretaris bevestigt in de brief dat er uitvoering is gegeven aan de toezeggingen, waaronder het sturen van de rapportage over voorgenomen ICT-activiteiten aan het begin van het parlementaire jaar (ontvangen op 28 oktober).",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Aanvullend is aan uw Kamer toegezegd om vanaf 2026 aan de start van het parlementaire jaar een rapportage te sturen die een vooruitblik geeft op de lopende ICT-activiteiten.",
+            "geldig": true
+          },
+          {
+            "fragment": "U heeft op 28 oktober jl. de eerste rapportage van mij ontvangen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202411-102|2026D64912": {
+      "sleutel": "diza|TZ202411-102|2026D64912",
+      "eerste_signalering": "2026-12-10T05:13:59.429989+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2024A05376",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetgevingsoverleg inzake de begrotingen BZK, JenV en EZ voor zover het onderwerpen betreft die zien op digitalisering.  ",
+      "activiteitdatum": "2024-11-11T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202411-102",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64912",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Inzicht in uitgaven digitalisering",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Afbakening en definitie van het begrip 'uitgaven/kosten aan digitalisering' geven aan de Kamer."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In de eerste plaats een afbakening van wat we verstaan onder de ‘uitgaven/kosten aan digitalisering’."
+      ],
+      "motivering": "Het document bevat een expliciete afbakening en definitie van wat verstaan wordt onder uitgaven en kosten aan digitalisering, waarmee deze toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de eerste plaats een afbakening van wat we verstaan onder de ‘uitgaven/kosten aan digitalisering’.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202609-065|2026D64943": {
+      "sleutel": "def|TZ202609-065|2026D64943",
+      "eerste_signalering": "2026-12-10T05:14:19.572980+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2026A04646",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Veiligheid en integriteit Defensie",
+      "activiteitdatum": "2026-09-10T15:00:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202609-065",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64943",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief ontwikkelingen veiligheid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informeren over de voortgang m.b.t. het beëindigen van het gebruik van tracking apps door Defensiepersoneel"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hiermee acht ik deze toezegging (TZ202609-065) afgedaan."
+      ],
+      "motivering": "In de brief wordt ingegaan op het risicogestuurde beleid rondom mobiele apparaten, het gebruik van een deny-lijst, het aanscherpen van het beleid rondom privé-apparaten en de inzet op digitale weerbaarheid en awareness-training. Daarmee is de toezegging volledig behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hiermee acht ik deze toezegging (TZ202609-065) afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202609-064|2026D64943": {
+      "sleutel": "def|TZ202609-064|2026D64943",
+      "eerste_signalering": "2026-12-10T05:14:19.572991+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2026A04646",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Veiligheid en integriteit Defensie",
+      "activiteitdatum": "2026-09-10T15:00:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202609-064",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64943",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief ontwikkelingen veiligheid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informeren over de vergelijking tussen de vroegere, traditionele, militaire opleiding en de huidige, modulaire, opleiding."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Uw Kamer informeerde naar het verschil in de vroegere, traditionele en de huidige opleidingen bij Defensie (TZ202609-064).",
+        "Hiermee beschouw ik de toezeggingen over dit onderwerp als gestand gedaan"
+      ],
+      "motivering": "De brief bevat een specifieke alinea waarin wordt ingegaan op het verschil tussen vroegere traditionele opleidingen en de huidige modulaire opleidingen bij Defensie.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Uw Kamer informeerde naar het verschil in de vroegere, traditionele en de huidige opleidingen bij Defensie (TZ202609-064).",
+            "geldig": true
+          },
+          {
+            "fragment": "Hiermee beschouw ik de toezeggingen over dit onderwerp als gestand gedaan",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202609-066|2026D64943": {
+      "sleutel": "def|TZ202609-066|2026D64943",
+      "eerste_signalering": "2026-12-10T05:14:19.572997+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2026A04646",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Veiligheid en integriteit Defensie",
+      "activiteitdatum": "2026-09-10T15:00:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202609-066",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64943",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief ontwikkelingen veiligheid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Ingaan op de voortgang m.b.t. de aanbevelingen in het OVV-rapport Oefenen in Balans (waarbij de rapportagevorm is aangepast)."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Dit zal – anders dan toegezegd tijdens het commissiedebat veiligheid en integriteit op 10 september 2026 - gebeuren in de bijlage bij het jaarverslag, in plaats van in de Stand van Defensie (TZ202609-066)."
+      ],
+      "motivering": "In het document wordt expliciet gerefereerd aan deze toezegging en wordt aangegeven waar en wanneer de rapportage plaatsvindt, inclusief een wijziging van de rapportagelocatie.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Dit zal – anders dan toegezegd tijdens het commissiedebat veiligheid en integriteit op 10 september 2026 - gebeuren in de bijlage bij het jaarverslag, in plaats van in de Stand van Defensie (TZ202609-066).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202609-059|2026D64943": {
+      "sleutel": "def|TZ202609-059|2026D64943",
+      "eerste_signalering": "2026-12-10T05:14:19.573003+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2026A04646",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Veiligheid en integriteit Defensie",
+      "activiteitdatum": "2026-09-10T15:00:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202609-059",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64943",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief ontwikkelingen veiligheid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Rapporteren over het herzien van het veiligheidsbeleid en de ontwikkeling van nieuwe meetindicatoren."
+      ],
+      "ontbrekende_onderdelen": [
+        "Definitieve rapportage in de Stand van Defensie over de geborgde effectiviteit."
+      ],
+      "bewijsfragmenten": [
+        "Het is om deze reden dat Defensie haar veiligheidsbeleid herziet.",
+        "In de Stand van Defensie voorjaar 2027 zal voor het een eerst over een of meer nieuwe indicatoren worden gerapporteerd."
+      ],
+      "motivering": "De brief rapporteert wel over de plannen rond de herziening van het veiligheidsbeleid en nieuwe meetindicatoren, maar de daadwerkelijke rapportage in de Stand van Defensie of bij de begroting wordt aangekondigd voor een later moment (voorjaar 2027).",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het is om deze reden dat Defensie haar veiligheidsbeleid herziet.",
+            "geldig": true
+          },
+          {
+            "fragment": "In de Stand van Defensie voorjaar 2027 zal voor het een eerst over een of meer nieuwe indicatoren worden gerapporteerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-008|2026D64993": {
+      "sleutel": "vws|TZ202606-008|2026D64993",
+      "eerste_signalering": "2026-12-10T05:14:41.981929+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03193",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefstijlpreventie",
+      "activiteitdatum": "2026-04-23T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-008",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64993",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Inzet weerbare zorg",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over stroomuitval, medische hulpmiddelen en afhankelijke personen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarnaast beschouwt het kabinet de toezegging om de Kamer te informeren over stroomuitval, wat gebeurt er met hulpmiddelen en met mensen die daarbij afhankelijk zijn van stroom als afgedaan."
+      ],
+      "motivering": "Het document vermeldt uitdrukkelijk dat de toezegging om te informeren over stroomuitval, medische hulpmiddelen en afhankelijke personen als afgedaan wordt beschouwd. Daarnaast wordt in de tekst inhoudelijk ingegaan op de marktconsultatie en vervolgstappen rondom stroomuitval en medische hulpmiddelen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast beschouwt het kabinet de toezegging om de Kamer te informeren over stroomuitval, wat gebeurt er met hulpmiddelen en met mensen die daarbij afhankelijk zijn van stroom als afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202610-263|2026D64993": {
+      "sleutel": "vws|TZ202610-263|2026D64993",
+      "eerste_signalering": "2026-12-10T05:14:41.981939+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2026A07510",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volksgezondheid, Welzijn en Sport (37020-XVI) voortzetting",
+      "activiteitdatum": "2026-10-15T10:30:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202610-263",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D64993",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "documentonderwerp": "Inzet weerbare zorg",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Brief in het najaar van 2026 met het plan met betrekking tot weerbare zorg"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief beschouwt het kabinet de mondelinge toezegging van de minister van VWS tijdens de begrotingsbehandeling van VWS op 28 oktober 2026, om in het najaar van 2026 een brief te sturen met daarin het plan met betrekking tot weerbare zorg, als afgedaan."
+      ],
+      "motivering": "Het document betreft expliciet de aangekondigde brief over weerbare zorg en stelt vast dat hiermee de mondelinge toezegging tijdens de begrotingsbehandeling op 28 oktober 2026 is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief beschouwt het kabinet de mondelinge toezegging van de minister van VWS tijdens de begrotingsbehandeling van VWS op 28 oktober 2026, om in het najaar van 2026 een brief te sturen met daarin het plan met betrekking tot weerbare zorg, als afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
