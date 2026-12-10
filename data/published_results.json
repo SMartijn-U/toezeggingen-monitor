@@ -10292,6 +10292,48 @@
           }
         ]
       }
+    },
+    "biza|TZ202610-044|2026D65032": {
+      "sleutel": "biza|TZ202610-044|2026D65032",
+      "eerste_signalering": "2026-12-10T09:11:24.419094+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A00750",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "IVD-aangelegenheden",
+      "activiteitdatum": "2026-09-03T10:00:00+02:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202610-044",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65032",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "documentonderwerp": "Beleidsregels publiek-private samenwerking in het cyberdomein ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "het toezenden van de beleidsregels publiek-private samenwerking in het cyberdomein aan de Kamer"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Deze beleidsregels publiek-private samenwerking cyber onder de Wet op de Inlichtingen- en Veiligheidsdiensten 2017 (hierna: Wiv 2017) zijn eerder in onze gezamenlijk brief van 17 februari 2025 aangekondigd en hiermee voldoen we aan de gedane toezegging tijdens het IVD-debat van 3 september 2026."
+      ],
+      "motivering": "De bewindspersonen bieden de beleidsregels publiek-private samenwerking aan de Kamer aan in deze brief van 10 december 2026 en verwijzen daarbij expliciet naar de toezegging gedaan tijdens het IVD-debat van 3 september 2026 (TZ202610-044), waarmee hiermee aan de toezegging is voldaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Deze beleidsregels publiek-private samenwerking cyber onder de Wet op de Inlichtingen- en Veiligheidsdiensten 2017 (hierna: Wiv 2017) zijn eerder in onze gezamenlijk brief van 17 februari 2025 aangekondigd en hiermee voldoen we aan de gedane toezegging tijdens het IVD-debat van 3 september 2026.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

@@ -5389,6 +5389,69 @@
       "onderwerp": "Reactie op de petitie ‘Schrap de bezuinigingen op de luisterlijn’",
       "commissie_slug": "vws",
       "commissie_afkorting": "VWS"
+    },
+    "eu|2026D64983": {
+      "datum_verwerkt": "2026-12-10T09:10:46.735065+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Verslag JBZ-Raad 3-4 december 2026 en overige JBZ-ontwikkelingen",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "am|2026D63628": {
+      "datum_verwerkt": "2026-12-10T09:11:03.824761+00:00",
+      "documentdatum": "2026-12-04T00:00:00+01:00",
+      "onderwerp": "Fiche: Verordening Digitalisering terugkeerprocedure",
+      "commissie_slug": "am",
+      "commissie_afkorting": "AM"
+    },
+    "biza|2026D65032": {
+      "datum_verwerkt": "2026-12-10T09:11:24.419073+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Beleidsregels publiek-private samenwerking in het cyberdomein ",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "vro|2026D65035": {
+      "datum_verwerkt": "2026-12-10T09:11:43.768861+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Appreciatie amendement van de leden Klaver en Dassen over aanvullende middelen voor de verduurzaming van huizen, via het SPUK Lokale Aanpak Isolatie (Kamerstuk 37020-XXII-51)",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "diza|2026D65032": {
+      "datum_verwerkt": "2026-12-10T09:12:01.498731+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Beleidsregels publiek-private samenwerking in het cyberdomein ",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "def|2026D65032": {
+      "datum_verwerkt": "2026-12-10T09:12:19.264025+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Beleidsregels publiek-private samenwerking in het cyberdomein ",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "vws|2026D65006": {
+      "datum_verwerkt": "2026-12-10T09:12:36.965372+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Ontwerpregeling Verlenging Subsidie medisch noodzakelijke zorg aan onverzekerden 2027-2030 (SOV)",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "am|2026D65016": {
+      "datum_verwerkt": "2026-12-10T09:12:54.009520+00:00",
+      "documentdatum": "2026-12-09T00:00:00+01:00",
+      "onderwerp": "Appreciatie gewijzigd amendement van de leden Ceulemans en Boomsma over middelen voor een herbeoordelingsunit bij de IND voor de terugkeer van Syrische statushouders (37020-XX-41) ",
+      "commissie_slug": "am",
+      "commissie_afkorting": "AM"
+    },
+    "biza|2026D65039": {
+      "datum_verwerkt": "2026-12-10T09:13:12.327756+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Aanbod vertrouwelijke technische briefing inzake normalisering rechts-extremistisch gedachtegoed en intredepolitiek",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
     }
   },
   "wacht_op_herhaling": {
@@ -5430,6 +5493,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "vws"
+    "laatste_commissie_slug": "biza"
   }
 }
