@@ -10334,6 +10334,225 @@
           }
         ]
       }
+    },
+    "fin|TZ202603-042|2026D65300": {
+      "sleutel": "fin|TZ202603-042|2026D65300",
+      "eerste_signalering": "2026-12-11T07:16:01.537298+00:00",
+      "commissie_id": "d38afba0-042f-4f3b-b0c8-b2df24eba6a7",
+      "commissie_afkorting": "FIN",
+      "commissie_naam": "Vaste commissie voor Financiën",
+      "commissie_slug": "fin",
+      "selectiereden": "FIN is voortouwcommissie",
+      "activiteitnummer": "2026A01040",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Fiscaliteit",
+      "activiteitdatum": "2026-03-11T13:00:00+01:00",
+      "activiteitvoortouw": "FIN",
+      "toezeggingnummer": "TZ202603-042",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65300",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken suikerbelastingen",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken over de suikerbelasting op alcoholvrije dranken ter vervanging van de verbruiksbelasting"
+      ],
+      "ontbrekende_onderdelen": [
+        "Nadere informatie over het specifieke onderzoek naar de gedifferentieerde verbruiksbelasting op alcoholvrije dranken zoals in de oorspronkelijke toezegging gevraagd"
+      ],
+      "bewijsfragmenten": [
+        "Met deze brief informeren wij u over de stand van zaken met betrekking tot de uitwerking van beide maatregelen, inclusief de keuzes die het kabinet voorstelt en de onderliggende overwegingen."
+      ],
+      "motivering": "Het document behandelt uitgebreid de omzetting van de verbruiksbelasting van alcoholvrije dranken naar een suikerbelasting op alcoholvrije dranken (scenario III). Het specifieke onderzoek naar de gedifferentieerde verbruiksbelasting wordt echter niet expliciet gerapporteerd op de manier die in de oorspronkelijke toezegging werd gevraagd, hoewel wel algemene stand van zaken en keuzes worden gedeeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief informeren wij u over de stand van zaken met betrekking tot de uitwerking van beide maatregelen, inclusief de keuzes die het kabinet voorstelt en de onderliggende overwegingen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-145|2026D65300": {
+      "sleutel": "vws|TZ202606-145|2026D65300",
+      "eerste_signalering": "2026-12-11T07:16:58.045170+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03112",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Arbeidsmarktbeleid in de zorg",
+      "activiteitdatum": "2026-06-08T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-145",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65300",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken suikerbelastingen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren inzake de uitwerking van de motie-Stoffer."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ook komt het kabinet met deze brief terug op de motie van het lid Stoffer, waarin het kabinet is verzocht de varianten van de suikerbelasting op eetwaren verder toe te lichten aan de hand van verschillende aspecten genoemd in de motie."
+      ],
+      "motivering": "De brief behandelt uitgebreid de aspecten uit de motie van het lid Stoffer en geeft per aspect een toelichting, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ook komt het kabinet met deze brief terug op de motie van het lid Stoffer, waarin het kabinet is verzocht de varianten van de suikerbelasting op eetwaren verder toe te lichten aan de hand van verschillende aspecten genoemd in de motie.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-002|2026D65300": {
+      "sleutel": "vws|TZ202606-002|2026D65300",
+      "eerste_signalering": "2026-12-11T07:16:58.045190+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03193",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefstijlpreventie",
+      "activiteitdatum": "2026-04-23T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-002",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65300",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken suikerbelastingen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren inzake suikerbelasting en de uitwerking van diverse scenario's."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Voor de zomer is uw Kamer geïnformeerd over de stand van zaken van de suikerbelasting op eetwaren en de omzetting van de verbruiksbelasting van alcoholvrije dranken naar een suikerbelasting op alcoholvrije dranken."
+      ],
+      "motivering": "In de brief wordt gerefereerd aan de eerdere zomerbrief en wordt bovendien in de huidige brief uitvoerig ingegaan op de suikerbelasting en de uitwerking van de diverse scenario's.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voor de zomer is uw Kamer geïnformeerd over de stand van zaken van de suikerbelasting op eetwaren en de omzetting van de verbruiksbelasting van alcoholvrije dranken naar een suikerbelasting op alcoholvrije dranken.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-165|2026D65391": {
+      "sleutel": "ienw|TZ202610-165|2026D65391",
+      "eerste_signalering": "2026-12-11T07:17:55.173369+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is volgcommissie",
+      "activiteitnummer": "2026A06363",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Wijziging van de Wet luchtvaart in verband met de verankering van de Maatschappelijke Raad Schiphol (36655) antwoord 1e termijn + rest",
+      "activiteitdatum": "2026-09-23T18:30:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202610-165",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65391",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "documentonderwerp": "Veertiende voortgangsbrief Programma Omgeving Luchthaven Schiphol",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Het schriftelijk verslag van de logeerpartij bij een lid van de MRS in Zwanenburg en van het gesprek met vertegenwoordigers van de Aalsmeerbaan de ochtend daarop."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het debat van 23 september over de wijziging van de Wet Luchtvaart in verband met de wettelijke verankering van de Maatschappelijke Raad Schiphol (MRS) en de Commissies Regionaal Overleg (CRO’s) is toegezegd de Kamer te informeren over de overnachting bij een MRS-lid in Zwanenburg en het bezoek aan de omgeving van de Aalsmeerbaan de volgende ochtend.",
+        "Met deze terugkoppeling beschouw ik deze toezegging als afgedaan."
+      ],
+      "motivering": "Het document bevat een gedetailleerd verslag over de overnachting bij een MRS-lid in Zwanenburg en het werkbezoek aan de omgeving van de Aalsmeerbaan met bewoners de volgende ochtend. Hiermee zijn alle onderdelen van de toezegging volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het debat van 23 september over de wijziging van de Wet Luchtvaart in verband met de wettelijke verankering van de Maatschappelijke Raad Schiphol (MRS) en de Commissies Regionaal Overleg (CRO’s) is toegezegd de Kamer te informeren over de overnachting bij een MRS-lid in Zwanenburg en het bezoek aan de omgeving van de Aalsmeerbaan de volgende ochtend.",
+            "geldig": true
+          },
+          {
+            "fragment": "Met deze terugkoppeling beschouw ik deze toezegging als afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202604-196|2026D65153": {
+      "sleutel": "jenv|TZ202604-196|2026D65153",
+      "eerste_signalering": "2026-12-11T07:20:37.992554+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A02098",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Personen- en familierecht",
+      "activiteitdatum": "2026-04-16T14:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202604-196",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65153",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "documentonderwerp": "Voortgang Ouderschapsverordening",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Aansluiting van de concepttekst van de verordening bij het Wetsvoorstel kind, draagmoederschap en afstamming"
+      ],
+      "ontbrekende_onderdelen": [
+        "De kabinetsreactie op de wetenschapstoets en de reflectie van het lid Diederik van Dijk"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast sluit de concepttekst van de verordening aan bij het Wetsvoorstel kind, draagmoederschap en afstamming."
+      ],
+      "motivering": "Het document bespreekt weliswaar de relatie met het wetsvoorstel over kind, draagmoederschap en afstamming, maar de specifieke kabinetsreactie op de wetenschapstoets en de reflectie van het lid Diederik van Dijk wordt in het document niet gegeven.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast sluit de concepttekst van de verordening aan bij het Wetsvoorstel kind, draagmoederschap en afstamming.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

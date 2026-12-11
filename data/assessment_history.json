@@ -5452,6 +5452,146 @@
       "onderwerp": "Aanbod vertrouwelijke technische briefing inzake normalisering rechts-extremistisch gedachtegoed en intredepolitiek",
       "commissie_slug": "biza",
       "commissie_afkorting": "BIZA"
+    },
+    "fin|2026D65300": {
+      "datum_verwerkt": "2026-12-11T07:16:01.537275+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Stand van zaken suikerbelastingen",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "jenv|2026D65158": {
+      "datum_verwerkt": "2026-12-11T07:16:39.992588+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Beleidsreactie WODC-onderzoek Toepassing, bijdrage en gevolgen van artikel 13b Opiumwet",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D65300": {
+      "datum_verwerkt": "2026-12-11T07:16:58.045149+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Stand van zaken suikerbelastingen",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "def|2026D65239": {
+      "datum_verwerkt": "2026-12-11T07:17:16.740204+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Werkbezoeken mogelijkheid tot ambtelijke contacten en jaaroverzicht brieven 2027",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "kr|2026D65338": {
+      "datum_verwerkt": "2026-12-11T07:17:34.461716+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Beantwoording vragen commissie over de basisbescherming van persoonsgegevens in het Koninkrijk n.a.v. Interparlementair Koninkrijksoverleg (IPKO) juni 2026",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
+    },
+    "ienw|2026D65391": {
+      "datum_verwerkt": "2026-12-11T07:17:55.173352+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Veertiende voortgangsbrief Programma Omgeving Luchthaven Schiphol",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "buza|2026D65071": {
+      "datum_verwerkt": "2026-12-11T07:18:12.408631+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Addendum Schriftelijk overleg Raad Buitenlandse Zaken van 14 december 2026 (Kamerstuk 21501-02-3515)",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "biza|2026D65183": {
+      "datum_verwerkt": "2026-12-11T07:18:30.658986+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Analyse herindelingsbeleid",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "jenv|2026D65338": {
+      "datum_verwerkt": "2026-12-11T07:18:49.036310+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Beantwoording vragen commissie over de basisbescherming van persoonsgegevens in het Koninkrijk n.a.v. Interparlementair Koninkrijksoverleg (IPKO) juni 2026",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D65219": {
+      "datum_verwerkt": "2026-12-11T07:19:05.938569+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Appreciatie amendementen Ontwerpbegroting VWS 2027",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "def|2026D65403": {
+      "datum_verwerkt": "2026-12-11T07:19:24.612443+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie inzake het Woo-besluit over Nederlanders bij het Israëlische leger (IDF)",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "kr|2026D65400": {
+      "datum_verwerkt": "2026-12-11T07:19:41.673092+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Onthouding van goedkeuring begroting 2027 van Bonaire",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
+    },
+    "ienw|2026D65330": {
+      "datum_verwerkt": "2026-12-11T07:19:59.437493+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over gesprek over rijbewijskeuringen",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D65153": {
+      "datum_verwerkt": "2026-12-11T07:20:37.992534+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Voortgang Ouderschapsverordening",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D65335": {
+      "datum_verwerkt": "2026-12-11T07:20:54.897211+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Advies programma Fundament onder IV en Toezicht IGJ ",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "def|2026D65186": {
+      "datum_verwerkt": "2026-12-11T07:21:12.220527+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Update energiezekerheid en verkenning launching customer voor e-SAF ",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "ienw|2026D65267": {
+      "datum_verwerkt": "2026-12-11T07:21:30.475312+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Voornaamste budgettaire mutaties van het Ministerie van Infrastructuur en Waterstaat sinds de tweede  suppletoire begroting 2026",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D65246": {
+      "datum_verwerkt": "2026-12-11T07:21:47.560413+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "WODC-evaluatie Wet herziening beslag- en executierecht",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ienw|2026D65369": {
+      "datum_verwerkt": "2026-12-11T07:22:06.182757+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Voortgang strategische aanpak batterijen 2026",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "ienw|2026D65380": {
+      "datum_verwerkt": "2026-12-11T07:22:23.430269+00:00",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over een reactie op het Tussenrapport EU-rapporteur Klimaatadaptatie",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
     }
   },
   "wacht_op_herhaling": {
@@ -5493,6 +5633,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "biza"
+    "laatste_commissie_slug": "ienw"
   }
 }
