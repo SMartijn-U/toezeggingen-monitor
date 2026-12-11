@@ -10553,6 +10553,50 @@
           }
         ]
       }
+    },
+    "ienw|TZ202606-117|2026D65382": {
+      "sleutel": "ienw|TZ202606-117|2026D65382",
+      "eerste_signalering": "2026-12-11T10:46:09.359951+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07711",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Externe veiligheid",
+      "activiteitdatum": "2026-06-10T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202606-117",
+      "status_registratie": "Deels Afgedaan",
+      "documentnummer": "2026D65382",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-10T00:00:00+01:00",
+      "documentonderwerp": "Beleidsreactie op het rapport 'De prijs van watervervuiling' van Natuur & Milieu",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Inschatting van mogelijkheden om nationaal PFAS terug te dringen en welke stappen hiertoe zouden moeten worden gezet"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een reactie op de oproep van de VNG"
+      ],
+      "bewijsfragmenten": [
+        "Dit is in het bijzonder een aandachtspunt bij stoffen als PFAS en andere microverontreinigingen."
+      ],
+      "motivering": "Het document noemt weliswaar PFAS en de complexiteit rond meetbaarheid en handhaafbaarheid, maar gaat niet in op de specifieke oproep van de VNG.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Dit is in het bijzonder een aandachtspunt bij stoffen als PFAS en andere microverontreinigingen.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
