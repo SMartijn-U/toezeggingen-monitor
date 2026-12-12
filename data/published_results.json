@@ -11525,6 +11525,589 @@
           }
         ]
       }
+    },
+    "vro|TZ202609-100|2026D65683": {
+      "sleutel": "vro|TZ202609-100|2026D65683",
+      "eerste_signalering": "2026-12-12T10:52:06.254956+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2025A05305",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Volkshuisvesting en fiscaliteit",
+      "activiteitdatum": "2026-09-24T17:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202609-100",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65683",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Hoofdlijnen stelsel passende huurcontracten",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een brief met de Kamer over de voortgang van het wetsvoorstel passende huurcontracten."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief informeer ik uw Kamer over de uitkomsten van deze verkenning en geef ik mijn visie op het vraagstuk rond passende huurcontracten."
+      ],
+      "motivering": "De minister informeert de Kamer in deze brief van 11 december 2026 uitgebreid over de uitkomsten van de verkenning en de hoofdlijnen van het wetsvoorstel passende huurcontracten, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief informeer ik uw Kamer over de uitkomsten van deze verkenning en geef ik mijn visie op het vraagstuk rond passende huurcontracten.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202606-028|2026D65683": {
+      "sleutel": "vro|TZ202606-028|2026D65683",
+      "eerste_signalering": "2026-12-12T10:52:06.254973+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2025A08438",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Voorhang van het Besluit aanpassing regelgeving verhuur",
+      "activiteitdatum": "2026-06-03T12:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202606-028",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65683",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Hoofdlijnen stelsel passende huurcontracten",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een verkenning naar mogelijkheden om tijdelijke huurcontracten uit te breiden."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Om te bepalen in welke situaties dat aan de orde is, heb ik deze zomer een verkenning uitgevoerd naar waar het huidige stelsel van huurcontracten knelt."
+      ],
+      "motivering": "De minister heeft de verkenning naar de werking van het stelsel van huurcontracten en de uitbreidingsmogelijkheden voor tijdelijke verhuur in dit document volledig gedeeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Om te bepalen in welke situaties dat aan de orde is, heb ik deze zomer een verkenning uitgevoerd naar waar het huidige stelsel van huurcontracten knelt.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202610-218|2026D65756": {
+      "sleutel": "biza|TZ202610-218|2026D65756",
+      "eerste_signalering": "2026-12-12T10:52:23.203105+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A05169",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Grondwet en democratische rechtsstaat",
+      "activiteitdatum": "2026-10-27T16:30:00+01:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202610-218",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65756",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Batenonderzoek voorstel Wet Versterking waarborgfunctie Awb",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over het onderzoek naar de baten bij de Algemene wet bestuursrecht"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Zoals ik heb toegezegd in het commissiedebat met de vaste commissie Binnenlandse Zaken op 27 oktober 2026, zend ik u de uitkomsten van het onderzoek naar de baten van het voorstel Wet versterking waarborgfunctie Awb, opgesteld door SEO Economisch Onderzoek."
+      ],
+      "motivering": "De minister heeft de uitkomsten van het onderzoek naar de baten van het voorstel Wet versterking waarborgfunctie Awb toegezonden aan de Kamer, waarmee de inhoudelijke verplichting volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zoals ik heb toegezegd in het commissiedebat met de vaste commissie Binnenlandse Zaken op 27 oktober 2026, zend ik u de uitkomsten van het onderzoek naar de baten van het voorstel Wet versterking waarborgfunctie Awb, opgesteld door SEO Economisch Onderzoek.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202610-078|2026D65620": {
+      "sleutel": "diza|TZ202610-078|2026D65620",
+      "eerste_signalering": "2026-12-12T10:52:43.899379+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A01661",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitaliserende overheid en toezicht",
+      "activiteitdatum": "2026-09-30T10:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202610-078",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65620",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Moties en toezeggingen digitalisering EZK Q4 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de ontwikkelingen in de portefeuille digitalisering en specifieke onderdelen zoals AI, digitaal burgerschap en de Nederlandse Digitale Dienst."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een algehele voortgangsrapportage over de uitvoering van de volledige Nederlandse Digitaliseringsstrategie."
+      ],
+      "bewijsfragmenten": [
+        "Met deze brief informeer ik uw Kamer over de ontwikkelingen in mijn portefeuille die ik voor het kerstreces aan u zou doen toekomen."
+      ],
+      "motivering": "De brief behandelt diverse specifieke onderwerpen zoals kunstmatige intelligentie, digitaal burgerschap en de Nederlandse Digitale Dienst, maar biedt geen brede, integrale voortgangsrapportage over de volledige uitvoering van de Nederlandse Digitaliseringsstrategie.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief informeer ik uw Kamer over de ontwikkelingen in mijn portefeuille die ik voor het kerstreces aan u zou doen toekomen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202604-187|2026D65620": {
+      "sleutel": "diza|TZ202604-187|2026D65620",
+      "eerste_signalering": "2026-12-12T10:52:43.899396+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A01146",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitale infrastructuur en economie",
+      "activiteitdatum": "2026-04-08T10:45:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202604-187",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65620",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Moties en toezeggingen digitalisering EZK Q4 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Terugkomen op de rol van de Nederlandse overheid als launching customer.",
+        "Terugkomen op de te starten Digitale Dienst."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Conform mijn toezegging in de Kamerbrief strategische inzet digitalisering ontvangt uw Kamer met deze brief ook de eerste geleerde lessen rondom de Nederlandse Digitale Dienst (NLDD).",
+        "De Nederlandse Digitale Dienst (NLDD) is deze zomer gestart."
+      ],
+      "motivering": "De brief gaat uitvoerig in op de start, de geleerde lessen, de positionering en de praktische projecten van de Nederlandse Digitale Dienst (NLDD) en raakt hiermee de verplichting om in de brief terug te komen op de Digitale Dienst en de overheid als launching customer (zoals bij de soevereine overheidscloud).",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Conform mijn toezegging in de Kamerbrief strategische inzet digitalisering ontvangt uw Kamer met deze brief ook de eerste geleerde lessen rondom de Nederlandse Digitale Dienst (NLDD).",
+            "geldig": true
+          },
+          {
+            "fragment": "De Nederlandse Digitale Dienst (NLDD) is deze zomer gestart.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202510-142|2026D65620": {
+      "sleutel": "diza|TZ202510-142|2026D65620",
+      "eerste_signalering": "2026-12-12T10:52:43.899406+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2025A03825",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Nederlandse Digitaliseringsstrategie",
+      "activiteitdatum": "2025-09-29T10:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202510-142",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65620",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Moties en toezeggingen digitalisering EZK Q4 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De verkenning naar de ontwikkeling van een soevereine overheidscloud."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Het meest zichtbare voorbeeld is de proof of concept van de soevereine overheidscloud. Tijdens het zogeheten Fieldlab dat door de NLDD in november werd georganiseerd, is deze beproefd en positief ontvangen."
+      ],
+      "motivering": "Het document rapporteert over de verkenning en de 'proof of concept' van de soevereine overheidscloud en de resultaten van het Fieldlab.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het meest zichtbare voorbeeld is de proof of concept van de soevereine overheidscloud. Tijdens het zogeheten Fieldlab dat door de NLDD in november werd georganiseerd, is deze beproefd en positief ontvangen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202610-080|2026D65620": {
+      "sleutel": "diza|TZ202610-080|2026D65620",
+      "eerste_signalering": "2026-12-12T10:52:43.899414+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A01661",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitaliserende overheid en toezicht",
+      "activiteitdatum": "2026-09-30T10:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202610-080",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65620",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Moties en toezeggingen digitalisering EZK Q4 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over een verdere uitwerking van de inrichting en positionering van de Nederlandse Digitale Dienst."
+      ],
+      "ontbrekende_onderdelen": [
+        "Het invoeren en toetsen van open standaarden.",
+        "De financieringsdrempel van projecten.",
+        "Het mandaat dat verleend wordt."
+      ],
+      "bewijsfragmenten": [
+        "Ten eerste, de positionering van de NLDD als technisch-vaardig team in het hart van beleid, is bij de start van de NLDD erg waardevol."
+      ],
+      "motivering": "De brief geeft wel inzicht in de geleerde lessen en de positionering van de NLDD, maar gaat niet of nauwelijks in op specifieke elementen zoals het invoeren en toetsen van open standaarden, de financieringsdrempel voor projecten en het verleende mandaat.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ten eerste, de positionering van de NLDD als technisch-vaardig team in het hart van beleid, is bij de start van de NLDD erg waardevol.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202402-142|2026D65751": {
+      "sleutel": "vws|TZ202402-142|2026D65751",
+      "eerste_signalering": "2026-12-12T10:53:21.262284+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2024A00497",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volksgezondheid, Welzijn en Sport  (36410-XVI) antwoord 1e TK + rest",
+      "activiteitdatum": "2024-01-25T15:45:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202402-142",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65751",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken beëindiging stichting Q- en C-support",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over post-covid en de opvolging hiervan"
+      ],
+      "ontbrekende_onderdelen": [
+        "De integrale voortgangsrapportage over alle gemaakte afspraken rondom post-covid"
+      ],
+      "bewijsfragmenten": [
+        "In de Kamerbrief van 9 oktober jl. heeft het kabinet zijn visie uiteengezet over hoe wordt toegewerkt naar de structurele inbedding van zorg en ondersteuning binnen de reguliere stelsels voor mensen met PAIS."
+      ],
+      "motivering": "Het document behandelt specifieke onderdelen rondom post-covid en PAIS, zoals de stichting Q- en C-support en de expertisecentra, maar het vormt geen volledige voortgangsbrief over alle gemaakte afspraken rondom Post-Covid.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de Kamerbrief van 9 oktober jl. heeft het kabinet zijn visie uiteengezet over hoe wordt toegewerkt naar de structurele inbedding van zorg en ondersteuning binnen de reguliere stelsels voor mensen met PAIS.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-015|2026D65722": {
+      "sleutel": "ienw|TZ202610-015|2026D65722",
+      "eerste_signalering": "2026-12-12T10:55:11.654554+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02089",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Maritiem",
+      "activiteitdatum": "2026-09-30T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-015",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65722",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief Toezeggingen maritieme sector 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer per brief informeren over het gesprek met de staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur over schelpenwinning, ankeren en de veiligheidsregeling voor vissers bij de ILT."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het Commissiedebat Maritiem van 30 september jl. heb ik aan het lid Wiersma (BBB) toegezegd de Kamer per brief te informeren over het gesprek dat ik heb gevoerd met de staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur over schelpenwinning, ankeren en de veiligheidsregeling voor vissers bij de ILT."
+      ],
+      "motivering": "De minister heeft in de brief specifiek gerapporteerd over het gevoerde gesprek met de staatssecretaris van LVVN en de problematiek rondom de rustperiode voor vissers toegelicht.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het Commissiedebat Maritiem van 30 september jl. heb ik aan het lid Wiersma (BBB) toegezegd de Kamer per brief te informeren over het gesprek dat ik heb gevoerd met de staatssecretaris van Landbouw, Visserij, Voedselzekerheid en Natuur over schelpenwinning, ankeren en de veiligheidsregeling voor vissers bij de ILT.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202410-077|2026D65762": {
+      "sleutel": "lvvn|TZ202410-077|2026D65762",
+      "eerste_signalering": "2026-12-12T10:56:03.339531+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2024A05759",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Tuinbouw, visserij en biotechnologie",
+      "activiteitdatum": "2024-10-03T13:15:00+02:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202410-077",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65762",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief Voedselzekerheidsagenda",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Het onderbrengen van zaadveredelingsbedrijven onder de wet Vifo."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Per 1 januari treedt de wijziging van het Besluit toepassingsbereik sensitieve technologie in werking. Hierdoor zullen nieuwe technologiegebieden gaan vallen onder het toepassingsbereik van de Wet veiligheidstoets investeringen, fusies en overnames (Wet vifo).",
+        "Voor mijn departement zijn de volgende relevante technologiegebieden toegevoegd: biotechnologie, artificiële intelligentie, nanotechnologie en sensor- en navigatietechnologie. Met deze ontwikkeling geeft het kabinet invulling aan de motie Meulenkamp c.s. om onder meer groente- en zaadveredelingsbedrijven onder het stelstel toetsing investeringen te laten vallen."
+      ],
+      "motivering": "De staatssecretaris heeft in de brief gerapporteerd over de wijziging van het Besluit toepassingsbereik sensitieve technologie waardoor groente- en zaadveredelingsbedrijven onder het stelsel van de Wet vifo vallen. Hiermee is het inhoudelijke deel van de toezegging volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Per 1 januari treedt de wijziging van het Besluit toepassingsbereik sensitieve technologie in werking. Hierdoor zullen nieuwe technologiegebieden gaan vallen onder het toepassingsbereik van de Wet veiligheidstoets investeringen, fusies en overnames (Wet vifo).",
+            "geldig": true
+          },
+          {
+            "fragment": "Voor mijn departement zijn de volgende relevante technologiegebieden toegevoegd: biotechnologie, artificiële intelligentie, nanotechnologie en sensor- en navigatietechnologie. Met deze ontwikkeling geeft het kabinet invulling aan de motie Meulenkamp c.s. om onder meer groente- en zaadveredelingsbedrijven onder het stelstel toetsing investeringen te laten vallen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202610-017|2026D65762": {
+      "sleutel": "lvvn|TZ202610-017|2026D65762",
+      "eerste_signalering": "2026-12-12T10:56:03.339549+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2026A03083",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Voedselzekerheid",
+      "activiteitdatum": "2026-09-23T14:00:00+02:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202610-017",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65762",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief Voedselzekerheidsagenda",
+      "oordeel": "waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een voortgangsbrief inzake voedselzekerheid aan de Kamer sturen.",
+        "Ingaan op hetgeen de genodigden van het rondetafelgesprek Voedselzekerheid hebben ingebracht."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief informeer ik uw Kamer, conform mijn toezegging in de aankondigingsbrief, over de voortgang van de ontwikkeling van de Voedselzekerheidsagenda.",
+        "In het Commissiedebat van 23 september 2026 heb ik op verzoek van Kamerlid Kostiç heb toegezegd te zullen reflecteren op het belang van plantaardige productie voor het verminderen van landgebruik en importafhankelijkheden, zoals dat aan een orde was in een Rondetafelgesprek in uw Kamer."
+      ],
+      "motivering": "De staatssecretaris heeft de voortgangsbrief over de Voedselzekerheidsagenda verstuurd vóór het einde van 2026 en daarin inhoudelijk gereflecteerd op het belang van plantaardige productie naar aanleiding van het rondetafelgesprek.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief informeer ik uw Kamer, conform mijn toezegging in de aankondigingsbrief, over de voortgang van de ontwikkeling van de Voedselzekerheidsagenda.",
+            "geldig": true
+          },
+          {
+            "fragment": "In het Commissiedebat van 23 september 2026 heb ik op verzoek van Kamerlid Kostiç heb toegezegd te zullen reflecteren op het belang van plantaardige productie voor het verminderen van landgebruik en importafhankelijkheden, zoals dat aan een orde was in een Rondetafelgesprek in uw Kamer.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202609-100|2026D65685": {
+      "sleutel": "vro|TZ202609-100|2026D65685",
+      "eerste_signalering": "2026-12-12T10:56:41.668738+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2025A05305",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Volkshuisvesting en fiscaliteit",
+      "activiteitdatum": "2026-09-24T17:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202609-100",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65685",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Appreciatie en opvolging conclusies en aanbevelingen evaluatie Wet goed verhuurderschap",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over en de voortgang rondom het wetsvoorstel passende huurcontracten in relatie tot huurcontracten naar aard van korte duur."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een algehele voortgangsrapportage specifiek gewijd aan de bredere status van het wetsvoorstel passende huurcontracten."
+      ],
+      "bewijsfragmenten": [
+        "Met het wetsvoorstel passende huurcontracten normeer ik het gebruik van verhuur 'naar aard van korte duur' op maximaal 30 nachten en zorg ik tegelijkertijd voor een passend huurcontract met huurbescherming dat in deze sector gebruikt kan worden."
+      ],
+      "motivering": "Het document bevat weliswaar een specifieke passage over het wetsvoorstel passende huurcontracten en de normering van verhuur naar aard van korte duur, maar het is geen volledige voortgangsbrief die specifiek is toegespitst op de integrale voortgang van het wetsvoorstel passende huurcontracten.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met het wetsvoorstel passende huurcontracten normeer ik het gebruik van verhuur 'naar aard van korte duur' op maximaal 30 nachten en zorg ik tegelijkertijd voor een passend huurcontract met huurbescherming dat in deze sector gebruikt kan worden.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202510-020|2026D65655": {
+      "sleutel": "ienw|TZ202510-020|2026D65655",
+      "eerste_signalering": "2026-12-12T10:58:12.984198+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A06068",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wijziging van de Wet milieubeheer in verband met de implementatie van Richtlijn (EU) 2023/2413 (RED III) wat de bevordering van energie uit hernieuwbare bronnen betreft",
+      "activiteitdatum": "2025-09-29T18:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202510-020",
+      "status_registratie": "Deels Afgedaan",
+      "documentnummer": "2026D65655",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "RED-III: Verlenging brandstoftransitieverplichting en maatregelen vertraagde Belgische implementatie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de inspanningen van de staatssecretaris om op EU-niveau te verkennen of een uitzondering voor het toestaan van Annex IXb-grondstoffen mogelijk is."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Staatssecretaris Van Aartsen heeft in het WGO daarom toegezegd zich in Europees verband in te zetten voor het ophogen van de limiet en daarbij de eventueel vrijkomende beschikbare ruimte beschikbaar te maken voor de zeevaartsector.",
+        "Samen met Slovenië, Tsjechië, Ierland en Letland heeft Nederland in maart jl. per brief bij de Europese Commissie gepleit voor het verhogen van de limiet op Europees niveau.",
+        "De Europese Commissie heeft in een reactie op deze brief laten weten dat hier nog geen beslissing over genomen kan worden."
+      ],
+      "motivering": "In de brief wordt in de sectie over de 2030 limiet op de inzet van biobrandstoffen uit Annex IX-b grondstoffen gerapporteerd over de inzet bij de Europese Commissie en de reactie daarop, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Staatssecretaris Van Aartsen heeft in het WGO daarom toegezegd zich in Europees verband in te zetten voor het ophogen van de limiet en daarbij de eventueel vrijkomende beschikbare ruimte beschikbaar te maken voor de zeevaartsector.",
+            "geldig": true
+          },
+          {
+            "fragment": "Samen met Slovenië, Tsjechië, Ierland en Letland heeft Nederland in maart jl. per brief bij de Europese Commissie gepleit voor het verhogen van de limiet op Europees niveau.",
+            "geldig": true
+          },
+          {
+            "fragment": "De Europese Commissie heeft in een reactie op deze brief laten weten dat hier nog geen beslissing over genomen kan worden.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
