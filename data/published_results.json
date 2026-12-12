@@ -10597,6 +10597,934 @@
           }
         ]
       }
+    },
+    "kgg|TZ202610-150|2026D65759": {
+      "sleutel": "kgg|TZ202610-150|2026D65759",
+      "eerste_signalering": "2026-12-12T07:14:08.055036+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2026A07200",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Energie voor huishoudens (voortzetting)",
+      "activiteitdatum": "2026-10-13T19:00:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202610-150",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65759",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "De voortgang van collectieve warmte eind 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Schriftelijk terugkomen op de vraag van het lid Kröger over het faciliterend kader met betrekking tot warmtegemeenschappen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op 13 oktober juli jl. heb ik tijdens het commissiedebat een brief toegezegd aan het lid Kröger over het faciliterend kader met betrekking tot warmtegemeenschappen. Met deze brief geef ik invulling aan deze toezegging en informeer ik u tevens over een aantal gerelateerde onderwerpen."
+      ],
+      "motivering": "De minister geeft in deze brief expliciet aan dat zij hiermee invulling geeft aan de toezegging aan het lid Kröger over het faciliterend kader met betrekking tot warmtegemeenschappen, en gaat hier in de brief inhoudelijk op in.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op 13 oktober juli jl. heb ik tijdens het commissiedebat een brief toegezegd aan het lid Kröger over het faciliterend kader met betrekking tot warmtegemeenschappen. Met deze brief geef ik invulling aan deze toezegging en informeer ik u tevens over een aantal gerelateerde onderwerpen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202611-012|2026D65687": {
+      "sleutel": "lvvn|TZ202611-012|2026D65687",
+      "eerste_signalering": "2026-12-12T07:14:26.685283+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2025A05313",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verdienvermogen en grondbeleid",
+      "activiteitdatum": "2026-10-14T15:00:00+02:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202611-012",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65687",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Voortgang verkenningen en toestemmingverlening interimmers, nieuw referentiemoment en vergunningverlening voor verduurzaming",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over vergunningverlening voor verduurzaming"
+      ],
+      "ontbrekende_onderdelen": [
+        "De resultaten van de verkenning naar de bruikbaarheid en juridische zekerheid van provinciale routes voor vergunningverlening"
+      ],
+      "bewijsfragmenten": [
+        "In het Commissiedebat Verdienvermogen en grondbeleid heb ik aangegeven om de Kamer te informeren over vergunningverlening voor verduurzaming."
+      ],
+      "motivering": "De minister gaat in de brief in op vergunningverlening voor verduurzaming, waarmee een deel van de toezegging is behandeld. De minister kondigt echter tevens aan dat de resultaten van de verkenning naar de bruikbaarheid en juridische zekerheid van de provinciale routes pas eind maart naar de Kamer worden gestuurd. Daarmee is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het Commissiedebat Verdienvermogen en grondbeleid heb ik aangegeven om de Kamer te informeren over vergunningverlening voor verduurzaming.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-085|2026D65732": {
+      "sleutel": "ocw|TZ202604-085|2026D65732",
+      "eerste_signalering": "2026-12-12T07:14:48.231176+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00476",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitalisering, leermiddelen en ondersteuningsstructuur in het funderend onderwijs",
+      "activiteitdatum": "2026-04-09T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-085",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65732",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Fiche: Mededeling Stronger education foundations for all in the age of AI (Onderwijs- en Vaardighedenpakket)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over het regieplan digitalisering funderend onderwijs"
+      ],
+      "ontbrekende_onderdelen": [
+        "Het terugdringen van de afhankelijkheid van Big Tech",
+        "Het aantal scholen dat een AI-beleid heeft",
+        "De huidige ondersteuningsstructuur",
+        "De professionalisering van leraren",
+        "Een richtlijn over AI-gebruik op de basisschool"
+      ],
+      "bewijsfragmenten": [
+        "Het ministerie van OCW werkt samen met de PO-Raad, VO-raad, Kennisnet en SIVON aan het regieplan digitalisering funderend onderwijs."
+      ],
+      "motivering": "Het document meldt dat er gewerkt wordt aan het regieplan digitalisering funderend onderwijs, maar de specifieke inhoudelijke onderdelen zoals het terugdringen van de afhankelijkheid van Big Tech, het aantal scholen met AI-beleid, de ondersteuningsstructuur, professionalisering van leraren en een richtlijn over AI-gebruik worden in dit document niet concreet uitgewerkt geleverd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het ministerie van OCW werkt samen met de PO-Raad, VO-raad, Kennisnet en SIVON aan het regieplan digitalisering funderend onderwijs.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202603-193|2026D65732": {
+      "sleutel": "ocw|TZ202603-193|2026D65732",
+      "eerste_signalering": "2026-12-12T07:14:48.231190+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00460",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leraren",
+      "activiteitdatum": "2026-03-25T13:30:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202603-193",
+      "status_registratie": "Deels Afgedaan",
+      "documentnummer": "2026D65732",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Fiche: Mededeling Stronger education foundations for all in the age of AI (Onderwijs- en Vaardighedenpakket)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over sturingsmaatregelen om lerarentekorten regionaal aan te pakken via onderwijsregio's",
+        "De Nationale Aanpak Professionalisering Leraren (NAPL) met ontwikkelpaden"
+      ],
+      "ontbrekende_onderdelen": [
+        "Meetbare doelstellingen betreffende de kwaliteit van het onderwijs",
+        "Een terugkoppeling van de gesprekken die de staatssecretaris heeft gehad met zij-instromers",
+        "Een overzicht van de verdeling van de OCW-middelen specifiek betreffende zij-instromers",
+        "De samenwerking tussen lerarenopleidingen en scholen voor de instroom van zij-instromers",
+        "De stand van zaken van een eventuele Lerarenraad",
+        "De stand van zaken betreffende de beroepsgroepvorming van leraren",
+        "De uniformering van de starttoets voor lerarenopleidingen waarbij wordt gekeken naar het Vlaamse model",
+        "De stand van zaken betreffende de differentiatie van de pabo",
+        "De ontwikkelingen in het curriculum van de lerarenopleidingen",
+        "De opleidings- en professionaliseringsmogelijkheden voor schoolleiders"
+      ],
+      "bewijsfragmenten": [
+        "Hiertoe is een landelijk dekkend netwerk van 49 onderwijsregio's ingericht, waarin scholen, besturen, opleiders en de beroepsgroep samenwerken aan opleidings-, inductie- en professionaliseringsprogramma's."
+      ],
+      "motivering": "Het document noemt elementen van de lerarenstrategie en de Nationale Aanpak Professionalisering Leraren, maar de overige specifieke onderdelen van deze brede toezegging worden niet in dit document behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hiertoe is een landelijk dekkend netwerk van 49 onderwijsregio's ingericht, waarin scholen, besturen, opleiders en de beroepsgroep samenwerken aan opleidings-, inductie- en professionaliseringsprogramma's.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202609-086|2026D65732": {
+      "sleutel": "ocw|TZ202609-086|2026D65732",
+      "eerste_signalering": "2026-12-12T07:14:48.231202+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A05384",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Toetsen en examens",
+      "activiteitdatum": "2026-09-09T13:45:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202609-086",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65732",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Fiche: Mededeling Stronger education foundations for all in the age of AI (Onderwijs- en Vaardighedenpakket)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over verantwoord schermgebruik en het tegengaan van afleiding door smartphones"
+      ],
+      "ontbrekende_onderdelen": [
+        "Het Regieplan digitalisering funderend onderwijs met specifieke vermelding van het gebruik van mobiele telefoons op school en laptopgebruik in de klas"
+      ],
+      "bewijsfragmenten": [
+        "Het kabinet vindt het belangrijk dat leerlingen rustig en geconcentreerd kunnen werken. De afleiding van smartphones hoort daar niet bij."
+      ],
+      "motivering": "Het document bespreekt het standpunt over schermgebruik en afleiding door smartphones, maar het regieplan waarin dit expliciet is verwerkt wordt niet als geleverd document gepresenteerd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet vindt het belangrijk dat leerlingen rustig en geconcentreerd kunnen werken. De afleiding van smartphones hoort daar niet bij.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-192|2026D65732": {
+      "sleutel": "ocw|TZ202606-192|2026D65732",
+      "eerste_signalering": "2026-12-12T07:14:48.231212+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A02575",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Initiatiefnota van de leden Rooderkerk en Vijlbrief “Lezen voor je leven”",
+      "activiteitdatum": "2026-06-22T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-192",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65732",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Fiche: Mededeling Stronger education foundations for all in the age of AI (Onderwijs- en Vaardighedenpakket)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over schermgebruik en verantwoord gebruik hiervan"
+      ],
+      "ontbrekende_onderdelen": [
+        "Het regieplan Digitalisering funderend onderwijs",
+        "Specifieke aandacht voor de motie over richtlijnen voor het terugdringen van schermgebruik in klaslokalen"
+      ],
+      "bewijsfragmenten": [
+        "Voor wat betreft de European Healthy Screens Pledge staat het kabinet positief tegenover Europese samenwerking en kennisuitwisseling ter bevordering van verantwoord schermgebruik van kinderen en jongeren."
+      ],
+      "motivering": "Er wordt gesproken over schermgebruik, maar het regieplan en de specifieke behandeling van de genoemde motie ontbreken in de tekst.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voor wat betreft de European Healthy Screens Pledge staat het kabinet positief tegenover Europese samenwerking en kennisuitwisseling ter bevordering van verantwoord schermgebruik van kinderen en jongeren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-090|2026D65732": {
+      "sleutel": "ocw|TZ202604-090|2026D65732",
+      "eerste_signalering": "2026-12-12T07:14:48.231221+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00476",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitalisering, leermiddelen en ondersteuningsstructuur in het funderend onderwijs",
+      "activiteitdatum": "2026-04-09T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-090",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65732",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Fiche: Mededeling Stronger education foundations for all in the age of AI (Onderwijs- en Vaardighedenpakket)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over netwerken voor Advisory and Support Services en regionale ondersteuningsdiensten"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een volledige brief over de ontwikkelingen op de ondersteuning- en adviseringsmarkt"
+      ],
+      "bewijsfragmenten": [
+        "Het kabinet kijkt uit naar de verdere uitwerking van het voornemen om netwerken voor Advisory and Support Services en regionale ondersteuningsdiensten op te zetten met middelen uit Erasmus+."
+      ],
+      "motivering": "Het document noemt wel elementen rond ondersteuningsdiensten, maar vormt zelf niet de toegezegde brief over de ontwikkelingen op de ondersteunings- en adviseringsmarkt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet kijkt uit naar de verdere uitwerking van het voornemen om netwerken voor Advisory and Support Services en regionale ondersteuningsdiensten op te zetten met middelen uit Erasmus+.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202609-109|2026D65678": {
+      "sleutel": "biza|TZ202609-109|2026D65678",
+      "eerste_signalering": "2026-12-12T07:15:26.112016+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A00729",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkiezingen",
+      "activiteitdatum": "2026-09-23T13:00:00+02:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202609-109",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65678",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Toezeggingen volmachtstemmen en nadelen proef digitaal stemmen   ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een brief met een toelichting over de nadelen van een proef met digitaal stemmen voor kiezers in het buitenland."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ook heb ik uw Kamer toegezegd per brief de nadelen te schetsen van een proef met digitaal stemmen voor kiezers buiten Nederland."
+      ],
+      "motivering": "De minister heeft in de brief de nadelen van een proef met digitaal stemmen voor kiezers buiten Nederland uitgebreid uiteengezet en daarmee is dit onderdeel volledig afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ook heb ik uw Kamer toegezegd per brief de nadelen te schetsen van een proef met digitaal stemmen voor kiezers buiten Nederland.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202609-110|2026D65678": {
+      "sleutel": "biza|TZ202609-110|2026D65678",
+      "eerste_signalering": "2026-12-12T07:15:26.112036+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A00729",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verkiezingen",
+      "activiteitdatum": "2026-09-23T13:00:00+02:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202609-110",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65678",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Toezeggingen volmachtstemmen en nadelen proef digitaal stemmen   ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De onderzoeksopzet voor het onderzoek naar het volmachtstelsel."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat van 23 september 2026 heb ik toegezegd uw Kamer te informeren over de opzet van het onderzoek naar het volmachtstelsel."
+      ],
+      "motivering": "De onderzoeksopzet voor het onderzoek naar het volmachtstelsel is in deze brief volledig opgenomen, waarmee de toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat van 23 september 2026 heb ik toegezegd uw Kamer te informeren over de opzet van het onderzoek naar het volmachtstelsel.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "fin|TZ202602-044|2026D65753": {
+      "sleutel": "fin|TZ202602-044|2026D65753",
+      "eerste_signalering": "2026-12-12T07:15:45.691385+00:00",
+      "commissie_id": "d38afba0-042f-4f3b-b0c8-b2df24eba6a7",
+      "commissie_afkorting": "FIN",
+      "commissie_naam": "Vaste commissie voor Financiën",
+      "commissie_slug": "fin",
+      "selectiereden": "FIN is voortouwcommissie",
+      "activiteitnummer": "2026A01024",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Voortzetting Wet werkelijk rendement box 3",
+      "activiteitdatum": "2026-02-04T10:00:00+01:00",
+      "activiteitvoortouw": "FIN",
+      "toezeggingnummer": "TZ202602-044",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65753",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "CPB-ramingscertificering novelle Wet werkelijk rendement box 3",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Inzicht geven in de ramingen van de financiële gevolgen en de aangepaste budgettaire reeksen."
+      ],
+      "ontbrekende_onderdelen": [
+        "Inzicht geven in de veronderstellingen die ten grondslag liggen aan de ramingen en hoe tot de bedragen is gekomen, en het aanbieden van een technische briefing."
+      ],
+      "bewijsfragmenten": [
+        "In tabellen 1 en 2 zijn de aangepaste budgettaire reeksen voor en na certificering getoond."
+      ],
+      "motivering": "Het document geeft via de certificeringsnota en tabellen wel inzicht in de ramingen en budgettaire effecten, maar bevat geen verdere toelichting op de onderliggende veronderstellingen of de methode om tot de bedragen te komen, en biedt geen technische briefing aan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In tabellen 1 en 2 zijn de aangepaste budgettaire reeksen voor en na certificering getoond.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202501-014|2026D65665": {
+      "sleutel": "diza|TZ202501-014|2026D65665",
+      "eerste_signalering": "2026-12-12T07:16:05.026858+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2024A06961",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Online kinderrechten ",
+      "activiteitdatum": "2024-12-19T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202501-014",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65665",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Kabinetsreactie Jong en Online",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "In gesprek gaan met het veld over veiligheid online",
+        "De Kamer informeren over initiatieven en samenwerking met het veld"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een integrale terugkoppeling van de gesprekken met het veld specifiek over online veiligheid in reactie op de vraag van het lid Dral"
+      ],
+      "bewijsfragmenten": [
+        "Op verzoek van uw Kamer geef ik mijn appreciatie van de Landelijke Agenda Jong & Online, die in juni 2026 is gepubliceerd door UNICEF Nederland, MIND Us en hun samenwerkingspartners."
+      ],
+      "motivering": "De brief gaat in op maatschappelijke initiatieven en de samenwerking met partijen uit het veld naar aanleiding van de Landelijke Agenda Jong & Online, maar het specifieke gesprek met het veld naar aanleiding van de vraag van het lid Dral wordt niet volledig of expliciet teruggekoppeld als afgerond geheel.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op verzoek van uw Kamer geef ik mijn appreciatie van de Landelijke Agenda Jong & Online, die in juni 2026 is gepubliceerd door UNICEF Nederland, MIND Us en hun samenwerkingspartners.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202611-105|2026D65767": {
+      "sleutel": "jenv|TZ202611-105|2026D65767",
+      "eerste_signalering": "2026-12-12T07:16:27.622438+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A07332",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Juridische beroepen",
+      "activiteitdatum": "2026-11-04T11:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202611-105",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65767",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Gezag en omgang met reactie op rapport van projectgroep ‘Kindvriendelijk uit elkaar’ en WODC-rapport ‘Scheiden zonder rechter’",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De kabinetsreactie op het WODC-onderzoek over het scheiden zonder rechter aan de Kamer toezenden"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op 13 mei jl. is het WODC-rapport ‘Scheiden zonder rechter’ met uw Kamer gedeeld. Bij de aanbieding heb ik uw Kamer toegezegd rond de zomer met een inhoudelijke beleidsreactie op het rapport te komen. Hierbij geef ik invulling aan die toezegging."
+      ],
+      "motivering": "De bewindspersoon heeft de kabinetsreactie op het WODC-onderzoek 'Scheiden zonder rechter' in de brief opgenomen en daarmee is de inhoudelijke verplichting volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op 13 mei jl. is het WODC-rapport ‘Scheiden zonder rechter’ met uw Kamer gedeeld. Bij de aanbieding heb ik uw Kamer toegezegd rond de zomer met een inhoudelijke beleidsreactie op het rapport te komen. Hierbij geef ik invulling aan die toezegging.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202604-195|2026D65767": {
+      "sleutel": "jenv|TZ202604-195|2026D65767",
+      "eerste_signalering": "2026-12-12T07:16:27.622457+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A02098",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Personen- en familierecht",
+      "activiteitdatum": "2026-04-16T14:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202604-195",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65767",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Gezag en omgang met reactie op rapport van projectgroep ‘Kindvriendelijk uit elkaar’ en WODC-rapport ‘Scheiden zonder rechter’",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een kabinetsreactie op het WODC-rapport over het regelen van scheidingen zonder de rechter toezenden"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op 13 mei jl. is het WODC-rapport ‘Scheiden zonder rechter’ met uw Kamer gedeeld. Bij de aanbieding heb ik uw Kamer toegezegd rond de zomer met een inhoudelijke beleidsreactie op het rapport te komen. Hierbij geef ik invulling aan die toezegging."
+      ],
+      "motivering": "De beleidsreactie op het WODC-rapport over 'Scheiden zonder rechter' is in deze brief aan de Kamer toegezonden, waarmee de toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op 13 mei jl. is het WODC-rapport ‘Scheiden zonder rechter’ met uw Kamer gedeeld. Bij de aanbieding heb ik uw Kamer toegezegd rond de zomer met een inhoudelijke beleidsreactie op het rapport te komen. Hierbij geef ik invulling aan die toezegging.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202503-086|2026D65767": {
+      "sleutel": "jenv|TZ202503-086|2026D65767",
+      "eerste_signalering": "2026-12-12T07:16:27.622483+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2024A08750",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Personen- en familierecht",
+      "activiteitdatum": "2025-03-12T14:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202503-086",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65767",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Gezag en omgang met reactie op rapport van projectgroep ‘Kindvriendelijk uit elkaar’ en WODC-rapport ‘Scheiden zonder rechter’",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Het informeren over procedures in het kader van kindontvoeringen"
+      ],
+      "ontbrekende_onderdelen": [
+        "Het informeren naar aanleiding van het gesprek met de Raad voor de Kinderbescherming over onttrekking aan gezag"
+      ],
+      "bewijsfragmenten": [
+        "Hieronder informeer ik u over een aantal moties en toezeggingen op het terrein van internationale kinderontvoering."
+      ],
+      "motivering": "Het document gaat wel in op internationale kinderontvoeringen, maar niet specifiek op de resultaten of inhoud van een gesprek met de Raad voor de Kinderbescherming over onttrekking aan het gezag.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hieronder informeer ik u over een aantal moties en toezeggingen op het terrein van internationale kinderontvoering.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202507-005|2026D65767": {
+      "sleutel": "jenv|TZ202507-005|2026D65767",
+      "eerste_signalering": "2026-12-12T07:16:27.622513+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A03707",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wijziging van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2025 (wijziging samenhangende met de Voorjaarsnota) (36725-VI)",
+      "activiteitdatum": "2025-07-01T16:30:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202507-005",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65767",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Gezag en omgang met reactie op rapport van projectgroep ‘Kindvriendelijk uit elkaar’ en WODC-rapport ‘Scheiden zonder rechter’",
+      "oordeel": "waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over de voortgang van het toekomstscenario kind- en gezinsbescherming"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarnaast wil ik aansluiten bij het Toekomstscenario kind- en gezinsbescherming, in het kader waarvan professionals vanuit een gezamenlijke analyse werken en samen verantwoordelijkheid nemen voor duurzame veiligheid, met sterke lokale teams als uitgangspunt en in nauwe samenwerking met partners in het zorg- en veiligheidsdomein."
+      ],
+      "motivering": "Het document besteedt concreet aandacht aan de aansluiting bij en voortgang van het toekomstscenario kind- en gezinsbescherming.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast wil ik aansluiten bij het Toekomstscenario kind- en gezinsbescherming, in het kader waarvan professionals vanuit een gezamenlijke analyse werken en samen verantwoordelijkheid nemen voor duurzame veiligheid, met sterke lokale teams als uitgangspunt en in nauwe samenwerking met partners in het zorg- en veiligheidsdomein.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-004|2026D65667": {
+      "sleutel": "vws|TZ202606-004|2026D65667",
+      "eerste_signalering": "2026-12-12T07:16:47.393450+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03193",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefstijlpreventie",
+      "activiteitdatum": "2026-04-23T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-004",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65667",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Beleidsreactie op het advies Risicostratificatie binnen de bevolkingsonderzoeken naar kanker",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een kabinetsreactie op het advies van de Gezondheidsraad"
+      ],
+      "ontbrekende_onderdelen": [
+        "Het meenemen van het vraagaspect inzake de eiwittransitie"
+      ],
+      "bewijsfragmenten": [
+        "Met deze brief geeft het kabinet zijn reactie op het advies."
+      ],
+      "motivering": "Het document bevat wel een kabinetsreactie op het advies van de Gezondheidsraad, maar dit advies en de reactie gaan over risicostratificatie binnen bevolkingsonderzoeken naar kanker. Het specifiek toegezegde vraagaspect inzake de eiwittransitie ontbreekt in het document.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief geeft het kabinet zijn reactie op het advies.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kr|TZ202604-170|2026D65700": {
+      "sleutel": "kr|TZ202604-170|2026D65700",
+      "eerste_signalering": "2026-12-12T07:18:01.861548+00:00",
+      "commissie_id": "af1f56ee-1f1f-4bed-b0ab-31097ecdddef",
+      "commissie_afkorting": "KR",
+      "commissie_naam": "Vaste commissie voor Koninkrijksrelaties",
+      "commissie_slug": "kr",
+      "selectiereden": "KR is voortouwcommissie",
+      "activiteitnummer": "2026A02781",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Bestaanszekerheid Caribisch Nederland ",
+      "activiteitdatum": "2026-04-23T14:30:00+02:00",
+      "activiteitvoortouw": "KR",
+      "toezeggingnummer": "TZ202604-170",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65700",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief Koninkrijksrelaties december 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer wordt geïnformeerd over de termijn waarop de Kamer nader wordt geïnformeerd over de medische vluchten."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Wat betreft de toezegging aan lid Ceder (CU) tijdens het Commissiedebat van 23 april jl. over bestaanszekerheid Caribisch Nederland, waarin is toegezegd dat de Kamer wordt geïnformeerd over de termijn waarop zij nader wordt geïnformeerd over de medische vluchten, geldt het volgende.",
+        "Inwoners hoeven hiervoor zelf geen kosten te maken."
+      ],
+      "motivering": "In de brief wordt expliciet ingegaan op de toezegging aan het lid Ceder over de medische vluchten. Er wordt toegelicht hoe het vervoer ten behoeve van essentiële voorzieningen en medische zorg is geborgd, waarmee de toezegging inhoudelijk is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Wat betreft de toezegging aan lid Ceder (CU) tijdens het Commissiedebat van 23 april jl. over bestaanszekerheid Caribisch Nederland, waarin is toegezegd dat de Kamer wordt geïnformeerd over de termijn waarop zij nader wordt geïnformeerd over de medische vluchten, geldt het volgende.",
+            "geldig": true
+          },
+          {
+            "fragment": "Inwoners hoeven hiervoor zelf geen kosten te maken.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kr|TZ202505-056|2026D65700": {
+      "sleutel": "kr|TZ202505-056|2026D65700",
+      "eerste_signalering": "2026-12-12T07:18:01.861567+00:00",
+      "commissie_id": "af1f56ee-1f1f-4bed-b0ab-31097ecdddef",
+      "commissie_afkorting": "KR",
+      "commissie_naam": "Vaste commissie voor Koninkrijksrelaties",
+      "commissie_slug": "kr",
+      "selectiereden": "KR is voortouwcommissie",
+      "activiteitnummer": "2025A00666",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Economische ontwikkeling Caribisch deel Koninkrijk ",
+      "activiteitdatum": "2025-04-16T15:00:00+02:00",
+      "activiteitvoortouw": "KR",
+      "toezeggingnummer": "TZ202505-056",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65700",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief Koninkrijksrelaties december 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een brief aan de Kamer over EU-hulpmiddelen voor de BES-eilanden als niet zijnde onderdeel van de EU met daarbij aandacht voor de benutting en eventuele knelpunten."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met onderstaande geef ik uitvoering aan de motie-Nanninga (JA21) over het duurzaam versterken van de capaciteit binnen de landen om Europese middelen zelfstandig te benutten en het inzichtelijk maken van de Europese instrumenten die als gevolg van beperkte capaciteit nog niet worden benut.",
+        "De zes Nederlandse LGO maken steeds meer gebruik van de mogelijkheden die Europese programma’s bieden."
+      ],
+      "motivering": "De brief geeft uitgebreid invulling aan de inzet en het gebruik van Europese middelen voor de Nederlandse LGO (BES-eilanden), de knelpunten hierin en de ondersteuning daarbij, waarmee de strekking van de toezegging volledig is behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met onderstaande geef ik uitvoering aan de motie-Nanninga (JA21) over het duurzaam versterken van de capaciteit binnen de landen om Europese middelen zelfstandig te benutten en het inzichtelijk maken van de Europese instrumenten die als gevolg van beperkte capaciteit nog niet worden benut.",
+            "geldig": true
+          },
+          {
+            "fragment": "De zes Nederlandse LGO maken steeds meer gebruik van de mogelijkheden die Europese programma’s bieden.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202606-065|2026D65642": {
+      "sleutel": "ienw|TZ202606-065|2026D65642",
+      "eerste_signalering": "2026-12-12T07:18:21.841697+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A03497",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wijziging van de Omgevingswet, de Wet milieubeheer en de Wet belastingen op milieugrondslag in verband met de implementatie van de herziening van de Richtlijn industriële emissies en de uitvoering van de PIE-verordening",
+      "activiteitdatum": "2026-06-08T14:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202606-065",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65642",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Implementatie Richtlijn Industriële Emissies (Rie)",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de uitkomst van de HUF-toetsen over de gevolgen voor de ILT en omgevingsdiensten van de implementatie van de herziene Rie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ook ontvangt u de HUF-toets van de inspectie voor Leefomgeving en Transport (ILT; bijlage 5) en de berekening van de uitvoeringslasten voor overheden en uitvoeringsorganisaties (bijlage 6)."
+      ],
+      "motivering": "De bewindspersoon heeft de Kamer met deze brief en de bijgevoegde bijlagen geïnformeerd over de HUF-toets van de ILT en de uitvoeringslasten, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ook ontvangt u de HUF-toets van de inspectie voor Leefomgeving en Transport (ILT; bijlage 5) en de berekening van de uitvoeringslasten voor overheden en uitvoeringsorganisaties (bijlage 6).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202604-080|2026D65642": {
+      "sleutel": "ienw|TZ202604-080|2026D65642",
+      "eerste_signalering": "2026-12-12T07:18:21.841717+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07251",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefomgeving",
+      "activiteitdatum": "2026-04-02T10:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202604-080",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65642",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Implementatie Richtlijn Industriële Emissies (Rie)",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer ten aanzien van de AMvB ter implementatie van de herziene Richtlijn industriële emissies informeren over de input van het bedrijfsleven"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op verzoek van uw Kamer ontvangt u met deze brief de inbreng van Omgevingsdiensten (bijlage 2), het bedrijfsleven (bijlage 3) en de bedrijfseffectentoets (BET; bijlage 4)."
+      ],
+      "motivering": "De inbreng van het bedrijfsleven is als bijlage bij de brief gevoegd en in de tekst wordt toegelicht hoe hiermee is omgegaan bij de implementatie van de AMvB.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op verzoek van uw Kamer ontvangt u met deze brief de inbreng van Omgevingsdiensten (bijlage 2), het bedrijfsleven (bijlage 3) en de bedrijfseffectentoets (BET; bijlage 4).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202606-066|2026D65642": {
+      "sleutel": "ienw|TZ202606-066|2026D65642",
+      "eerste_signalering": "2026-12-12T07:18:21.841734+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A03497",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wijziging van de Omgevingswet, de Wet milieubeheer en de Wet belastingen op milieugrondslag in verband met de implementatie van de herziening van de Richtlijn industriële emissies en de uitvoering van de PIE-verordening",
+      "activiteitdatum": "2026-06-08T14:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202606-066",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65642",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "documentonderwerp": "Implementatie Richtlijn Industriële Emissies (Rie)",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer documenten van de branche aangaande de lastendruk door de herziene Rie inclusief een appreciatie hiervan doen toekomen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op verzoek van uw Kamer ontvangt u met deze brief de inbreng van Omgevingsdiensten (bijlage 2), het bedrijfsleven (bijlage 3) en de bedrijfseffectentoets (BET; bijlage 4)."
+      ],
+      "motivering": "De documenten en de inbreng van de branche aangaande de lastendruk zijn met de bijlagen gedeeld en in de brief van een appreciatie voorzien.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op verzoek van uw Kamer ontvangt u met deze brief de inbreng van Omgevingsdiensten (bijlage 2), het bedrijfsleven (bijlage 3) en de bedrijfseffectentoets (BET; bijlage 4).",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

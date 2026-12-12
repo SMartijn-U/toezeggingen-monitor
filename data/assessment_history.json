@@ -5627,6 +5627,146 @@
       "onderwerp": "Nieuw beleid vrachtwagenparkeren",
       "commissie_slug": "ienw",
       "commissie_afkorting": "I&W"
+    },
+    "bho|2026D65724": {
+      "datum_verwerkt": "2026-12-12T07:13:14.850686+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Verslag bezoek aan de Verenigde Staten in het kader van de MATCH Act",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "ez|2026D65726": {
+      "datum_verwerkt": "2026-12-12T07:13:31.953715+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Fiche: Mededeling Europese Strategie voor Duurzaam Toerisme",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "eu|2026D65741": {
+      "datum_verwerkt": "2026-12-12T07:13:49.634488+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "EU-toetreding Montenegro - onder voorbehoud sluiten hoofdstukken 23, 24 en 35",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "kgg|2026D65759": {
+      "datum_verwerkt": "2026-12-12T07:14:08.055012+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "De voortgang van collectieve warmte eind 2026",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "lvvn|2026D65687": {
+      "datum_verwerkt": "2026-12-12T07:14:26.685258+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Voortgang verkenningen en toestemmingverlening interimmers, nieuw referentiemoment en vergunningverlening voor verduurzaming",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "ocw|2026D65732": {
+      "datum_verwerkt": "2026-12-12T07:14:48.231150+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Fiche: Mededeling Stronger education foundations for all in the age of AI (Onderwijs- en Vaardighedenpakket)",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "vro|2026D65689": {
+      "datum_verwerkt": "2026-12-12T07:15:06.940063+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "ADR interim-rapport Volkshuisvesting en Ruimtelijke Ordening (VRO) 2026",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "biza|2026D65678": {
+      "datum_verwerkt": "2026-12-12T07:15:26.111990+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Toezeggingen volmachtstemmen en nadelen proef digitaal stemmen   ",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "fin|2026D65753": {
+      "datum_verwerkt": "2026-12-12T07:15:45.691359+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "CPB-ramingscertificering novelle Wet werkelijk rendement box 3",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "diza|2026D65665": {
+      "datum_verwerkt": "2026-12-12T07:16:05.026837+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie Jong en Online",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "jenv|2026D65767": {
+      "datum_verwerkt": "2026-12-12T07:16:27.622414+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Gezag en omgang met reactie op rapport van projectgroep ‘Kindvriendelijk uit elkaar’ en WODC-rapport ‘Scheiden zonder rechter’",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D65667": {
+      "datum_verwerkt": "2026-12-12T07:16:47.393413+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Beleidsreactie op het advies Risicostratificatie binnen de bevolkingsonderzoeken naar kanker",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "def|2026D65734": {
+      "datum_verwerkt": "2026-12-12T07:17:06.550341+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op ACOI-advies ’Naar een gedeeld verleden: advies over de mogelijkheden om de openbaarheid van archieven over Suriname uit de jaren tachtig te vergroten’",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "buza|2026D65746": {
+      "datum_verwerkt": "2026-12-12T07:17:23.124250+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Verslag van de NAVO Foreign Ministers Meeting van 2 december 2026",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "kr|2026D65700": {
+      "datum_verwerkt": "2026-12-12T07:18:01.861520+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Verzamelbrief Koninkrijksrelaties december 2026",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
+    },
+    "ienw|2026D65642": {
+      "datum_verwerkt": "2026-12-12T07:18:21.841669+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Implementatie Richtlijn Industriële Emissies (Rie)",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "ez|2026D65636": {
+      "datum_verwerkt": "2026-12-12T07:18:38.681981+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over \"Bescherming consument bij verkoop aan de deur\"",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "eu|2026D65726": {
+      "datum_verwerkt": "2026-12-12T07:19:13.173966+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Fiche: Mededeling Europese Strategie voor Duurzaam Toerisme",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "kgg|2026D65663": {
+      "datum_verwerkt": "2026-12-12T07:19:30.400854+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Volgende stap locatiekeuze kernenergie",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "lvvn|2026D65651": {
+      "datum_verwerkt": "2026-12-12T07:19:49.545201+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Prioriteiten voorjaar 2027 Taskforce Landbouw, Natuur en Stikstof",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
     }
   },
   "wacht_op_herhaling": {
@@ -5668,6 +5808,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "ienw"
+    "laatste_commissie_slug": "lvvn"
   }
 }
