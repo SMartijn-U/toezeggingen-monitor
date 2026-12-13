@@ -5907,6 +5907,55 @@
       "onderwerp": "Voorhangprocedure i.v.m. doen oprichten SURFcert BV",
       "commissie_slug": "ocw",
       "commissie_afkorting": "OCW"
+    },
+    "vro|2026D65707": {
+      "datum_verwerkt": "2026-12-13T05:44:18.137721+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Voortgang financiële regelingen woningbouw 2026",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "biza|2026D65698": {
+      "datum_verwerkt": "2026-12-13T05:44:35.273969+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Verlengd uitstel kabinetsreactie op advies \"Een gewaardeerd ambt\" van het Adviescollege rechtspositie politieke ambtsdragers",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "buza|2026D65749": {
+      "datum_verwerkt": "2026-12-13T05:45:10.234524+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Uitspraak Internationaal Gerechtshof inzake genocide jegens de Rohingya en de erkenning door Nederland van deze genocide",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "ienw|2026D64586": {
+      "datum_verwerkt": "2026-12-13T05:45:27.845816+00:00",
+      "documentdatum": "2026-12-08T00:00:00+01:00",
+      "onderwerp": "Voorhang Tijdelijke subsidieregeling consumenteninspraak Friese Waddenveren 2027",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "biza|2026D65676": {
+      "datum_verwerkt": "2026-12-13T05:45:45.339616+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Reactie op de motie van het lid Clemminck over rapporteren over de toegekende en uitgekeerde schadevergoedingen en over het bedrag dat op de NAM is verhaald (Kamerstuk 36836-46)",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "biza|2026D65767": {
+      "datum_verwerkt": "2026-12-13T05:46:05.262201+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Gezag en omgang met reactie op rapport van projectgroep ‘Kindvriendelijk uit elkaar’ en WODC-rapport ‘Scheiden zonder rechter’",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "biza|2026D65669": {
+      "datum_verwerkt": "2026-12-13T05:46:21.692376+00:00",
+      "documentdatum": "2026-12-11T00:00:00+01:00",
+      "onderwerp": "Afschrift brief Voorstel Curaçao voor verlenging Onderlinge Regeling Samenwerking bij Hervormingen",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
     }
   },
   "wacht_op_herhaling": {
@@ -5948,6 +5997,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "ocw"
+    "laatste_commissie_slug": "biza"
   }
 }
