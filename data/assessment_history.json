@@ -5956,6 +5956,13 @@
       "onderwerp": "Afschrift brief Voorstel Curaçao voor verlenging Onderlinge Regeling Samenwerking bij Hervormingen",
       "commissie_slug": "biza",
       "commissie_afkorting": "BIZA"
+    },
+    "diza|2026D65815": {
+      "datum_verwerkt": "2026-12-14T09:19:03.689977+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Toestemming voor deelname aan een technische briefing over de Verordening cloud- en AI-ontwikkeling (CADA)",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
     }
   },
   "wacht_op_herhaling": {
@@ -5997,6 +6004,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "biza"
+    "laatste_commissie_slug": "diza"
   }
 }
