@@ -12108,6 +12108,485 @@
           }
         ]
       }
+    },
+    "jenv|TZ202508-003|2026D65878": {
+      "sleutel": "jenv|TZ202508-003|2026D65878",
+      "eerste_signalering": "2026-12-15T11:38:52.055366+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2025A00578",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over de parlementaire verkenning Verward/onbegrepen gedrag en veiligheid ",
+      "activiteitdatum": "2025-05-28T15:25:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202508-003",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65878",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Halfjaarbrief ondermijning door georganiseerde criminaliteit",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over de implementatie van de Wet gegevensverwerking door samenwerkingsverbanden"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een specifieke terugkoppeling over de Zorg- en Veiligheidshuizen in relatie tot de Wet gegevensverwerking door samenwerkingsverbanden"
+      ],
+      "bewijsfragmenten": [
+        "Dat jaar stond ook in het teken van de implementatie van de Wet gegevensverwerking door samenwerkingsverbanden (WGS), waarmee uniforme en rechtmatige werkwijzen zijn geborgd."
+      ],
+      "motivering": "Het document noemt wel de implementatie van de Wet gegevensverwerking door samenwerkingsverbanden, maar gaat niet specifiek in op de koppeling met de Zorg- en Veiligheidshuizen zoals in de toezegging is gevraagd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Dat jaar stond ook in het teken van de implementatie van de Wet gegevensverwerking door samenwerkingsverbanden (WGS), waarmee uniforme en rechtmatige werkwijzen zijn geborgd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202612-004|2026D66139": {
+      "sleutel": "vws|TZ202612-004|2026D66139",
+      "eerste_signalering": "2026-12-15T11:39:30.587962+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2023A03420",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Drugspreventie en verslavingszorg",
+      "activiteitdatum": "2026-11-26T13:30:00+01:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202612-004",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66139",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Ontwikkelingen Medicinale Cannabis",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De minister informeert de Kamer over de beschikbaarheid van medicinale cannabis (inclusief bedrolite).",
+        "Haar zienswijze over het faillissement van Bedrocan staat in deze brief."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een tijdlijn geschetst van het voorstel tot wijziging van de Opiumwet."
+      ],
+      "bewijsfragmenten": [
+        "In het Kamerdebat Drugspreventie en Verslavingszorg van 26 november 2026 heb ik toegezegd u nader te informeren over de aanloop naar het faillissement van Bedrocan.",
+        "Komend voorjaar informeert het kabinet de Kamer nader over de beschikbaarheid van medicinale cannabis. Het kabinet verwacht de Kamer dan ook te kunnen informeren over de gewijzigde planning van het wetstraject."
+      ],
+      "motivering": "In de brief wordt ingegaan op de beschikbaarheid van medicinale cannabis (inclusief de variëteit Bedrolite) en wordt een uitgebreide toelichting gegeven op het faillissement van Bedrocan en de aanloop daartoe. Ten aanzien van de tijdlijn voor het voorstel tot wijziging van de Opiumwet wordt echter vermeld dat het kabinet het op dit moment niet verantwoord acht een nieuwe datum te noemen en dat de Kamer hierover pas in het voorjaar van 2027 nader wordt geïnformeerd. Daarmee is dit onderdeel nog niet geleverd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het Kamerdebat Drugspreventie en Verslavingszorg van 26 november 2026 heb ik toegezegd u nader te informeren over de aanloop naar het faillissement van Bedrocan.",
+            "geldig": true
+          },
+          {
+            "fragment": "Komend voorjaar informeert het kabinet de Kamer nader over de beschikbaarheid van medicinale cannabis. Het kabinet verwacht de Kamer dan ook te kunnen informeren over de gewijzigde planning van het wetstraject.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202607-037|2026D66191": {
+      "sleutel": "lvvn|TZ202607-037|2026D66191",
+      "eerste_signalering": "2026-12-15T11:40:30.233251+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2025A07582",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Visserij en Landbouw- en Visserijraad (juni)",
+      "activiteitdatum": "2026-06-16T17:00:00+02:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202607-037",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66191",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Diverse onderwerpen visserijbeleid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de gesprekken met de verantwoordelijk en betrokken bewindspersonen en stakeholders over de tewerkstellingsvergunning voor de zeevisserij",
+        "De Kamer informeren over de richting die het kabinet daarin voornemens is in te slaan"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Voor het zomerreces heb ik toegezegd de Kamer te informeren over de gesprekken met de verantwoordelijke en betrokken bewindspersonen en stakeholders over de tewerkstellingsvergunning voor de zeevisserij en over de richting die het kabinet daarin voornemens is in te slaan.",
+        "Op ambtelijk niveau heeft een gesprek plaatsgevonden tussen een vertegenwoordiging van de visserijsector en de ministeries van IenW, LVVN en SZW. Er is afgesproken dat er, als eerste vervolgstap, in december 2026 een gesprek met het UWV zal plaatsvinden over de ervaringen met het aanvragen van een werkvergunning voor Nederlands gevlagde schepen en de mogelijkheden voor ondersteuning bij het vinden van geschikt personeel."
+      ],
+      "motivering": "De staatssecretaris heeft in de brief gerapporteerd over de gevoerde gesprekken met betrekking tot de tewerkstellingsvergunning voor de zeevisserij en de vervolgstappen uiteengezet, waarmee de inhoudelijke verplichtingen volledig zijn nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voor het zomerreces heb ik toegezegd de Kamer te informeren over de gesprekken met de verantwoordelijke en betrokken bewindspersonen en stakeholders over de tewerkstellingsvergunning voor de zeevisserij en over de richting die het kabinet daarin voornemens is in te slaan.",
+            "geldig": true
+          },
+          {
+            "fragment": "Op ambtelijk niveau heeft een gesprek plaatsgevonden tussen een vertegenwoordiging van de visserijsector en de ministeries van IenW, LVVN en SZW. Er is afgesproken dat er, als eerste vervolgstap, in december 2026 een gesprek met het UWV zal plaatsvinden over de ervaringen met het aanvragen van een werkvergunning voor Nederlands gevlagde schepen en de mogelijkheden voor ondersteuning bij het vinden van geschikt personeel.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202605-061|2026D66113": {
+      "sleutel": "vro|TZ202605-061|2026D66113",
+      "eerste_signalering": "2026-12-15T11:41:42.542625+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A01265",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Rijksvastgoed en renovatie Binnenhof",
+      "activiteitdatum": "2026-05-20T11:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202605-061",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66113",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Inzet rijksgronden voor nationale doelen in fysieke leefomgeving",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In gesprek gaan over wat er mogelijk is op het gebied van woningbouw op of rondom defensielocaties",
+        "Een brief sturen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat in mei 2026 heb ik het lid Nobel (VVD) toegezegd nader te zullen ingaan op de mogelijkheden op het gebied van woningbouw op of rond Defensielocaties (TZ202605-061)."
+      ],
+      "motivering": "De minister gaat in deze brief expliciet in op de toezegging gedaan aan het lid Nobel en licht de mogelijkheden en onmogelijkheden toe op het gebied van woningbouw op en rondom defensielocaties, waarmee de inhoudelijke verplichting volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat in mei 2026 heb ik het lid Nobel (VVD) toegezegd nader te zullen ingaan op de mogelijkheden op het gebied van woningbouw op of rond Defensielocaties (TZ202605-061).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202611-005|2026D66235": {
+      "sleutel": "szw|TZ202611-005|2026D66235",
+      "eerste_signalering": "2026-12-15T11:42:34.325722+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2026A06351",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Armoede- en Schuldenbeleid",
+      "activiteitdatum": "2026-10-14T14:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202611-005",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66235",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Energiearmoede offensief",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Kijken hoe mensen die nu de kachel niet aanzetten beter kunnen bereiken en hier schriftelijk op terugkomen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarnaast heb ik in het commissiedebat over het Armoede- en schuldenbeleid van 14 oktober jl. de toezegging gedaan schriftelijk terug te komen op hoe we mensen die nu de kachel niet aanzetten zo goed mogelijk kunnen bereiken."
+      ],
+      "motivering": "In de brief wordt expliciet gerefereerd aan de toezegging gedaan tijdens het commissiedebat over het Armoede- en schuldenbeleid van 14 oktober om schriftelijk terug te komen op hoe mensen die de kachel niet aanzetten (mensen in verborgen energiearmoede) beter bereikt kunnen worden. De brief behandelt dit uitgebreid in de secties over de aanpak voor mensen in verborgen energiearmoede en hoe zij bereikt kunnen worden.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast heb ik in het commissiedebat over het Armoede- en schuldenbeleid van 14 oktober jl. de toezegging gedaan schriftelijk terug te komen op hoe we mensen die nu de kachel niet aanzetten zo goed mogelijk kunnen bereiken.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202611-087|2026D66280": {
+      "sleutel": "ocw|TZ202611-087|2026D66280",
+      "eerste_signalering": "2026-12-15T11:43:11.998249+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A05836",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetgevingsoverleg OCW-begroting, onderdeel Cultuur",
+      "activiteitdatum": "2026-11-09T10:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202611-087",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66280",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse erfgoedonderwerpen en toezeggingen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de aanwijzing van een formeel aanspreekpunt voor het scheepswrak Burgzand."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Conform mijn toezegging bij de behandeling van de Cultuurbegroting op 9 november 2026 heb ik de Rijksdienst voor het Cultureel Erfgoed gevraagd om een contactpersoon aan te wijzen voor een mogelijke maritieme opgraving bij de Rede van Texel. De RCE heeft deze rol toebedeeld aan de programmaleider van het Impulsprogramma maritieme archeologie."
+      ],
+      "motivering": "De minister heeft in de brief aangegeven dat de Rijksdienst voor het Cultureel Erfgoed een contactpersoon heeft aangewezen voor een mogelijke maritieme opgraving bij de Rede van Texel (het scheepswrak Burgzand), waarmee de inhoudelijke verplichting is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Conform mijn toezegging bij de behandeling van de Cultuurbegroting op 9 november 2026 heb ik de Rijksdienst voor het Cultureel Erfgoed gevraagd om een contactpersoon aan te wijzen voor een mogelijke maritieme opgraving bij de Rede van Texel. De RCE heeft deze rol toebedeeld aan de programmaleider van het Impulsprogramma maritieme archeologie.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-102|2026D66280": {
+      "sleutel": "ocw|TZ202606-102|2026D66280",
+      "eerste_signalering": "2026-12-15T11:43:11.998268+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00475",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Erfgoed",
+      "activiteitdatum": "2026-06-11T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-102",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66280",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse erfgoedonderwerpen en toezeggingen",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "Informatie over de stand van zaken rondom de arbo-wetgeving voor vrijwilligers en studenten in de archeologie."
+      ],
+      "bewijsfragmenten": [
+        "De minister van SZW zal u hierover informeren in aanloop naar het commissiedebat Gezond en Veilig Werken op 4 februari 2027."
+      ],
+      "motivering": "Het document meldt dat de minister van SZW de Kamer over dit onderwerp zal informeren in aanloop naar het debat op 4 februari 2027. De inhoudelijke informatie is hiermee nog niet aan de Kamer verstrekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De minister van SZW zal u hierover informeren in aanloop naar het commissiedebat Gezond en Veilig Werken op 4 februari 2027.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202609-051|2026D66280": {
+      "sleutel": "ocw|TZ202609-051|2026D66280",
+      "eerste_signalering": "2026-12-15T11:43:11.998281+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is volgcommissie",
+      "activiteitnummer": "2026A05042",
+      "activiteitsoort": "Plenair debat (tweeminutendebat)",
+      "activiteitonderwerp": "Tweeminutendebat Erfgoed (CD 11/6)",
+      "activiteitdatum": "2026-09-10T16:30:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202609-051",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66280",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse erfgoedonderwerpen en toezeggingen",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "Informatie over de Arbo-regelgeving rondom studenten en vrijwilligers die meewerken aan een archeologische duik."
+      ],
+      "bewijsfragmenten": [
+        "De minister van SZW zal u hierover informeren in aanloop naar het commissiedebat Gezond en Veilig Werken op 4 februari 2027."
+      ],
+      "motivering": "De brief kondigt aan dat de minister van SZW de Kamer hierover zal informeren in aanloop naar het volgende debat, waardoor de inhoudelijke informatie nog niet in dit document is opgenomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De minister van SZW zal u hierover informeren in aanloop naar het commissiedebat Gezond en Veilig Werken op 4 februari 2027.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202611-053|2026D66280": {
+      "sleutel": "ocw|TZ202611-053|2026D66280",
+      "eerste_signalering": "2026-12-15T11:43:11.998296+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04923",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-11-05T13:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202611-053",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66280",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse erfgoedonderwerpen en toezeggingen",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "Een beleidsreactie op de evaluatie van het Nationaal Actieplan Diversiteit en Inclusie."
+      ],
+      "bewijsfragmenten": [
+        "U ontvangt mijn beleidsreactie vóór 1 maart 2027."
+      ],
+      "motivering": "De brief vermeldt dat de beleidsreactie over een evaluatie later (vóór 1 maart 2027) zal worden ontvangen en is dus nog niet geleverd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "U ontvangt mijn beleidsreactie vóór 1 maart 2027.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202610-073|2026D65936": {
+      "sleutel": "diza|TZ202610-073|2026D65936",
+      "eerste_signalering": "2026-12-15T11:43:50.999571+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A01661",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitaliserende overheid en toezicht",
+      "activiteitdatum": "2026-09-30T10:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202610-073",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65936",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Uitstel toezending evaluatie Citrix Webscaler crisis",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "De informatie over de lessen die uit de casus Citrix geleerd kunnen worden"
+      ],
+      "bewijsfragmenten": [
+        "U zult de evaluatie in januari 2027 ontvangen."
+      ],
+      "motivering": "De toezegging is gedaan om de Kamer te informeren over de lessen die uit de casus Citrix geleerd kunnen worden. In het document wordt echter aangekondigd dat de evaluatie pas in januari 2027 wordt ontvangen en wordt er nog geen inhoudelijke informatie over de lessen geleverd. Daarom is de toezegging mogelijk deels afgedaan (alleen uitgesteld).",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "U zult de evaluatie in januari 2027 ontvangen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202612-061|2026D66321": {
+      "sleutel": "biza|TZ202612-061|2026D66321",
+      "eerste_signalering": "2026-12-15T11:44:09.879147+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A07735",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Slagvaardige overheid en regeldruk ",
+      "activiteitdatum": "2026-12-01T17:00:00+01:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202612-061",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66321",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Antwoorden op resterende vragen die zijn gesteld tijdens het commissiedebat Slagvaardige overheid van 1 december 2026",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de nog onbeantwoorde vragen die volgen uit het commissiedebat Slagvaardige overheid en regeldruk."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hierbij de resterende antwoorden op vragen die zijn gesteld tijdens het Commissiedebat Slagvaardige overheid en Regeldruk d.d. 1 december 2026."
+      ],
+      "motivering": "Het document beantwoordt expliciet de resterende vragen die zijn gesteld tijdens het commissiedebat Slagvaardige overheid en regeldruk van 1 december 2026, waarmee de inhoudelijke verplichting volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hierbij de resterende antwoorden op vragen die zijn gesteld tijdens het Commissiedebat Slagvaardige overheid en Regeldruk d.d. 1 december 2026.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

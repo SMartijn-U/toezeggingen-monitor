@@ -5963,6 +5963,146 @@
       "onderwerp": "Toestemming voor deelname aan een technische briefing over de Verordening cloud- en AI-ontwikkeling (CADA)",
       "commissie_slug": "diza",
       "commissie_afkorting": "DiZa"
+    },
+    "biza|2026D66095": {
+      "datum_verwerkt": "2026-12-15T11:38:31.112411+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Goed en slagvaardig bestuur Bonaire, Sint Eustatius en Saba",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "jenv|2026D65878": {
+      "datum_verwerkt": "2026-12-15T11:38:52.055343+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Halfjaarbrief ondermijning door georganiseerde criminaliteit",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "fin|2026D66134": {
+      "datum_verwerkt": "2026-12-15T11:39:12.551980+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Voortgang hersteloperatie toeslagen",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "vws|2026D66139": {
+      "datum_verwerkt": "2026-12-15T11:39:30.587938+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Ontwikkelingen Medicinale Cannabis",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D66270": {
+      "datum_verwerkt": "2026-12-15T11:39:50.282753+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Appreciatie van de motie van het lid bikker c.s. over een monitor opstellen over de voortgang van het Bestuursakkoord Toegankelijkheid Openbaar Vervoer 2022-2032 in de praktijk (Kamerstuk 24170-440)",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "buza|2026D66300": {
+      "datum_verwerkt": "2026-12-15T11:40:07.374466+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Reactie op het amendement van het lid Stultiens over middelen voor militaire steun aan Oekraïne (Kamerstuk 37060-X-3)",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "lvvn|2026D66191": {
+      "datum_verwerkt": "2026-12-15T11:40:30.233223+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Diverse onderwerpen visserijbeleid",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "kr|2026D66323": {
+      "datum_verwerkt": "2026-12-15T11:40:47.956229+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Stand van zaken Selibon",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
+    },
+    "bho|2026D65899": {
+      "datum_verwerkt": "2026-12-15T11:41:04.986376+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Afgifte militair materieel Oekraïne ",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "def|2026D66300": {
+      "datum_verwerkt": "2026-12-15T11:41:23.193001+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Reactie op het amendement van het lid Stultiens over middelen voor militaire steun aan Oekraïne (Kamerstuk 37060-X-3)",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "vro|2026D66113": {
+      "datum_verwerkt": "2026-12-15T11:41:42.542602+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Inzet rijksgronden voor nationale doelen in fysieke leefomgeving",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "kgg|2026D66313": {
+      "datum_verwerkt": "2026-12-15T11:41:59.502766+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Appreciatie van de gewijzigde motie van de leden Van Oosterhout en Kathmann over extra afspraken en eisen vastleggen in de nationale geïntegreerde aanpak datacenters (t.v.v. 29023-739)",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "eu|2026D66180": {
+      "datum_verwerkt": "2026-12-15T11:42:16.320191+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op het onderzoek van EPC over de uitvoering van het Europees Asiel- en Migratiepact",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "szw|2026D66235": {
+      "datum_verwerkt": "2026-12-15T11:42:34.325701+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Energiearmoede offensief",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "ez|2026D65922": {
+      "datum_verwerkt": "2026-12-15T11:42:51.876739+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Start internetconsultatie Marktremediebevoegdheid (MRB)",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "ocw|2026D66280": {
+      "datum_verwerkt": "2026-12-15T11:43:11.998224+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Stand van zaken diverse erfgoedonderwerpen en toezeggingen",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "diza|2026D65936": {
+      "datum_verwerkt": "2026-12-15T11:43:50.999546+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Uitstel toezending evaluatie Citrix Webscaler crisis",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "biza|2026D66321": {
+      "datum_verwerkt": "2026-12-15T11:44:09.879123+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Antwoorden op resterende vragen die zijn gesteld tijdens het commissiedebat Slagvaardige overheid van 1 december 2026",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "jenv|2026D65860": {
+      "datum_verwerkt": "2026-12-15T11:44:29.011485+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Aanbevelingen van de expertgroep zorgplicht het adviesrapport inzake algoritmen en AI bij online kansspelen en het WODC onderzoek bingo",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "fin|2026D66182": {
+      "datum_verwerkt": "2026-12-15T11:44:46.765841+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Veegbrief begrotingsmutaties 2026 ministerie van Financiën",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
     }
   },
   "wacht_op_herhaling": {
@@ -6004,6 +6144,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "diza"
+    "laatste_commissie_slug": "fin"
   }
 }
