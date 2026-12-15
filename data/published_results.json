@@ -12587,6 +12587,488 @@
           }
         ]
       }
+    },
+    "vws|TZ202412-062|2026D66041": {
+      "sleutel": "vws|TZ202412-062|2026D66041",
+      "eerste_signalering": "2026-12-15T15:14:15.679437+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2024A07359",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn en Sport (XVI) voor het jaar 2025 (36600-XVI) antwoord 1e termijn + rest",
+      "activiteitdatum": "2024-10-24T15:45:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202412-062",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66041",
+      "documentsoort": "Memorie van toelichting",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Memorie van toelichting",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over samenhangende preventiestrategie",
+        "Betrekking van extra maatregelen op het gebied van roken"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In de Samenhangende Preventiestrategie is vastgehouden aan de doelstellingen uit het NPA met een focus op jeugd.",
+        "Met dit wetsvoorstel wordt in het licht van de noodzaak van een samenhangend maatregelenpakket om in 2040 een rookvrije generatie te realiseren voorgesteld de Tabaks- en rookwarenwet (hierna: wet) aan te passen."
+      ],
+      "motivering": "Het document (een memorie van toelichting) geeft uitgebreide informatie over de samenhangende preventiestrategie en introduceert concrete extra maatregelen op het gebied van roken (het rookverbod voor specifieke kindomgevingen).",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de Samenhangende Preventiestrategie is vastgehouden aan de doelstellingen uit het NPA met een focus op jeugd.",
+            "geldig": true
+          },
+          {
+            "fragment": "Met dit wetsvoorstel wordt in het licht van de noodzaak van een samenhangend maatregelenpakket om in 2040 een rookvrije generatie te realiseren voorgesteld de Tabaks- en rookwarenwet (hierna: wet) aan te passen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202610-006|2026D66481": {
+      "sleutel": "szw|TZ202610-006|2026D66481",
+      "eerste_signalering": "2026-12-15T15:14:55.624427+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2025A08402",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Uitvoering Sociale Zekerheid",
+      "activiteitdatum": "2026-09-23T10:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202610-006",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66481",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief sociaal-medisch beoordelen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Halfjaarlijks overzicht van geconstateerde fouten bij UWV en bijbehorende herstelacties"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat Uitvoering sociale zekerheid van 23 september 2026 heb ik aan het lid Patijn (PRO) toegezegd aan de Tweede Kamer halfjaarlijks een schematisch overzicht te geven van geconstateerde fouten bij UWV en de bijbehorende herstelacties. Dit overzicht zal voortaan halfjaarlijks worden opgenomen in de Stand van de uitvoering."
+      ],
+      "motivering": "De minister geeft aan dat het overzicht voortaan halfjaarlijks wordt opgenomen in de Stand van de Uitvoering en verwijst naar de bijlage waar dit overzicht voor de niet-WIA herstelacties is opgenomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat Uitvoering sociale zekerheid van 23 september 2026 heb ik aan het lid Patijn (PRO) toegezegd aan de Tweede Kamer halfjaarlijks een schematisch overzicht te geven van geconstateerde fouten bij UWV en de bijbehorende herstelacties. Dit overzicht zal voortaan halfjaarlijks worden opgenomen in de Stand van de uitvoering.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202610-004|2026D66481": {
+      "sleutel": "szw|TZ202610-004|2026D66481",
+      "eerste_signalering": "2026-12-15T15:14:55.624449+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2025A08402",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Uitvoering Sociale Zekerheid",
+      "activiteitdatum": "2026-09-23T10:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202610-004",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66481",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief sociaal-medisch beoordelen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Overzicht van de kosten van de herstelacties bij het UWV"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Naar aanleiding van de vraag van het lid Heutink (Groep Markuszower) over de kosten van herstelacties wordt hieronder inzicht gegeven in het capaciteitsbeslag van niet-WIA herstelacties bij UWV."
+      ],
+      "motivering": "In de tekst wordt inzicht gegeven in het capaciteitsbeslag en de kosten van de herstelacties bij het UWV.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Naar aanleiding van de vraag van het lid Heutink (Groep Markuszower) over de kosten van herstelacties wordt hieronder inzicht gegeven in het capaciteitsbeslag van niet-WIA herstelacties bij UWV.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202607-034|2026D66481": {
+      "sleutel": "szw|TZ202607-034|2026D66481",
+      "eerste_signalering": "2026-12-15T15:14:55.624467+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2026A02280",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Uitvoeringsproblematiek UWV",
+      "activiteitdatum": "2026-07-01T14:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202607-034",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66481",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief sociaal-medisch beoordelen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Brief over de samenwerking tussen bedrijfsartsen en verzekeringsartsen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In het commissiedebat van 1 juli jl. heb ik aan het lid Van Ark (CDA) toegezegd in te gaan op de samenwerking tussen bedrijfsartsen en verzekeringsartsen."
+      ],
+      "motivering": "De minister gaat uitgebreid in op de publiek-private samenwerking en de inzet op het verbeteren van de samenwerking tussen bedrijfsartsen en verzekeringsartsen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het commissiedebat van 1 juli jl. heb ik aan het lid Van Ark (CDA) toegezegd in te gaan op de samenwerking tussen bedrijfsartsen en verzekeringsartsen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202607-032|2026D66481": {
+      "sleutel": "szw|TZ202607-032|2026D66481",
+      "eerste_signalering": "2026-12-15T15:14:55.624484+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2026A02280",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Uitvoeringsproblematiek UWV",
+      "activiteitdatum": "2026-07-01T14:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202607-032",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66481",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief sociaal-medisch beoordelen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Schriftelijke reactie op de vraag over meer inkomensondersteuning bij de ontvangers van een arbeidsongeschiktheidsuitkering"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In het commissiedebat Uitvoeringsproblematiek UWV van 1 juli jl. heb ik toegezegd schriftelijk terug te komen op de stand van zaken van de motie Neijenhuis/Ceder inzake het bevorderen van het delen van medische diagnoses met verzekeringsartsen en het uitwerken van meer inkomenszekerheid voor mensen met een arbeidsongeschiktheidsuitkering voor wie kans op herstel nagenoeg is uitgesloten. Hierbij voldoe ik aan deze toezegging."
+      ],
+      "motivering": "De minister geeft een inhoudelijke reactie op de motie over inkomenszekerheid voor mensen met een arbeidsongeschiktheidsuitkering.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het commissiedebat Uitvoeringsproblematiek UWV van 1 juli jl. heb ik toegezegd schriftelijk terug te komen op de stand van zaken van de motie Neijenhuis/Ceder inzake het bevorderen van het delen van medische diagnoses met verzekeringsartsen en het uitwerken van meer inkomenszekerheid voor mensen met een arbeidsongeschiktheidsuitkering voor wie kans op herstel nagenoeg is uitgesloten. Hierbij voldoe ik aan deze toezegging.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kr|TZ202605-095|2026D66095": {
+      "sleutel": "kr|TZ202605-095|2026D66095",
+      "eerste_signalering": "2026-12-15T15:18:05.746369+00:00",
+      "commissie_id": "af1f56ee-1f1f-4bed-b0ab-31097ecdddef",
+      "commissie_afkorting": "KR",
+      "commissie_naam": "Vaste commissie voor Koninkrijksrelaties",
+      "commissie_slug": "kr",
+      "selectiereden": "KR is voortouwcommissie",
+      "activiteitnummer": "2026A00464",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Bonaire, Sint Eustatius en Saba",
+      "activiteitdatum": "2026-05-27T15:00:00+02:00",
+      "activiteitvoortouw": "KR",
+      "toezeggingnummer": "TZ202605-095",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66095",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Goed en slagvaardig bestuur Bonaire, Sint Eustatius en Saba",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer informeren middels een rapportage over goed bestuur in Bonaire, Sint Eustatius en Saba."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Middels deze brief informeer ik uw Kamer hoe ik, in samenwerking met de eilandsbesturen, opvolging geef aan de aanbevelingen van het SEO Economisch Onderzoek (hierna: SEO) rapport over de bescherming van melders van integriteitsschendingen, waaronder klokkenluiders, in Caribisch Nederland."
+      ],
+      "motivering": "De brief bevat een uitgebreide voortgangsrapportage over goed en slagvaardig bestuur in Bonaire, Sint Eustatius en Saba, inclusief actielijnen, voortgang op het gebied van integere overheid en adequate kaders, waarmee de toegezegde rapportage is geleverd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Middels deze brief informeer ik uw Kamer hoe ik, in samenwerking met de eilandsbesturen, opvolging geef aan de aanbevelingen van het SEO Economisch Onderzoek (hierna: SEO) rapport over de bescherming van melders van integriteitsschendingen, waaronder klokkenluiders, in Caribisch Nederland.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-058|2026D66411": {
+      "sleutel": "ocw|TZ202606-058|2026D66411",
+      "eerste_signalering": "2026-12-15T15:20:27.259570+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00472",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Passend onderwijs",
+      "activiteitdatum": "2026-05-27T09:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-058",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66411",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Richting inclusief onderwijs: aanpak groei gespecialiseerd onderwijs & evaluatie verbeteraanpak passend onderwijs",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "bestuurlijke afspraken met de Sectorraad GO en ONSwv over toelaatbaarheidsverklaringen voor leerlingen met een ernstige meervoudige beperking",
+        "afschrift van de afspraken aan de Kamer"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarom heb ik uw Kamer tijdens het commissiedebat passend onderwijs van 27 mei 2026 toegezegd om de bestuurlijke afspraken met de Sectorraad GO en ONSwv te herbevestigen en daarbij goede afspraken te maken over de monitoring en evaluatie.",
+        "Als bijlage bij deze brief stuur ik u deze bestuurlijke afspraken toe."
+      ],
+      "motivering": "De staatssecretaris heeft in de brief de bestuurlijke afspraken met de Sectorraad GO en ONSwv herbevestigd en de monitoring en evaluatie ervan geborgd. De afspraken zijn als bijlage bij de brief gevoegd, waarmee de toezegging inhoudelijk is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarom heb ik uw Kamer tijdens het commissiedebat passend onderwijs van 27 mei 2026 toegezegd om de bestuurlijke afspraken met de Sectorraad GO en ONSwv te herbevestigen en daarbij goede afspraken te maken over de monitoring en evaluatie.",
+            "geldig": true
+          },
+          {
+            "fragment": "Als bijlage bij deze brief stuur ik u deze bestuurlijke afspraken toe.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-055|2026D66411": {
+      "sleutel": "ocw|TZ202606-055|2026D66411",
+      "eerste_signalering": "2026-12-15T15:20:27.259592+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00472",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Passend onderwijs",
+      "activiteitdatum": "2026-05-27T09:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-055",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66411",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Richting inclusief onderwijs: aanpak groei gespecialiseerd onderwijs & evaluatie verbeteraanpak passend onderwijs",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "evaluatie verbeteraanpak passend onderwijs",
+        "verbeteraanpak passend onderwijs",
+        "financiering van samenwerkingsverbanden",
+        "financiering van het rommelpotje"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Conform toezegging aan uw Kamer tijdens het debat passend en inclusief onderwijs eind mei is de verbeteraanpak geëvalueerd.",
+        "Mede naar aanleiding van het rapport Over de Lijnen van René Peters, dat ik u eerder dit jaar heb toegestuurd, zijn de samenwerkingsverbanden bezig met het versterken van niet-vrijblijvende regionale samenwerking. Samenwerkingsverbanden voeren hierover in hun regio’s de gesprekken en nemen hierin mee wat dit betekent voor de gewenste schaal en omvang van het samenwerkingsverband en voor het financieringsmodel."
+      ],
+      "motivering": "De brief bevat de evaluatie van de verbeteraanpak passend onderwijs en gaat in op de verbeteraanpak. Daarnaast wordt in de tekst ingegaan op de rol en financiering van samenwerkingsverbanden in de transitie naar inclusief onderwijs, wat de toezegging over de financiering dekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Conform toezegging aan uw Kamer tijdens het debat passend en inclusief onderwijs eind mei is de verbeteraanpak geëvalueerd.",
+            "geldig": true
+          },
+          {
+            "fragment": "Mede naar aanleiding van het rapport Over de Lijnen van René Peters, dat ik u eerder dit jaar heb toegestuurd, zijn de samenwerkingsverbanden bezig met het versterken van niet-vrijblijvende regionale samenwerking. Samenwerkingsverbanden voeren hierover in hun regio’s de gesprekken en nemen hierin mee wat dit betekent voor de gewenste schaal en omvang van het samenwerkingsverband en voor het financieringsmodel.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202610-075|2026D66030": {
+      "sleutel": "diza|TZ202610-075|2026D66030",
+      "eerste_signalering": "2026-12-15T15:21:05.172231+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A01661",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitaliserende overheid en toezicht",
+      "activiteitdatum": "2026-09-30T10:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202610-075",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66030",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Reactie op het verzoek van het lid Kathmann, gedaan tijdens de Regeling van Werkzaamheden van 17 november 2026, over de afhankelijkheid van de Rijksoverheid van Microsoft",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over het uitvoeren van stresstesten en invulling geven aan de motie Cloud is out"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief wordt voldaan aan de toezegging om de Tweede Kamer uiterlijk eind 2026 per brief te informeren over de voortgang van het uitvoeren van stresstesten in het kader van de motie Cloud is out"
+      ],
+      "motivering": "De bewindspersoon heeft in deze brief expliciet verwezen naar de toezegging en heeft uiteengezet hoe invulling wordt gegeven aan de motie Cloud is out via exitplannen in het kader van het rijksbreed cloudbeleid.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief wordt voldaan aan de toezegging om de Tweede Kamer uiterlijk eind 2026 per brief te informeren over de voortgang van het uitvoeren van stresstesten in het kader van de motie Cloud is out",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202607-042|2026D66373": {
+      "sleutel": "vws|TZ202607-042|2026D66373",
+      "eerste_signalering": "2026-12-15T15:25:00.182771+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A04698",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "PGB",
+      "activiteitdatum": "2026-06-23T17:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202607-042",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66373",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Verkenning naar een toekomstige organisatie van de kinderpalliatieve zorg",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De uitkomst van de verkenning naar intensieve medische kindzorg."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In opdracht van VWS heeft bureau Andersson Elffers Felix (AEF) een verkenning uitgevoerd naar wat kinderpalliatieve zorg precies inhoudt en wat dit betekent voor de toekomstige opdracht, rol en positie van het Kenniscentrum Kinderpalliatieve Zorg (KKZ). Deze verkenning bied ik u hierbij aan."
+      ],
+      "motivering": "De verkenning naar de kinderpalliatieve en medische kindzorg is met de brief aangeboden aan de Kamer, waarmee de inhoudelijke verplichting is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In opdracht van VWS heeft bureau Andersson Elffers Felix (AEF) een verkenning uitgevoerd naar wat kinderpalliatieve zorg precies inhoudt en wat dit betekent voor de toekomstige opdracht, rol en positie van het Kenniscentrum Kinderpalliatieve Zorg (KKZ). Deze verkenning bied ik u hierbij aan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202607-118|2026D66373": {
+      "sleutel": "vws|TZ202607-118|2026D66373",
+      "eerste_signalering": "2026-12-15T15:25:00.182790+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2026A04832",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over de sluiting van twee zorgvilla's van ExpertCare",
+      "activiteitdatum": "2026-07-02T14:21:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202607-118",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66373",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Verkenning naar een toekomstige organisatie van de kinderpalliatieve zorg",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de verkenning van de medische kindzorg."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In opdracht van VWS heeft bureau Andersson Elffers Felix (AEF) een verkenning uitgevoerd naar wat kinderpalliatieve zorg precies inhoudt en wat dit betekent voor de toekomstige opdracht, rol en positie van het Kenniscentrum Kinderpalliatieve Zorg (KKZ). Deze verkenning bied ik u hierbij aan."
+      ],
+      "motivering": "De verkenning van de medische kindzorg is in het najaar van 2026 toegezonden met deze brief.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In opdracht van VWS heeft bureau Andersson Elffers Felix (AEF) een verkenning uitgevoerd naar wat kinderpalliatieve zorg precies inhoudt en wat dit betekent voor de toekomstige opdracht, rol en positie van het Kenniscentrum Kinderpalliatieve Zorg (KKZ). Deze verkenning bied ik u hierbij aan.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

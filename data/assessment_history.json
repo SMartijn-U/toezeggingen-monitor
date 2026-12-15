@@ -6103,6 +6103,146 @@
       "onderwerp": "Veegbrief begrotingsmutaties 2026 ministerie van Financiën",
       "commissie_slug": "fin",
       "commissie_afkorting": "FIN"
+    },
+    "vws|2026D66041": {
+      "datum_verwerkt": "2026-12-15T15:14:15.679407+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "szw|2026D66481": {
+      "datum_verwerkt": "2026-12-15T15:14:55.624401+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Voortgangsbrief sociaal-medisch beoordelen",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "ienw|2026D66433": {
+      "datum_verwerkt": "2026-12-15T15:15:32.686491+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Appreciatie van de motie van het lid Van der Plas over stijging van de vrachttarieven gelijktrekken met de indexatie onder de huidige Waddenveerconcessie (Kamerstuk 37020-A-31)",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "buza|2026D66334": {
+      "datum_verwerkt": "2026-12-15T15:15:49.145333+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Decemberbrief Buitenlandse Zaken 2026",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "lvvn|2026D66218": {
+      "datum_verwerkt": "2026-12-15T15:17:28.066479+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Reactie op het 4-puntenplan van het lid Kostić over dierproeven",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "kr|2026D66095": {
+      "datum_verwerkt": "2026-12-15T15:18:05.746351+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Goed en slagvaardig bestuur Bonaire, Sint Eustatius en Saba",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
+    },
+    "bho|2026D66330": {
+      "datum_verwerkt": "2026-12-15T15:18:43.198658+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Decemberbrief Buitenlandse Handel en Ontwikkelingshulp (BHOS) 2026",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "def|2026D66584": {
+      "datum_verwerkt": "2026-12-15T15:19:00.029009+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Publicatie Volkskrant artikel over de steun aan Oekraïne",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "vro|2026D66561": {
+      "datum_verwerkt": "2026-12-15T15:19:42.975401+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Uitvoering begrotingen 2026, Staten Generaal, Overige Hoge Colleges van Staat, Kabinetten van de Gouverneur en de Kiesraad, Koninkrijksrelaties, BES-fonds, Binnenlandse Zaken, Volkshuisvesting en Ruimtelijke Ordening, Gemeentefonds en Provinciefonds",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "ocw|2026D66411": {
+      "datum_verwerkt": "2026-12-15T15:20:27.259544+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Richting inclusief onderwijs: aanpak groei gespecialiseerd onderwijs & evaluatie verbeteraanpak passend onderwijs",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "diza|2026D66030": {
+      "datum_verwerkt": "2026-12-15T15:21:05.172209+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Reactie op het verzoek van het lid Kathmann, gedaan tijdens de Regeling van Werkzaamheden van 17 november 2026, over de afhankelijkheid van de Rijksoverheid van Microsoft",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "biza|2026D66534": {
+      "datum_verwerkt": "2026-12-15T15:21:49.629530+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "jenv|2026D66440": {
+      "datum_verwerkt": "2026-12-15T15:22:38.793308+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "fin|2026D66177": {
+      "datum_verwerkt": "2026-12-15T15:24:32.654327+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Procesbrief en appreciatie motie naar aanleiding van de motie-Stultiens over belastingontwijking (Kamerstuk 37060-2)",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "vws|2026D66373": {
+      "datum_verwerkt": "2026-12-15T15:25:00.182751+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Verkenning naar een toekomstige organisatie van de kinderpalliatieve zorg",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "szw|2026D66376": {
+      "datum_verwerkt": "2026-12-15T15:25:37.001539+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Voortgang werkagenda SUWI 2026",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "ienw|2026D66323": {
+      "datum_verwerkt": "2026-12-15T15:26:41.481511+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Stand van zaken Selibon",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "buza|2026D66287": {
+      "datum_verwerkt": "2026-12-15T15:27:22.345145+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over een planningsbrief Buitenlandse zaken 2027",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "lvvn|2026D66143": {
+      "datum_verwerkt": "2026-12-15T15:27:55.533083+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Afschrift reactie op statement van Vereniging Vruchtbare Kringloop Oost (VK-Oost) over uitwerking stikstofbeleid",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "kr|2026D66561": {
+      "datum_verwerkt": "2026-12-15T15:28:12.388431+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Uitvoering begrotingen 2026, Staten Generaal, Overige Hoge Colleges van Staat, Kabinetten van de Gouverneur en de Kiesraad, Koninkrijksrelaties, BES-fonds, Binnenlandse Zaken, Volkshuisvesting en Ruimtelijke Ordening, Gemeentefonds en Provinciefonds",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
     }
   },
   "wacht_op_herhaling": {
@@ -6144,6 +6284,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "fin"
+    "laatste_commissie_slug": "kr"
   }
 }
