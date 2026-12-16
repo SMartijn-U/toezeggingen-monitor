@@ -13674,6 +13674,630 @@
           }
         ]
       }
+    },
+    "ienw|TZ202610-037|2026D67169": {
+      "sleutel": "ienw|TZ202610-037|2026D67169",
+      "eerste_signalering": "2026-12-16T22:24:53.330997+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A04986",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Spoorgoederenvervoer",
+      "activiteitdatum": "2026-10-01T14:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-037",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67169",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "KiM-onderzoek spoorgoederenvervoer",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Met betrokkenen en het KiM naar de volumeontwikkeling kijken",
+        "Beoogde volumestijging op het spoorgoederenvervoer onder de loep nemen",
+        "Mogelijke maatregelen onderzoeken om het spoorgoederenvervoer op een effectieve manier financieel te stimuleren"
+      ],
+      "ontbrekende_onderdelen": [
+        "Het betrekken van het ongelijke speelveld tussen Nederland en omliggende landen bij het onderzoek",
+        "Terugkoppeling aan de Kamer over de resultaten van het onderzoek naar de volumeontwikkeling en de maatregelen"
+      ],
+      "bewijsfragmenten": [
+        "Toegezegd is dat de beoogde volumestijging op het spoorgoederenvervoer onder de loep wordt genomen en de mogelijke maatregelen worden onderzocht om het spoorgoederenvervoer op een effectieve manier financieel te stimuleren (TZ202610-037).",
+        "Inmiddels heb ik het door het KiM uitgevoerde onderzoek ontvangen (bijgevoegd) en is met deskundigen gesproken over de meest doeltreffende en efficiënte inzet van de € 12 miljoen."
+      ],
+      "motivering": "De staatssecretaris heeft het onderzoek van het KiM ontvangen en gesproken met deskundigen over de inzet van middelen voor financiële stimulering. De resultaten van het onderzoek naar de volumeontwikkeling en de onderzochte maatregelen zijn echter niet geëxpliciteerd in de brief; de brief kondigt aan dat de invulling later volgt. Daarnaast ontbreekt in het document elke vermelding over het meenemen van het ongelijke speelveld tussen Nederland en omliggende landen, wat onderdeel was van de toezegging op verzoek van het lid Schutz.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Toegezegd is dat de beoogde volumestijging op het spoorgoederenvervoer onder de loep wordt genomen en de mogelijke maatregelen worden onderzocht om het spoorgoederenvervoer op een effectieve manier financieel te stimuleren (TZ202610-037).",
+            "geldig": true
+          },
+          {
+            "fragment": "Inmiddels heb ik het door het KiM uitgevoerde onderzoek ontvangen (bijgevoegd) en is met deskundigen gesproken over de meest doeltreffende en efficiënte inzet van de € 12 miljoen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202612-106|2026D66905": {
+      "sleutel": "lvvn|TZ202612-106|2026D66905",
+      "eerste_signalering": "2026-12-16T22:25:31.608446+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2026A01439",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Zoönosen en dierziekten",
+      "activiteitdatum": "2026-11-19T14:00:00+01:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202612-106",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66905",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Toezegging gedaan aan het lid Kostić, tijdens het commissiedebat zoönosen en dierziekten van 19 november 2026, over jacht en faunabeleid in relatie tot vogelgriep",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de vragen die tijdens het debat gesteld zijn over het onderwerp jacht en faunabeleid in relatie tot de vogelgriep"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat van 19 november 2026 over zoönosen en dierziekten heeft de staatssecretaris van LVVN, naar aanleiding van vragen van het lid Kostić toegezegd dat ik uw Kamer nader zou informeren over het onderwerp jacht en faunabeleid in relatie tot vogelgriep."
+      ],
+      "motivering": "De minister heeft de Kamer door middel van deze brief geïnformeerd over het onderwerp jacht en faunabeleid in relatie tot de vogelgriep naar aanleiding van de gestelde vragen tijdens het debat. Hiermee is de inhoudelijke verplichting volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat van 19 november 2026 over zoönosen en dierziekten heeft de staatssecretaris van LVVN, naar aanleiding van vragen van het lid Kostić toegezegd dat ik uw Kamer nader zou informeren over het onderwerp jacht en faunabeleid in relatie tot vogelgriep.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202610-257|2026D67188": {
+      "sleutel": "vro|TZ202610-257|2026D67188",
+      "eerste_signalering": "2026-12-16T22:25:49.260067+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A01796",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Klimaatbeleid gebouwde omgeving",
+      "activiteitdatum": "2026-10-14T10:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202610-257",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67188",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Reactie op verzoek commissie over de brandbrief van Huurderscollectief Pottebakkerserf Rijssen over een acute gezondheidscrisis en gedwongen ontruiming door UF-schuim",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In overleg treden met RIVM, GGD en VWS",
+        "Terugkomen op hoe een mogelijke realistische norm met betrekking tot UF-schuim eruit kan zien en of de grenswaarde in het Bbl moet worden aangepast"
+      ],
+      "ontbrekende_onderdelen": [
+        "Definitief vaststellen of en hoe de huidige grenswaarde in het Bbl wordt aangepast na het verschijnen van meer onderzoeksgegevens in het eerste kwartaal"
+      ],
+      "bewijsfragmenten": [
+        "Tot slot heb ik aan het lid Steen toegezegd dit najaar na overleg met RIVM, GGD en VWS terug te komen op hoe een mogelijke realistische norm met betrekking tot UF-schuim er uit kan zien (TZ202610-257).",
+        "Dat betekent dat ik nu helaas nog niet definitief kan vaststellen of en hoe de huidige grenswaarde in het Bbl wordt aangepast."
+      ],
+      "motivering": "De minister refereert expliciet aan de toezegging en geeft aan dat overleg heeft plaatsgevonden met RIVM, GGD en VWS. Ook wordt gerapporteerd over de stand van zaken rondom de norm en de mogelijke aanpassing van de grenswaarde in het Bbl. Omdat de minister aangeeft dat er nog meer onderzoeksgegevens nodig zijn in het eerste kwartaal en nog niet definitief kan worden vastgesteld of en hoe de grenswaarde wordt aangepast, is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tot slot heb ik aan het lid Steen toegezegd dit najaar na overleg met RIVM, GGD en VWS terug te komen op hoe een mogelijke realistische norm met betrekking tot UF-schuim er uit kan zien (TZ202610-257).",
+            "geldig": true
+          },
+          {
+            "fragment": "Dat betekent dat ik nu helaas nog niet definitief kan vaststellen of en hoe de huidige grenswaarde in het Bbl wordt aangepast.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kgg|TZ202610-034|2026D67242": {
+      "sleutel": "kgg|TZ202610-034|2026D67242",
+      "eerste_signalering": "2026-12-16T22:26:29.750438+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2026A00908",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Voortgang klimaatbeleid",
+      "activiteitdatum": "2026-09-30T14:00:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202610-034",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67242",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Voortgang Verduurzaming Industrie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de stimulering van startups op het gebied van koolstofverwijdering."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hiermee wordt invulling gegeven aan de toezegging om uw Kamer te informeren over de stimulering van startups op het gebied van koolstofverwijdering."
+      ],
+      "motivering": "In de brief wordt expliciet aangegeven dat hiermee invulling wordt gegeven aan de toezegging om de Kamer te informeren over de stimulering van startups op het gebied van koolstofverwijdering. De benodigde informatie is daarmee volledig verstrekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hiermee wordt invulling gegeven aan de toezegging om uw Kamer te informeren over de stimulering van startups op het gebied van koolstofverwijdering.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kgg|TZ202604-130|2026D67242": {
+      "sleutel": "kgg|TZ202604-130|2026D67242",
+      "eerste_signalering": "2026-12-16T22:26:29.750455+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2026A00775",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verduurzaming industrie",
+      "activiteitdatum": "2026-04-16T10:00:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202604-130",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67242",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Voortgang Verduurzaming Industrie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een update over de stand van zaken van de integrale aanpak van de industrie."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een integrale aanpak industrie inclusief de chemie."
+      ],
+      "bewijsfragmenten": [
+        "Daarom zetten we in op een integrale aanpak – met maatwerk voor individuele bedrijven en clusters, zoals uiteengezet in de brief van 16 oktober jl.."
+      ],
+      "motivering": "Het document biedt weliswaar een voortgangsbrief over de verduurzaming van de industrie met aandacht voor maatwerk en clusters, maar de oorspronkelijke toezegging zag specifiek op een brief over een integrale aanpak inclusief de chemie. De brief verwijst hiervoor deels terug naar eerdere brieven en kondigt verdere analyses aan voor het voorjaar.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarom zetten we in op een integrale aanpak – met maatwerk voor individuele bedrijven en clusters, zoals uiteengezet in de brief van 16 oktober jl..",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kgg|TZ202609-026|2026D67242": {
+      "sleutel": "kgg|TZ202609-026|2026D67242",
+      "eerste_signalering": "2026-12-16T22:26:29.750474+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2026A05607",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Circulaire economie (voortzetting, tweede termijn)",
+      "activiteitdatum": "2026-09-08T18:00:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202609-026",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67242",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Voortgang Verduurzaming Industrie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over bestaande regelingen zoals DEI+ en onderzoek naar optimalisatie daarvan."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een update over de bestaande regelingen voor circulaire economie, inclusief de financiering daarvan."
+      ],
+      "bewijsfragmenten": [
+        "Afgelopen periode is het kabinet gestart met een onderzoek hoe dit instrumentarium geoptimaliseerd kan worden. De uitkomsten van dit onderzoek worden betrokken bij de afwegingen in het kader van de voorjaarsbesluitvorming."
+      ],
+      "motivering": "Het document noemt weliswaar instrumenten zoals de DEI+, maar de specifieke update over de bestaande regelingen voor circulaire economie en de financiering daarvan wordt grotendeels doorgeschoven naar het voorjaar in plaats van volledig in deze brief uitgewerkt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Afgelopen periode is het kabinet gestart met een onderzoek hoe dit instrumentarium geoptimaliseerd kan worden. De uitkomsten van dit onderzoek worden betrokken bij de afwegingen in het kader van de voorjaarsbesluitvorming.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "kgg|TZ202509-053|2026D67242": {
+      "sleutel": "kgg|TZ202509-053|2026D67242",
+      "eerste_signalering": "2026-12-16T22:26:29.750491+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2025A05886",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Verduurzaming industrie ",
+      "activiteitdatum": "2025-09-10T09:30:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202509-053",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67242",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Voortgang Verduurzaming Industrie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over cluster 6 en de regioaanpak industrie."
+      ],
+      "ontbrekende_onderdelen": [
+        "Het opnemen van de planningsvraag van de sectoren binnen cluster 6 in de brief over netcongestie."
+      ],
+      "bewijsfragmenten": [
+        "Het kabinet blijft ook invulling geven aan Actieplan 2.0 Cluster 6 dat vorig jaar september naar uw Kamer is gestuurd."
+      ],
+      "motivering": "Hoewel de brief uitgebreid ingaat op Cluster 6 en de regioaanpak, wordt de specifieke planningsvraag van de sectoren binnen cluster 6 in de context van een netcongestiebrief niet expliciet en volledig afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet blijft ook invulling geven aan Actieplan 2.0 Cluster 6 dat vorig jaar september naar uw Kamer is gestuurd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202611-048|2026D67195": {
+      "sleutel": "ocw|TZ202611-048|2026D67195",
+      "eerste_signalering": "2026-12-16T22:27:08.048575+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04923",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-11-05T13:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202611-048",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67195",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Gezonde academische cultuur",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een nadere uitwerking van en toelichting op de motie van de leden Boomsma en Claassen over het cv weer hanteren als honoreringscriterium voor NWO-beurzen",
+        "Daarbij wordt ook ingegaan op de uitkomsten van de evaluatie van het programma Erkennen en Waarderen"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een beleidsreactie op de twee adviezen van KNAW over academische vrijheid en vrijheid van meningsuiting, met daarbij ook de visie van het kabinet op wetenschapsbeoefening, het risico op politieke inmenging en baanzekerheid",
+        "Een reactie op de motie van het lid Abdi over de institutionele onafhankelijkheid van hogeronderwijsinstellingen wettelijk waarborgen",
+        "Een beleidsreactie op het rapport van het Rathenau Instituut over academische vrijheid",
+        "Een update over WetenschapVeilig",
+        "Een toelichting op de herziening van de Nationale Gedragscode Wetenschappelijke integriteit",
+        "Een beleidsreactie op het rapport Wetenschap onder druk van het Rathenau Instituut"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast geef ik invulling aan de motie Boomsma en Claassen over het cv weer hanteren als honoreringscriterium voor NWO-beurzen, aan de motie Rooderkerk c.s. over onderzoekers stimuleren en ondersteunen bij activiteiten gericht op valorisatie en maatschappelijke impact, aan de motie Van der Woude en Van der Molen over een onafhankelijke evaluatie van het programma Erkennen & Waarderen, en de toezeggingen zoals gedaan tijdens het commissiedebat Onderzoek en Wetenschapsbeleid op 5 november jl."
+      ],
+      "motivering": "Het document bevat wel een reactie op de motie Boomsma en Claassen en bespreekt de evaluatie van het programma Erkennen & Waarderen, waarmee deze onderdelen zijn afgedaan. De overige specifieke onderdelen uit de toezegging, zoals de beleidsreacties op de adviezen van de KNAW en rapporten van het Rathenau Instituut over academische vrijheid, de update over WetenschapVeilig, de toelichting op de Gedragscode en de reactie op de motie-Abdi, ontbreken in de brief.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast geef ik invulling aan de motie Boomsma en Claassen over het cv weer hanteren als honoreringscriterium voor NWO-beurzen, aan de motie Rooderkerk c.s. over onderzoekers stimuleren en ondersteunen bij activiteiten gericht op valorisatie en maatschappelijke impact, aan de motie Van der Woude en Van der Molen over een onafhankelijke evaluatie van het programma Erkennen & Waarderen, en de toezeggingen zoals gedaan tijdens het commissiedebat Onderzoek en Wetenschapsbeleid op 5 november jl.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202611-053|2026D67195": {
+      "sleutel": "ocw|TZ202611-053|2026D67195",
+      "eerste_signalering": "2026-12-16T22:27:08.048592+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04923",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-11-05T13:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202611-053",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67195",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Gezonde academische cultuur",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een beleidsreactie op de evaluatie van het Nationaal Actieplan Diversiteit en Inclusie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Reactie op de evaluatie nationaal actieplan voor meer diversiteit en inclusie"
+      ],
+      "motivering": "In de brief wordt expliciet ingegaan op de eindevaluatie van het Nationaal Actieplan voor meer Diversiteit en Inclusie en wordt een volledige beleidsreactie hierop gegeven, waarmee dit onderdeel volledig is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Reactie op de evaluatie nationaal actieplan voor meer diversiteit en inclusie",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-100|2026D67195": {
+      "sleutel": "ocw|TZ202604-100|2026D67195",
+      "eerste_signalering": "2026-12-16T22:27:08.048619+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00458",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Hoger onderwijs, studiefinanciering en DUO",
+      "activiteitdatum": "2026-04-08T13:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-100",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67195",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Gezonde academische cultuur",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "Het vervolg van de wettelijke zorgplicht in het kader van sociale veiligheid"
+      ],
+      "bewijsfragmenten": [
+        "Tevens werk ik aan het wetsvoorstel zorgplicht sociale veiligheid, dat beoogt de verantwoordelijkheid van instellingen voor de sociale veiligheid van studenten vast te leggen, waar uw Kamer binnenkort een brief over ontvangt."
+      ],
+      "motivering": "De brief meldt dat er wordt gewerkt aan het wetsvoorstel zorgplicht sociale veiligheid en kondigt aan dat de Kamer hierover binnenkort een brief zal ontvangen. De inhoudelijke uitwerking is daarmee nog niet geleverd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tevens werk ik aan het wetsvoorstel zorgplicht sociale veiligheid, dat beoogt de verantwoordelijkheid van instellingen voor de sociale veiligheid van studenten vast te leggen, waar uw Kamer binnenkort een brief over ontvangt.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202412-135|2026D66960": {
+      "sleutel": "jenv|TZ202412-135|2026D66960",
+      "eerste_signalering": "2026-12-16T22:28:10.576818+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2023A07835",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Jeugdbescherming ",
+      "activiteitdatum": "2024-12-05T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202412-135",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66960",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Plan van aanpak Periodieke Rapportage Jeugdbescherming",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Het betrekken van de resultaten van de proeftuinen van het Toekomstscenario kind- en gezinsbescherming in het kader van de jeugdbescherming"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een specifieke reactie op de vragen en suggesties van het lid Ceder over jongeren binnen de proeftuinen die verspreid wonen, vaak verhuizen of geen vaste verblijfplaats hebben"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast worden de resultaten van de proeftuinen van het Toekomstscenario kind- en gezinsbescherming in de evaluatie betrokken."
+      ],
+      "motivering": "Het document bespreekt de proeftuinen van het Toekomstscenario kind- en gezinsbescherming, maar gaat niet specifiek in op de vragen en suggesties van het lid Ceder over jongeren die verspreid wonen, vaak verhuizen of geen vaste verblijfplaats hebben.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast worden de resultaten van de proeftuinen van het Toekomstscenario kind- en gezinsbescherming in de evaluatie betrokken.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202411-066|2026D66859": {
+      "sleutel": "def|TZ202411-066|2026D66859",
+      "eerste_signalering": "2026-12-16T22:29:23.965894+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2024A06211",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Nederlandse en Europese defensie-industrie ",
+      "activiteitdatum": "2024-10-15T18:30:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202411-066",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66859",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Toekomstverkenningen van de Europese veiligheid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Inzicht geven in keuzes met betrekking tot gezamenlijke inkoop en samenwerking binnen de Europese defensie-industrie."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een expliciet overzicht van nieuwe stappen specifiek gezet met betrekking tot de Europese gezamenlijke inkoop van defensiematerieel."
+      ],
+      "bewijsfragmenten": [
+        "Binnen de EU liggen onder meer kansen bij de versterking van de Europese defensie-industrie, gezamenlijke aanschaf en capability development en militaire mobiliteit."
+      ],
+      "motivering": "Het document noemt weliswaar gezamenlijke aanschaf binnen de EU, maar werkt niet specifiek de nieuwe stappen van de Europese gezamenlijke inkoop van defensiematerieel uit.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Binnen de EU liggen onder meer kansen bij de versterking van de Europese defensie-industrie, gezamenlijke aanschaf en capability development en militaire mobiliteit.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "fin|TZ202603-148|2026D66897": {
+      "sleutel": "fin|TZ202603-148|2026D66897",
+      "eerste_signalering": "2026-12-16T22:29:45.241531+00:00",
+      "commissie_id": "d38afba0-042f-4f3b-b0c8-b2df24eba6a7",
+      "commissie_afkorting": "FIN",
+      "commissie_naam": "Vaste commissie voor Financiën",
+      "commissie_slug": "fin",
+      "selectiereden": "FIN is voortouwcommissie",
+      "activiteitnummer": "2025A03433",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Belastingdienst",
+      "activiteitdatum": "2026-03-19T10:00:00+01:00",
+      "activiteitvoortouw": "FIN",
+      "toezeggingnummer": "TZ202603-148",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66897",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Jaarplan Belastingdienst 2027, Fiscale Monitor 2026 en Rapportage van de Belangenbehartiger voor Belastingplichtigen en Toeslaggerechtigden (BBT)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De resultaten van het nadere onderzoek naar RAM-spreadsheets bij de Belastingdienst, de Douane en Dienst Toeslagen."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In bijlage 2 komt ook de eerder toegezegde zoekslag naar RAM-spreadsheets bij de Belastingdienst, Douane en Dienst Toeslagen aan de orde."
+      ],
+      "motivering": "De resultaten van de zoekslag naar RAM-spreadsheets zijn opgenomen, maar de toezegging spreekt over het opnemen in 'elke volgende stand van zakenbrief'. Omdat het document zelf een beleidsbrief is en verwijst naar bijlage 2 voor de specifieke toezeggingen en de zoekslag (waarbij Dienst Toeslagen deze pas begin 2027 afrondt), dekt dit de resultaten grotendeels, maar blijft een deel van de opvolging mogelijk voorbehouden aan latere momenten.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In bijlage 2 komt ook de eerder toegezegde zoekslag naar RAM-spreadsheets bij de Belastingdienst, Douane en Dienst Toeslagen aan de orde.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "fin|TZ202403-035|2026D66897": {
+      "sleutel": "fin|TZ202403-035|2026D66897",
+      "eerste_signalering": "2026-12-16T22:29:45.241554+00:00",
+      "commissie_id": "d38afba0-042f-4f3b-b0c8-b2df24eba6a7",
+      "commissie_afkorting": "FIN",
+      "commissie_naam": "Vaste commissie voor Financiën",
+      "commissie_slug": "fin",
+      "selectiereden": "FIN is voortouwcommissie",
+      "activiteitnummer": "2023A06174",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Belastingdienst",
+      "activiteitdatum": "2024-02-15T14:00:00+01:00",
+      "activiteitvoortouw": "FIN",
+      "toezeggingnummer": "TZ202403-035",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66897",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Jaarplan Belastingdienst 2027, Fiscale Monitor 2026 en Rapportage van de Belangenbehartiger voor Belastingplichtigen en Toeslaggerechtigden (BBT)",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De routekaart Inzage Fiscaal Dossier als onderdeel van de informatie over de uitwerking van het recht op inzage van het eigen fiscale dossier."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ook ontvangt u bij deze brief de Fiscale Monitor 2026 (bijlage 3), de rapportage van de onafhankelijke Belangenbehartiger (bijlage 4), de Compliance Map 2026 (bijlage 5) en de routekaart Inzage Fiscaal Dossier (bijlage 6)."
+      ],
+      "motivering": "De routekaart Inzage Fiscaal Dossier wordt als bijlage bij de brief gevoegd en aangeboden, waarmee voldaan is aan de verplichting om nadere informatie te verstrekken over de uitwerking van het recht op inzage van het eigen fiscale dossier.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ook ontvangt u bij deze brief de Fiscale Monitor 2026 (bijlage 3), de rapportage van de onafhankelijke Belangenbehartiger (bijlage 4), de Compliance Map 2026 (bijlage 5) en de routekaart Inzage Fiscaal Dossier (bijlage 6).",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
