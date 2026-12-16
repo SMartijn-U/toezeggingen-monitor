@@ -13069,6 +13069,270 @@
           }
         ]
       }
+    },
+    "diza|TZ202501-014|2026D65969": {
+      "sleutel": "diza|TZ202501-014|2026D65969",
+      "eerste_signalering": "2026-12-16T07:09:52.758607+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2024A06961",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Online kinderrechten ",
+      "activiteitdatum": "2024-12-19T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202501-014",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65969",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Kabinetsreactie op de initiatiefnota van de leden Dassen en Kathmann over Veilig Online (Kamerstuk 36853)",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In gesprek gaan met het veld over veiligheid online",
+        "De Kamer hierover informeren"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Deze strategie is opgebouwd langs vijf pijlers en is tot stand gekomen na sessies en gesprekken met partijen uit het veld."
+      ],
+      "motivering": "De staatssecretaris heeft in deze brief (als reactie op de initiatiefnota) gerapporteerd over de gevoerde gesprekken met partijen uit het veld bij de totstandkoming van de herijkte strategie online kinderrechten en de Kamer daarmee geïnformeerd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Deze strategie is opgebouwd langs vijf pijlers en is tot stand gekomen na sessies en gesprekken met partijen uit het veld.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "fin|TZ202603-047|2026D66699": {
+      "sleutel": "fin|TZ202603-047|2026D66699",
+      "eerste_signalering": "2026-12-16T07:10:34.222870+00:00",
+      "commissie_id": "d38afba0-042f-4f3b-b0c8-b2df24eba6a7",
+      "commissie_afkorting": "FIN",
+      "commissie_naam": "Vaste commissie voor Financiën",
+      "commissie_slug": "fin",
+      "selectiereden": "FIN is voortouwcommissie",
+      "activiteitnummer": "2026A01040",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Fiscaliteit",
+      "activiteitdatum": "2026-03-11T13:00:00+01:00",
+      "activiteitvoortouw": "FIN",
+      "toezeggingnummer": "TZ202603-047",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66699",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Vrijstelling pensioenfondsen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer nader informeren over de toets voor het in aanmerking komen van een pensioenfondsvrijstelling"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hierbij informeer ik uw Kamer mede namens de minister van VRO.",
+        "Ter verduidelijking zijn in het beleidsbesluit met betrekking tot subjectieve vrijstellingen in de vennootschapsbelasting (hierna: het beleidsbesluit) criteria opgenomen aan de hand waarvan de Belastingdienst deze vergelijkbaarheid in de praktijk toetst."
+      ],
+      "motivering": "De bewindspersoon heeft de Kamer middels deze brief (mede namens de minister van VRO) nader geïnformeerd over de pensioenfondsvrijstelling, de voorwaarden en werking daarvan, en hoe de Belastingdienst de vergelijkbaarheid van buitenlandse pensioenfondsen toetst in het beleidsbesluit. Hiermee is de toezegging volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hierbij informeer ik uw Kamer mede namens de minister van VRO.",
+            "geldig": true
+          },
+          {
+            "fragment": "Ter verduidelijking zijn in het beleidsbesluit met betrekking tot subjectieve vrijstellingen in de vennootschapsbelasting (hierna: het beleidsbesluit) criteria opgenomen aan de hand waarvan de Belastingdienst deze vergelijkbaarheid in de praktijk toetst.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202607-035|2026D66485": {
+      "sleutel": "szw|TZ202607-035|2026D66485",
+      "eerste_signalering": "2026-12-16T07:11:57.157379+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2026A02280",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Uitvoeringsproblematiek UWV",
+      "activiteitdatum": "2026-07-01T14:00:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202607-035",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66485",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Instroom en dienstverlening Ziektewet",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Terugkomen op de vraag van het lid Patijn over de eerstejaarskeuring",
+        "Terugkomen op de vraag van het lid Patijn over de begeleiding van mensen in de Ziektewet"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In het commissiedebat Uitvoeringsproblematiek UWV van 1 juli 2026 heeft Kamerlid Patijn (PRO) enkele vragen gesteld over de Ziektewet. Ik heb toegezegd terug te komen op deze vragen in een brief, wat ik hierbij doe."
+      ],
+      "motivering": "De minister heeft in de brief alle onderdelen van de toezegging beantwoord door in te gaan op de vragen van het lid Patijn over de Ziektewet, waaronder specifiek de Eerstejaarsziektewetbeoordeling (EZWb) en de re-integratiedienstverlening en begeleiding van mensen in de Ziektewet.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het commissiedebat Uitvoeringsproblematiek UWV van 1 juli 2026 heeft Kamerlid Patijn (PRO) enkele vragen gesteld over de Ziektewet. Ik heb toegezegd terug te komen op deze vragen in een brief, wat ik hierbij doe.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202612-010|2026D66485": {
+      "sleutel": "szw|TZ202612-010|2026D66485",
+      "eerste_signalering": "2026-12-16T07:11:57.157407+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2026A04806",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Arbeidsmarktbeleid - Duurzame inzetbaarheid",
+      "activiteitdatum": "2026-11-19T10:00:00+01:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202612-010",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66485",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Instroom en dienstverlening Ziektewet",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een brief sturen over sociaal-medische onderwerpen waarin de WIA-instroom wordt meegenomen"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een vergelijking tussen het Verenigd Koninkrijk en Nederland bij de WIA-instroom"
+      ],
+      "bewijsfragmenten": [
+        "De EZWb blijft zo een belangrijk instrument om het aantal WIA-aanvragen vanuit de Ziektewet te beperken."
+      ],
+      "motivering": "De brief gaat in op sociaal-medische onderwerpen en noemt de WIA-instroom in relatie tot de Ziektewet en EZWb, maar de specifiek toegezegde vergelijking tussen het Verenigd Koninkrijk en Nederland ontbreekt in de tekst.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De EZWb blijft zo een belangrijk instrument om het aantal WIA-aanvragen vanuit de Ziektewet te beperken.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202601-086|2026D66221": {
+      "sleutel": "ocw|TZ202601-086|2026D66221",
+      "eerste_signalering": "2026-12-16T07:13:44.781455+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2025A07656",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "OCW-begroting, onderdeel Media ",
+      "activiteitdatum": "2026-01-26T15:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202601-086",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66221",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Beleidsmatige mutaties na Tweede Suppletoire Begroting 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een toelichting op budgettaire mutaties binnen media"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een toelichting op de publiek-private samenwerking met streamingsdiensten",
+        "Een ingang op eventuele benchmarks voor overhead bij de landelijke publieke omroep"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast wordt het verplichtingenbudget op Artikel 15 (Media) met € 4,5 miljoen verhoogd."
+      ],
+      "motivering": "Het document betreft een brief over beleidsmatige mutaties en behandelt weliswaar budgettaire toevoegingen op artikel 15 (Media, waaronder Beeld en Geluid en lokale journalistiek), maar de specifiek toegezegde toelichting op de publiek-private samenwerking met streamingsdiensten en de benchmarks voor overhead bij de landelijke publieke omroep ontbreken volledig.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast wordt het verplichtingenbudget op Artikel 15 (Media) met € 4,5 miljoen verhoogd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202609-042|2026D65963": {
+      "sleutel": "diza|TZ202609-042|2026D65963",
+      "eerste_signalering": "2026-12-16T07:14:21.114322+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A05627",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Uitvoeringswet cyberweerbaarheid (Kamerstuk 36875) ",
+      "activiteitdatum": "2026-09-07T18:30:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202609-042",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D65963",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Opzet van de regulatory sandbox (testomgeving voor regelgeving) onder de Cyber Resilience Act (CRA)",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer meer duidelijkheid geven over de opzet van de regulatory sandboxes"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief informeer ik u over de opzet van de regulatory sandbox (testomgeving voor regelgeving) onder de Cyber Resilience Act (CRA), zoals toegezegd in het WGO van 7 september 2026 over de Uitvoeringswet verordening cyberweerbaarheid."
+      ],
+      "motivering": "Het document behandelt de opzet van de regulatory sandbox onder de Cyber Resilience Act (CRA) en informeert de Kamer hier uitgebreid over, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief informeer ik u over de opzet van de regulatory sandbox (testomgeving voor regelgeving) onder de Cyber Resilience Act (CRA), zoals toegezegd in het WGO van 7 september 2026 over de Uitvoeringswet verordening cyberweerbaarheid.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
