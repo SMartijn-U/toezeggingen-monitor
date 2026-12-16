@@ -6383,6 +6383,146 @@
       "onderwerp": "NLA Stelselmonitor UWV meting 1 2026 ",
       "commissie_slug": "szw",
       "commissie_afkorting": "SZW"
+    },
+    "lvvn|2026D66201": {
+      "datum_verwerkt": "2026-12-16T09:26:31.593351+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Reactie op de brief van Meten=Weten over de mogelijke gevolgen van het gebruik van gewasbeschermingsmiddelen voor de volksgezondheid en de natuur",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "vro|2026D65928": {
+      "datum_verwerkt": "2026-12-16T09:26:50.192391+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "BZK rapportage lopende EU wetgevingsonderhandelingen en voortgangsrapportage onderhandelingen Europese Kiesakte Q3 2026",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "ocw|2026D66100": {
+      "datum_verwerkt": "2026-12-16T09:27:08.319532+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Verkenning mogelijkheden voor samenwerking Europese primatencentra",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "ez|2026D66728": {
+      "datum_verwerkt": "2026-12-16T09:27:44.248043+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Monitor Criminaliteit Bedrijfsleven",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "jenv|2026D66728": {
+      "datum_verwerkt": "2026-12-16T09:28:03.807854+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Monitor Criminaliteit Bedrijfsleven",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D66741": {
+      "datum_verwerkt": "2026-12-16T09:28:21.075791+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Advies Zorginstituut herijken kwaliteitstaken",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "diza|2026D66004": {
+      "datum_verwerkt": "2026-12-16T09:29:02.839063+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Ontwikkeling en start Digitale Kijkwijzer",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "fin|2026D66187": {
+      "datum_verwerkt": "2026-12-16T09:29:37.148744+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Reactie op een burgerbrief over een voorstel voor een 'Bonus Mobiliteitspas 2.1'",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "biza|2026D66561": {
+      "datum_verwerkt": "2026-12-16T09:30:12.018044+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Uitvoering begrotingen 2026, Staten Generaal, Overige Hoge Colleges van Staat, Kabinetten van de Gouverneur en de Kiesraad, Koninkrijksrelaties, BES-fonds, Binnenlandse Zaken, Volkshuisvesting en Ruimtelijke Ordening, Gemeentefonds en Provinciefonds",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "szw|2026D66340": {
+      "datum_verwerkt": "2026-12-16T09:30:51.512781+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op onderzoek Significant naar risicosectoren",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "ocw|2026D66034": {
+      "datum_verwerkt": "2026-12-16T09:31:08.369001+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Subsidieregeling Maatschappelijke Diensttijd (MDT) 2026",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "jenv|2026D66770": {
+      "datum_verwerkt": "2026-12-16T09:31:56.322041+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "WODC onderzoek evaluatie Wet en Besluit normering buitengerechtelijke incassokosten",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D66205": {
+      "datum_verwerkt": "2026-12-16T09:32:44.016484+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Data en AI in de zorg",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "diza|2026D65993": {
+      "datum_verwerkt": "2026-12-16T09:33:21.425466+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Nota Frequentiebeleid 2026",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "szw|2026D66745": {
+      "datum_verwerkt": "2026-12-16T09:34:04.005335+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Ondernemen op een wijze die past bij de kinderopvangsector",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "ocw|2026D66148": {
+      "datum_verwerkt": "2026-12-16T09:34:24.609290+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Onderzoeksinfrastructuur: Nationale Roadmap Grootschalige Wetenschappelijke Infrastructuur 2026 en andere relevante ontwikkelingen",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "jenv|2026D65934": {
+      "datum_verwerkt": "2026-12-16T09:34:44.872192+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Verbetertraject gebruik algoritmen door de reclassering en toezegging tijdens het commissiedebat Strafrechtelijke onderwerpen van 10 juni 2026",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D66383": {
+      "datum_verwerkt": "2026-12-16T09:35:23.718170+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over de brief van de Nederlandse Vereniging voor Klinische Geriatrie (NVKG) te Utrecht inzake “Commentaar NVKG ten behoeve van het commissiedebat Ouderenzorg",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "diza|2026D65860": {
+      "datum_verwerkt": "2026-12-16T09:35:43.766407+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Aanbevelingen van de expertgroep zorgplicht het adviesrapport inzake algoritmen en AI bij online kansspelen en het WODC onderzoek bingo",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "jenv|2026D65902": {
+      "datum_verwerkt": "2026-12-16T09:36:04.027909+00:00",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "onderwerp": "Voorgenomen besluit ter tijdelijke uitvoering van Verordening 2024/3011 betreffende de overdracht van strafvervolging ",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
     }
   },
   "wacht_op_herhaling": {
@@ -6424,6 +6564,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "szw"
+    "laatste_commissie_slug": "jenv"
   }
 }

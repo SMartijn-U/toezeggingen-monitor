@@ -13333,6 +13333,347 @@
           }
         ]
       }
+    },
+    "vws|TZ202607-125|2026D66741": {
+      "sleutel": "vws|TZ202607-125|2026D66741",
+      "eerste_signalering": "2026-12-16T09:28:21.075819+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A00218",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Integraal Zorgakkoord (IZA) / Aanvullend Zorg- en Welzijnsakkoord (AZWA)",
+      "activiteitdatum": "2026-07-01T12:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202607-125",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66741",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Advies Zorginstituut herijken kwaliteitstaken",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Nadere informatie rondom het advies van het Zorginstituut inzake herijking van de kwaliteitstaken"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief biedt het kabinet de Kamer dit advies aan en geeft het kabinet invulling aan twee eerder gedane toezeggingen in het Commissiedebat Integraal Zorgakkoord en Aanvullend Zorg- en Welzijnsakkoord en in het Commissiedebat Zorgverzekeringsstelsel over het informeren van de Kamer over dit advies."
+      ],
+      "motivering": "De minister informeert de Kamer middels deze brief over het advies van het Zorginstituut over het herijken van de kwaliteitstaken, waarmee de inhoudelijke verplichting volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief biedt het kabinet de Kamer dit advies aan en geeft het kabinet invulling aan twee eerder gedane toezeggingen in het Commissiedebat Integraal Zorgakkoord en Aanvullend Zorg- en Welzijnsakkoord en in het Commissiedebat Zorgverzekeringsstelsel over het informeren van de Kamer over dit advies.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-238|2026D66741": {
+      "sleutel": "vws|TZ202606-238|2026D66741",
+      "eerste_signalering": "2026-12-16T09:28:21.075836+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A05471",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Zorgverzekeringsstelsel (incl. Pakketbeheer)",
+      "activiteitdatum": "2026-06-10T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-238",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66741",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Advies Zorginstituut herijken kwaliteitstaken",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een brief over het ZIN, wat zij nodig hebben om hun rol op het gebied van kwaliteitsinformatie goed zichtbaar te maken"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief biedt het kabinet de Kamer dit advies aan en geeft het kabinet invulling aan twee eerder gedane toezeggingen in het Commissiedebat Integraal Zorgakkoord en Aanvullend Zorg- en Welzijnsakkoord en in het Commissiedebat Zorgverzekeringsstelsel over het informeren van de Kamer over dit advies."
+      ],
+      "motivering": "Het document biedt het advies van het Zorginstituut aan en behandelt daarmee de informatie over het ZIN en diens kwaliteitstaken, waarmee de toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief biedt het kabinet de Kamer dit advies aan en geeft het kabinet invulling aan twee eerder gedane toezeggingen in het Commissiedebat Integraal Zorgakkoord en Aanvullend Zorg- en Welzijnsakkoord en in het Commissiedebat Zorgverzekeringsstelsel over het informeren van de Kamer over dit advies.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202603-005|2026D66004": {
+      "sleutel": "diza|TZ202603-005|2026D66004",
+      "eerste_signalering": "2026-12-16T09:29:02.839084+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2025A06618",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetgevingsoverleg commissie Digitale Zaken ter behandeling van de ontwerpbegrotingen BZK, EZ en J&V, voor zover het onderwerpen betreft die zien op digitale zaken",
+      "activiteitdatum": "2026-03-02T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202603-005",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66004",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Ontwikkeling en start Digitale Kijkwijzer",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over de ontwikkeling van de digitale kijkwijzer"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over de vraag van mevrouw Zwinkels over whatsappkanalen"
+      ],
+      "bewijsfragmenten": [
+        "In deze brief ga ik in op de ontwikkeling van de Digitale Kijkwijzer die ouders kan helpen bij het maken van een geïnformeerde keuze over welke platforms geschikt zijn voor kinderen."
+      ],
+      "motivering": "De brief gaat uitgebreid in op de ontwikkeling van de Digitale Kijkwijzer, waarmee dit hoofdonderdeel is afgedaan. De specifieke vraag van mevrouw Zwinkels over whatsappkanalen wordt in de brief echter niet behandeld, waardoor de toezegging als mogelijk deels afgedaan wordt beoordeeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief ga ik in op de ontwikkeling van de Digitale Kijkwijzer die ouders kan helpen bij het maken van een geïnformeerde keuze over welke platforms geschikt zijn voor kinderen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202501-019|2026D66004": {
+      "sleutel": "diza|TZ202501-019|2026D66004",
+      "eerste_signalering": "2026-12-16T09:29:02.839098+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2024A06961",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Online kinderrechten ",
+      "activiteitdatum": "2024-12-19T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202501-019",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66004",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Ontwikkeling en start Digitale Kijkwijzer",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over een richtlijn voor ouders ten aanzien van schermgebruik en social media"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De uitgangspunten van de landelijke Richtlijn gezond schermgebruik worden meegenomen in de ontwikkeling van de Digitale Kijkwijzer."
+      ],
+      "motivering": "De brief informeert de Kamer uitgebreid over de landelijke Richtlijn gezond schermgebruik en de implementatie daarvan in relatie tot de Digitaten Kijkwijzer, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De uitgangspunten van de landelijke Richtlijn gezond schermgebruik worden meegenomen in de ontwikkeling van de Digitale Kijkwijzer.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202603-001|2026D66004": {
+      "sleutel": "diza|TZ202603-001|2026D66004",
+      "eerste_signalering": "2026-12-16T09:29:02.839109+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2025A06618",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetgevingsoverleg commissie Digitale Zaken ter behandeling van de ontwerpbegrotingen BZK, EZ en J&V, voor zover het onderwerpen betreft die zien op digitale zaken",
+      "activiteitdatum": "2026-03-02T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202603-001",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66004",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Ontwikkeling en start Digitale Kijkwijzer",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over een Europese aanpak ten behoeve van de minimumleeftijd voor sociale media",
+        "Onderzoek naar mogelijkheden tot samenwerking met gelijkgestemde landen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Wel zal ik, samen met NICAM, gesprekken voeren met andere lidstaten die met vergelijkbare uitdagingen kampen."
+      ],
+      "motivering": "De brief gaat in op de Europese inzet rondom de minimumleeftijd voor sociale media (waaronder de EU Kids Act en het non-paper) en benoemt de gesprekken met andere lidstaten die met vergelijkbare uitdagingen kampen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Wel zal ik, samen met NICAM, gesprekken voeren met andere lidstaten die met vergelijkbare uitdagingen kampen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202510-162|2026D66004": {
+      "sleutel": "diza|TZ202510-162|2026D66004",
+      "eerste_signalering": "2026-12-16T09:29:02.839121+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2025A04199",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Online kinderrechten ",
+      "activiteitdatum": "2025-10-02T14:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202510-162",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66004",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Ontwikkeling en start Digitale Kijkwijzer",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Het delen van een non-paper met de Europese Commissie en de Kamer waarin de strekking van ingediende moties is meegenomen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarnaast heb ik, namens Nederland, in het recente non-paper voor de herziening van de Europese richtlijn audiovisuele mediadiensten (AVMSD) de Europese Commissie opgeroepen om ook het ontwerp van een videoplatformdienst te betrekken in de discussie over de bescherming van minderjarigen."
+      ],
+      "motivering": "In de brief wordt gerefereerd aan het gedeelde non-paper waarin de inzet richting de Europese Commissie en de moties over onder meer de minimumleeftijd en videoplatforms zijn meegenomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast heb ik, namens Nederland, in het recente non-paper voor de herziening van de Europese richtlijn audiovisuele mediadiensten (AVMSD) de Europese Commissie opgeroepen om ook het ontwerp van een videoplatformdienst te betrekken in de discussie over de bescherming van minderjarigen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-150|2026D66205": {
+      "sleutel": "vws|TZ202606-150|2026D66205",
+      "eerste_signalering": "2026-12-16T09:32:44.016507+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A03692",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Ouderenzorg (incl. ouderenhuisvesting)",
+      "activiteitdatum": "2026-06-04T12:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-150",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66205",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Data en AI in de zorg",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Brief over het aanvullend Hoofdlijnenakkoord Ouderenzorg"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over de financiering van gemeenschapsvorming"
+      ],
+      "bewijsfragmenten": [
+        "Met de ‘Agenda databeschikbaarheid in de zorg’ en de bijbehorende Nationale Visie en Strategie (NVS) op het Gezondheidsinformatiestelsel (GIS) neemt het Kabinet regie op het realiseren van een functionerend gezondheidsinformatiestelsel in 2035, aansluitend op de doelen van de European Health Data Space (EHDS) en de afspraken in het Integraal Zorgakkoord (IZA), het Aanvullend Zorg- en Welzijnsakkoord (AZWA) en Hoofdlijnenakkoord Ouderenzorg (HLO)."
+      ],
+      "motivering": "Het document benoemt het Hoofdlijnenakkoord Ouderenzorg (HLO), maar geeft geen specifieke toelichting op de financiering van gemeenschapsvorming.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met de ‘Agenda databeschikbaarheid in de zorg’ en de bijbehorende Nationale Visie en Strategie (NVS) op het Gezondheidsinformatiestelsel (GIS) neemt het Kabinet regie op het realiseren van een functionerend gezondheidsinformatiestelsel in 2035, aansluitend op de doelen van de European Health Data Space (EHDS) en de afspraken in het Integraal Zorgakkoord (IZA), het Aanvullend Zorg- en Welzijnsakkoord (AZWA) en Hoofdlijnenakkoord Ouderenzorg (HLO).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202209-097|2026D66205": {
+      "sleutel": "vws|TZ202209-097|2026D66205",
+      "eerste_signalering": "2026-12-16T09:32:44.016522+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2022A02630",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Gegevensuitwisseling /–bescherming in de zorg / E-Health/Slimme zorg / Administratieve lasten",
+      "activiteitdatum": "2022-09-15T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202209-097",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66205",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-14T00:00:00+01:00",
+      "documentonderwerp": "Data en AI in de zorg",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Brief over kunstmatige intelligentie in de zorg"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief informeer ik u over de voortgang op de Agenda Databeschikbaarheid in de zorg specifiek voor de onderdelen: Regie op gezondheidsdata Datakwaliteit Standaardisatie van gezondheidsgegevens Passende inzet van AI in de zorg. Programma Realisatie AI in de zorg Appreciatie CEG rapport: Kunstmatige oplossingen?"
+      ],
+      "motivering": "De brief behandelt uitgebreid de inzet van kunstmatige intelligentie in de zorg, het programma Realisatie AI in de zorg en de appreciatie van het CEG-rapport over AI.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief informeer ik u over de voortgang op de Agenda Databeschikbaarheid in de zorg specifiek voor de onderdelen: Regie op gezondheidsdata Datakwaliteit Standaardisatie van gezondheidsgegevens Passende inzet van AI in de zorg. Programma Realisatie AI in de zorg Appreciatie CEG rapport: Kunstmatige oplossingen?",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
