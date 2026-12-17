@@ -14298,6 +14298,326 @@
           }
         ]
       }
+    },
+    "ienw|TZ202611-120|2026D67166": {
+      "sleutel": "ienw|TZ202611-120|2026D67166",
+      "eerste_signalering": "2026-12-17T01:46:38.683033+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A08389",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Vergunningverlening, toezicht en handhaving (VTH-stelsel)",
+      "activiteitdatum": "2026-11-19T10:00:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202611-120",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67166",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Voortgang Actieagenda Industrie en Omwonenden",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De vraag in hoeverre escalatie tot het Rijk mogelijk wordt bij structurele overtredingen door bedrijven"
+      ],
+      "ontbrekende_onderdelen": [
+        "Aanbevelingen uit de rapporten van de ILT (\"De basis moet op orde\") en de universiteiten van Utrecht en Leiden"
+      ],
+      "bewijsfragmenten": [
+        "Gemeenten, provincies, waterschappen en rijksinspecties beschikken over uitgebreid wettelijk instrumentarium om in te grijpen bij bedrijven die milieuregels ernstig overtreden."
+      ],
+      "motivering": "Het document gaat in op de vraag of er voldoende instrumentarium is om in te grijpen bij overtredingen, maar behandelt niet expliciet de aanbevelingen uit de rapporten van de ILT en de universiteiten van Utrecht en Leiden.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Gemeenten, provincies, waterschappen en rijksinspecties beschikken over uitgebreid wettelijk instrumentarium om in te grijpen bij bedrijven die milieuregels ernstig overtreden.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202608-001|2026D67203": {
+      "sleutel": "vro|TZ202608-001|2026D67203",
+      "eerste_signalering": "2026-12-17T01:47:47.819992+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A04306",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Bouwregelgeving",
+      "activiteitdatum": "2026-07-01T13:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202608-001",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67203",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Diverse ontwikkelingen in het volkshuisvestingsbeleid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Samen met bouwbedrijven kijken naar de bouwhoogte en of het aantal etages omhoog kan, mede in het kader van de brandveiligheid",
+        "De Kamer per brief informeren over de uitkomst"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Naar aanleiding van de vraag van lid Nobel (VVD) tijdens het commissiedebat van 1 juli jl. over veronderstelde belemmeringen die de brandveiligheidsregels bij industriële bouw leveren voor het hoger bouwen dan vijf verdiepingen, heb ik contact opgenomen met de brancheorganisatie voor modulaire bouw Modulair Nederland en de Brandweer Nederland."
+      ],
+      "motivering": "De minister heeft contact opgenomen met Modulair Nederland en Brandweer Nederland over de bouwhoogte en brandveiligheid bij industriële bouw, en heeft de uitkomsten gerapporteerd in deze brief.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Naar aanleiding van de vraag van lid Nobel (VVD) tijdens het commissiedebat van 1 juli jl. over veronderstelde belemmeringen die de brandveiligheidsregels bij industriële bouw leveren voor het hoger bouwen dan vijf verdiepingen, heb ik contact opgenomen met de brancheorganisatie voor modulaire bouw Modulair Nederland en de Brandweer Nederland.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202607-084|2026D67203": {
+      "sleutel": "vro|TZ202607-084|2026D67203",
+      "eerste_signalering": "2026-12-17T01:47:47.820003+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A04306",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Bouwregelgeving",
+      "activiteitdatum": "2026-07-01T13:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202607-084",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67203",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Diverse ontwikkelingen in het volkshuisvestingsbeleid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Met mevrouw Steen (CDA) op werkbezoek gaan over de verhouding tussen brandveiligheid en je thuis voelen",
+        "De Kamer informeren over de inzichten"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op 12 augustus bezocht ik, samen met het lid Steen (CDA) en vertegenwoordigers van de landelijke brandweer en VNG, een ouderencomplex van woningcorporatie Habion in Waalwijk.",
+        "Ik heb uw Kamer toegezegd u te informeren over de opgedane inzichten."
+      ],
+      "motivering": "De minister meldt in de brief dat op 12 augustus samen met lid Steen een werkbezoek is gebracht aan een oudercomplex in Waalwijk en deelt de opgedane inzichten met de Kamer.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op 12 augustus bezocht ik, samen met het lid Steen (CDA) en vertegenwoordigers van de landelijke brandweer en VNG, een ouderencomplex van woningcorporatie Habion in Waalwijk.",
+            "geldig": true
+          },
+          {
+            "fragment": "Ik heb uw Kamer toegezegd u te informeren over de opgedane inzichten.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202607-083|2026D67203": {
+      "sleutel": "vro|TZ202607-083|2026D67203",
+      "eerste_signalering": "2026-12-17T01:47:47.820011+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A04306",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Bouwregelgeving",
+      "activiteitdatum": "2026-07-01T13:00:00+02:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202607-083",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67203",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Diverse ontwikkelingen in het volkshuisvestingsbeleid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Onderzoeken welke instrumenten ter beschikking staan of kunnen worden ontwikkeld om gemeenten te sanctioneren bij bovenwettelijke regels",
+        "De Kamer hierover informeren"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Naar aanleiding van motie van het lid Nobel (VVD) gaf ik in deze brief aan, dat ik heb onderzocht welke instrumenten mij ter beschikking staan of kunnen worden ontwikkeld, om zo nodig maatregelen te treffen daar waar gemeenten onverhoopt aanvullende eisen blijven stellen. Ik heb toegezegd u daarover te informeren."
+      ],
+      "motivering": "De minister geeft in de brief aan te hebben onderzocht welke instrumenten beschikbaar zijn (zoals vernietiging door de Kroon) en informeert de Kamer hierover.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Naar aanleiding van motie van het lid Nobel (VVD) gaf ik in deze brief aan, dat ik heb onderzocht welke instrumenten mij ter beschikking staan of kunnen worden ontwikkeld, om zo nodig maatregelen te treffen daar waar gemeenten onverhoopt aanvullende eisen blijven stellen. Ik heb toegezegd u daarover te informeren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202604-039|2026D67203": {
+      "sleutel": "vro|TZ202604-039|2026D67203",
+      "eerste_signalering": "2026-12-17T01:47:47.820018+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2025A03529",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Klimaatbeleid gebouwde omgeving",
+      "activiteitdatum": "2026-03-25T10:00:00+01:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202604-039",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67203",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Diverse ontwikkelingen in het volkshuisvestingsbeleid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de financiële positie van het Nationaal Warmtefonds"
+      ],
+      "ontbrekende_onderdelen": [
+        "De nadere besluitvorming na de voorjaarsbesluitvorming in 2027 om het fonds te continueren"
+      ],
+      "bewijsfragmenten": [
+        "Bij de voorjaarsbesluitvorming in 2027 is nadere besluitvorming nodig om het fonds te continueren."
+      ],
+      "motivering": "De minister informeert wel over de stand van zaken en de verwachte benodigde middelen, maar geeft aan dat de definitieve besluitvorming pas bij de voorjaarsbesluitvorming van 2027 plaatsvindt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Bij de voorjaarsbesluitvorming in 2027 is nadere besluitvorming nodig om het fonds te continueren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-100|2026D67193": {
+      "sleutel": "ocw|TZ202604-100|2026D67193",
+      "eerste_signalering": "2026-12-17T01:48:26.642906+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00458",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Hoger onderwijs, studiefinanciering en DUO",
+      "activiteitdatum": "2026-04-08T13:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-100",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67193",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Wettelijke zorgplicht sociale veiligheid in het vervolgonderwijs",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken over de inzet voor het vervolg van een wettelijke zorgplicht voor sociale veiligheid in het vervolgonderwijs."
+      ],
+      "ontbrekende_onderdelen": [
+        "De verdere uitwerking van het wetsvoorstel in de loop van 2027."
+      ],
+      "bewijsfragmenten": [
+        "In deze brief ga ik, zoals toegezegd, in op mijn inzet voor het vervolg van een wettelijke zorgplicht voor sociale veiligheid in het vervolgonderwijs.",
+        "In de komende maanden wordt het wetsvoorstel verder uitgewerkt.",
+        "In de loop van 2027 zal ik u over de voortgang en uitkomsten informeren."
+      ],
+      "motivering": "De minister gaat in deze brief in op de inzet voor het vervolg van de wettelijke zorgplicht sociale veiligheid in het vervolgonderwijs, waarmee dit onderdeel is afgedaan. Omdat de brief echter aankondigt dat het wetsvoorstel in de komende maanden verder wordt uitgewerkt en de Kamer hierover in de loop van 2027 wordt geïnformeerd, is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief ga ik, zoals toegezegd, in op mijn inzet voor het vervolg van een wettelijke zorgplicht voor sociale veiligheid in het vervolgonderwijs.",
+            "geldig": true
+          },
+          {
+            "fragment": "In de komende maanden wordt het wetsvoorstel verder uitgewerkt.",
+            "geldig": true
+          },
+          {
+            "fragment": "In de loop van 2027 zal ik u over de voortgang en uitkomsten informeren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202611-199|2026D67193": {
+      "sleutel": "ocw|TZ202611-199|2026D67193",
+      "eerste_signalering": "2026-12-17T01:48:26.642914+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A07055",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetgevingsoverleg OCW-begroting, onderdeel Emancipatie",
+      "activiteitdatum": "2026-11-23T10:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202611-199",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67193",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Wettelijke zorgplicht sociale veiligheid in het vervolgonderwijs",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken over het advies van de Regeringscommissaris seksueel grensoverschrijdend gedrag en seksueel geweld met betrekking tot de zorgplicht."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een volledige reactie op alle aanbevelingen van de Regeringscommissaris."
+      ],
+      "bewijsfragmenten": [
+        "Ook de Regeringscommissaris seksueel grensoverschrijdend gedrag en seksueel geweld adviseert in haar eindadvies de zorgplicht in het funderend onderwijs uit te breiden naar het mbo, hbo en wo."
+      ],
+      "motivering": "De minister haalt het eindadvies van de Regeringscommissaris seksueel grensoverschrijdend gedrag en seksueel geweld aan, maar geeft geen brede of volledige reactie op alle aanbevelingen uit dat advies.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ook de Regeringscommissaris seksueel grensoverschrijdend gedrag en seksueel geweld adviseert in haar eindadvies de zorgplicht in het funderend onderwijs uit te breiden naar het mbo, hbo en wo.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
