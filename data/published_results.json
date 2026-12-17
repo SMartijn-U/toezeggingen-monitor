@@ -14618,6 +14618,449 @@
           }
         ]
       }
+    },
+    "def|TZ202606-193|2026D67563": {
+      "sleutel": "def|TZ202606-193|2026D67563",
+      "eerste_signalering": "2026-12-17T19:13:13.071386+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2026A00487",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Veteranen",
+      "activiteitdatum": "2026-06-22T14:00:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202606-193",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67563",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Moties en toezeggingen veteranenbeleid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over doorlooptijden",
+        "Informatie over ingezette capaciteit voor de schadeafhandeling"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Voorts heb ik u tijdens het notaoverleg veteranen toegezegd om de Kamer voor het einde van 2026 te informeren over de nieuwe stand van zaken omtrent de doorlooptijden en de ingezette capaciteit voor de schadeafhandeling op grond van de regeling volledige schadevergoeding (TZ202606-193).",
+        "1. Capaciteitsuitbreiding afdeling letselschadeclaims De afdeling letselschadeclaims is met negen functies uitgebreid: zeven dossierbehandelaars, één coördinator voor de dossierbehandeling en één coördinator voor de ondersteuning. Door de capaciteitsuitbreiding kunnen nu meer zaken worden afgehandeld."
+      ],
+      "motivering": "De minister heeft de stand van zaken omtrent de doorlooptijden en de capaciteitsuitbreiding toegelicht, inclusief verwijzing naar een feitelijke vragenronde voor specifieke cijfers en de effecten van de capaciteitsuitbreiding.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voorts heb ik u tijdens het notaoverleg veteranen toegezegd om de Kamer voor het einde van 2026 te informeren over de nieuwe stand van zaken omtrent de doorlooptijden en de ingezette capaciteit voor de schadeafhandeling op grond van de regeling volledige schadevergoeding (TZ202606-193).",
+            "geldig": true
+          },
+          {
+            "fragment": "1. Capaciteitsuitbreiding afdeling letselschadeclaims De afdeling letselschadeclaims is met negen functies uitgebreid: zeven dossierbehandelaars, één coördinator voor de dossierbehandeling en één coördinator voor de ondersteuning. Door de capaciteitsuitbreiding kunnen nu meer zaken worden afgehandeld.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202606-197|2026D67563": {
+      "sleutel": "def|TZ202606-197|2026D67563",
+      "eerste_signalering": "2026-12-17T19:13:13.071408+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2026A00487",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Veteranen",
+      "activiteitdatum": "2026-06-22T14:00:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202606-197",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67563",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Moties en toezeggingen veteranenbeleid",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over de inzet van veteranen voor de versterking van de weerbaarheid van de samenleving"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ik heb u ook toegezegd voor het einde van het jaar te informeren over de manier waarop de inzet van veteranen voor de versterking van de weerbaarheid van de samenleving wordt vormgegeven (TZ202606-197).",
+        "In specifieke zin worden veteranen ingezet binnen diverse programma’s die weliswaar primair gericht zijn op erkenning en waardering, maar tevens het verhogen van de weerbaarheid als neveneffect hebben. U kunt hierbij denken aan ‘Veteraan in de Klas’ en ‘Veteraan in de Samenleving’."
+      ],
+      "motivering": "De minister heeft aangegeven hoe de inzet van veteranen voor weerbaarheid plaatsvindt via bestaande programma's en samenwerkingen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ik heb u ook toegezegd voor het einde van het jaar te informeren over de manier waarop de inzet van veteranen voor de versterking van de weerbaarheid van de samenleving wordt vormgegeven (TZ202606-197).",
+            "geldig": true
+          },
+          {
+            "fragment": "In specifieke zin worden veteranen ingezet binnen diverse programma’s die weliswaar primair gericht zijn op erkenning en waardering, maar tevens het verhogen van de weerbaarheid als neveneffect hebben. U kunt hierbij denken aan ‘Veteraan in de Klas’ en ‘Veteraan in de Samenleving’.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202605-021|2026D67802": {
+      "sleutel": "lvvn|TZ202605-021|2026D67802",
+      "eerste_signalering": "2026-12-17T19:14:32.794120+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2026A01609",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Dieren in de veehouderij en NVWA",
+      "activiteitdatum": "2026-04-23T11:00:00+02:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202605-021",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67802",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief motie en toezeggingen over dierenwelzijn in de veehouderij",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de mogelijkheden voor de uitbreiding van de reikwijdte AMvB Dierwaardige veehouderij, specifiek op het gebied van diersoorten en eventueel andere schakels in de keten."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Daarnaast heb ik in mijn brief van 11 september jl. (Kamerstuk 28286, nr. 1481) toegezegd uw Kamer dit najaar te informeren over mijn plan en de planning voor de vervolg-AMvB dierwaardige veehouderij voor de overige diersoorten (eenden, kalkoenen, konijnen en geiten)"
+      ],
+      "motivering": "In de brief wordt uitgebreid ingegaan op het plan en de planning voor de vervolg-AMvB dierwaardige veehouderij voor de overige diersoorten (eenden, kalkoenen, konijnen en geiten) en de daaraan gekoppelde trajecten zoals impactanalyses.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast heb ik in mijn brief van 11 september jl. (Kamerstuk 28286, nr. 1481) toegezegd uw Kamer dit najaar te informeren over mijn plan en de planning voor de vervolg-AMvB dierwaardige veehouderij voor de overige diersoorten (eenden, kalkoenen, konijnen en geiten)",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "lvvn|TZ202605-025|2026D67802": {
+      "sleutel": "lvvn|TZ202605-025|2026D67802",
+      "eerste_signalering": "2026-12-17T19:14:32.794142+00:00",
+      "commissie_id": "d8c4982c-be0d-4d55-a6a7-074b3f8dd5ab",
+      "commissie_afkorting": "LVVN",
+      "commissie_naam": "Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "commissie_slug": "lvvn",
+      "selectiereden": "LVVN is voortouwcommissie",
+      "activiteitnummer": "2026A01609",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Dieren in de veehouderij en NVWA",
+      "activiteitdatum": "2026-04-23T11:00:00+02:00",
+      "activiteitvoortouw": "LVVN",
+      "toezeggingnummer": "TZ202605-025",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67802",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief motie en toezeggingen over dierenwelzijn in de veehouderij",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de uitkomsten van het gesprek met VanDrie Groep over het transport van kalveren."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Tijdens het debat Dieren in de veehouderij en NVWA op 23 april 2026 (Kamerstuk 28 286, nr. 1480) heb ik toegezegd de Kamer te informeren over de uitkomsten van mijn gesprekken met de kalversector over het transport van ongespeende kalveren uit Ierland. Met deze brief kom ik die toezegging na."
+      ],
+      "motivering": "De bewindspersoon informeert de Kamer expliciet over het bezoek aan de kalversector en VanDrie Group, en de bespreking van de import en het transport van Ierse kalveren.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het debat Dieren in de veehouderij en NVWA op 23 april 2026 (Kamerstuk 28 286, nr. 1480) heb ik toegezegd de Kamer te informeren over de uitkomsten van mijn gesprekken met de kalversector over het transport van ongespeende kalveren uit Ierland. Met deze brief kom ik die toezegging na.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "am|TZ202610-021|2026D67337": {
+      "sleutel": "am|TZ202610-021|2026D67337",
+      "eerste_signalering": "2026-12-17T19:15:29.142644+00:00",
+      "commissie_id": "75337852-6240-4696-83ab-c543ee05cf45",
+      "commissie_afkorting": "AM",
+      "commissie_naam": "Vaste commissie voor Asiel en Migratie",
+      "commissie_slug": "am",
+      "selectiereden": "AM is voortouwcommissie",
+      "activiteitnummer": "2026A01527",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "JBZ-Raad (Luxemburg)",
+      "activiteitdatum": "2026-09-30T10:00:00+02:00",
+      "activiteitvoortouw": "A&M",
+      "toezeggingnummer": "TZ202610-021",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67337",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Toezegging invulling periodieke rapportages over wijzigingen in het asielbeleid",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "het informeren van de Kamer over wijzigingen in het asielbeleid in omringende landen"
+      ],
+      "ontbrekende_onderdelen": [
+        "de informatie over hoe invulling te geven aan de opvolging van de rapportages"
+      ],
+      "bewijsfragmenten": [
+        "De toezegging was om vier keer per jaar te rapporteren."
+      ],
+      "motivering": "Het document bespreekt de rapportages over wijzigingen in het asielbeleid in omliggende landen en biedt een inhaalslag hiervoor, maar gaat niet specifiek in op de bredere invulling van de opvolging van de rapportages zoals oorspronkelijk toegezegd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De toezegging was om vier keer per jaar te rapporteren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202610-144|2026D67623": {
+      "sleutel": "ocw|TZ202610-144|2026D67623",
+      "eerste_signalering": "2026-12-17T19:16:50.940433+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04925",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Stichting, sturing en toezicht in het funderend onderwijs",
+      "activiteitdatum": "2026-10-14T09:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202610-144",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67623",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Toezicht met impact voor beter onderwijs",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een reactie op de PWC-analyse 'Feiten en effecten wet- en regelgeving op de Inspectie van het Onderwijs'"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In het commissiedebat over Stichting, sturing en toezicht op 14 oktober 2026 is aan uw Kamer een reactie op dit rapport toegezegd."
+      ],
+      "motivering": "De toezegging betrof het geven van een reactie op de PwC-analyse over wet- en regelgeving op de Inspectie van het Onderwijs. In het document wordt expliciet gerefereerd aan deze toezegging en wordt de reactie en de inzet op vereenvoudiging van regels inhoudelijk behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het commissiedebat over Stichting, sturing en toezicht op 14 oktober 2026 is aan uw Kamer een reactie op dit rapport toegezegd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202612-006|2026D67358": {
+      "sleutel": "vws|TZ202612-006|2026D67358",
+      "eerste_signalering": "2026-12-17T19:17:16.655561+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2023A03420",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Drugspreventie en verslavingszorg",
+      "activiteitdatum": "2026-11-26T13:30:00+01:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202612-006",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67358",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief illegale online handel (designer)drugs en (namaak)geneesmiddelen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer een brief sturen over het tegengaan van de online illegale handel in geneesmiddelen."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hiermee doet het kabinet de toezeggingen af die gedaan zijn in de genoemde brief van juli, tijdens het Tweeminutendebat Politie op 2 juli 2026, en in de Commissiedebatten van 11 november 2026 over Drugsbeleid, en 26 november 2026 over Drugspreventie en verslavingszorg."
+      ],
+      "motivering": "Het document is een voortgangsbrief over de illegale online handel in (designer)drugs en (namaak)geneesmiddelen en adresseert expliciet de toezeggingen gedaan tijdens de genoemde debatten over onder meer drugspreventie en verslavingszorg. Hiermee zijn alle inhoudelijke verplichtingen uit deze toezegging nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hiermee doet het kabinet de toezeggingen af die gedaan zijn in de genoemde brief van juli, tijdens het Tweeminutendebat Politie op 2 juli 2026, en in de Commissiedebatten van 11 november 2026 over Drugsbeleid, en 26 november 2026 over Drugspreventie en verslavingszorg.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ez|TZ202603-020|2026D67630": {
+      "sleutel": "ez|TZ202603-020|2026D67630",
+      "eerste_signalering": "2026-12-17T19:17:42.243199+00:00",
+      "commissie_id": "b3418fdf-3caa-49ef-9270-6fe57a6a8501",
+      "commissie_afkorting": "EZ",
+      "commissie_naam": "Vaste commissie voor Economische Zaken",
+      "commissie_slug": "ez",
+      "selectiereden": "EZ is voortouwcommissie",
+      "activiteitnummer": "2025A04980",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Economische veiligheid en strategische autonomie",
+      "activiteitdatum": "2026-03-04T10:00:00+01:00",
+      "activiteitvoortouw": "EZ",
+      "toezeggingnummer": "TZ202603-020",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67630",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage Sectoragenda Maritieme Maakindustrie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de evaluatie rond de Maritieme Maakindustrie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In de eerste voortgangsrapportage is toegezegd dat het kabinet in 2026 het uitvoeringsprogramma van de sectoragenda en het RRB zou evalueren. De evaluatie is de afgelopen maanden door een extern onderzoeksbureau uitgevoerd en beantwoordt zestien onderzoeksvragen gericht op legitimiteit, doeltreffendheid, doelmatigheid en doelgroepenbereik (bijlage 2)."
+      ],
+      "motivering": "In de brief wordt expliciet ingegaan op de uitgevoerde evaluatie van het uitvoeringsprogramma van de sectoragenda en het Rijksregiebureau (RRB), waarbij de evaluatie als bijlage is toegevoegd en de resultaten in de tekst worden besproken. Daarmee is de inhoudelijke verplichting om de Kamer te informeren over deze evaluatie volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de eerste voortgangsrapportage is toegezegd dat het kabinet in 2026 het uitvoeringsprogramma van de sectoragenda en het RRB zou evalueren. De evaluatie is de afgelopen maanden door een extern onderzoeksbureau uitgevoerd en beantwoordt zestien onderzoeksvragen gericht op legitimiteit, doeltreffendheid, doelmatigheid en doelgroepenbereik (bijlage 2).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-042|2026D67713": {
+      "sleutel": "ienw|TZ202610-042|2026D67713",
+      "eerste_signalering": "2026-12-17T19:18:59.076351+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A04986",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Spoorgoederenvervoer",
+      "activiteitdatum": "2026-10-01T14:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-042",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67713",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Aanpak van ProRail voor dassengraverij en de mogelijkheid van een generieke vergunning",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een brief sturen over de aanpak door ProRail van graverij door Dassen",
+        "In te gaan op de mogelijkheid voor een generieke ontheffing of vergunning"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In het commissiedebat Spoorgoederenvervoer op 1 oktober 2026 heb ik aan het lid Boelsma-Hoekstra toegezegd om, samen met het ministerie van Landbouw Visserij, Voedselzekerheid en Natuur (LVVN), de Kamer een brief te sturen over de aanpak van ProRail voor dassengraverij en in te gaan op de mogelijkheid van een generieke vergunning."
+      ],
+      "motivering": "De brief behandelt volledig de beide onderdelen uit de toezegging: de aanpak van ProRail ten aanzien van dassengraverij onder het spoor wordt uitgebreid toegelicht en er wordt nadrukkelijk ingegaan op de verkenning en motivering rondom een generieke vergunning.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het commissiedebat Spoorgoederenvervoer op 1 oktober 2026 heb ik aan het lid Boelsma-Hoekstra toegezegd om, samen met het ministerie van Landbouw Visserij, Voedselzekerheid en Natuur (LVVN), de Kamer een brief te sturen over de aanpak van ProRail voor dassengraverij en in te gaan op de mogelijkheid van een generieke vergunning.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "szw|TZ202612-181|2026D67744": {
+      "sleutel": "szw|TZ202612-181|2026D67744",
+      "eerste_signalering": "2026-12-17T19:19:45.518293+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is volgcommissie",
+      "activiteitnummer": "2026A08909",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Sociale Zaken en Werkgelegenheid (37020-XV) voortzetting",
+      "activiteitdatum": "2026-12-03T15:30:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202612-181",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67744",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Uitvoering motie van het lid Ergin c.s. over per 1 januari 2027 een overbruggingsperiode inroepen tot de ingang van de Zelfstandigenwet (Kamerstuk 37020-XV-73)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een overbruggingsperiode uitwerken voor de handhaving op schijnzelfstandigheid vanaf 2027, tot de inwerkingtreding van de Zelfstandigenwet",
+        "Hierbij geen verzuimboetes op te leggen",
+        "Een evaluatiemoment inbouwen"
+      ],
+      "ontbrekende_onderdelen": [
+        "Deze overbruggingsperiode delen met zelfstandigen en opdrachtgevers"
+      ],
+      "bewijsfragmenten": [
+        "Zoals de motie verzoekt, zullen wij per 1 januari 2027 een overbruggingsperiode invoeren waarover geen verzuimboetes worden opgelegd.",
+        "Na de zomer 2027 vindt er een evaluatie plaats, met oog op de beoogde ingangsdatum van de Zelfstandigenwet wat tot aanpassing van deze overbruggingsperiode kan leiden."
+      ],
+      "motivering": "De brief informeert de Kamer over de overbruggingsperiode per 1 januari 2027 tot de Zelfstandigenwet, het niet opleggen van verzuimboetes en het evaluatiemoment na de zomer van 2027. Het onderdeel over het delen van de overbruggingsperiode met zelfstandigen en opdrachtgevers is in de brief echter niet expliciet aangetoond als reeds uitgevoerd, waardoor de toezegging mogelijk deels is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zoals de motie verzoekt, zullen wij per 1 januari 2027 een overbruggingsperiode invoeren waarover geen verzuimboetes worden opgelegd.",
+            "geldig": true
+          },
+          {
+            "fragment": "Na de zomer 2027 vindt er een evaluatie plaats, met oog op de beoogde ingangsdatum van de Zelfstandigenwet wat tot aanpassing van deze overbruggingsperiode kan leiden.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
