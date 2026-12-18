@@ -15061,6 +15061,563 @@
           }
         ]
       }
+    },
+    "ocw|TZ202611-048|2026D67645": {
+      "sleutel": "ocw|TZ202611-048|2026D67645",
+      "eerste_signalering": "2026-12-18T00:06:58.242506+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04923",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-11-05T13:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202611-048",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67645",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Academische vrijheid en pluriformiteit in de wetenschap",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een beleidsreactie op de twee adviezen van KNAW over academische vrijheid en vrijheid van meningsuiting, met daarbij ook de visie van het kabinet op wetenschapsbeoefening, het risico op politieke inmenging en baanzekerheid.",
+        "Een reactie op de motie van het lid Abdi over de institutionele onafhankelijkheid van hogeronderwijsinstellingen wettelijk waarborgen (Kamerstuk 36800-VIII-100);",
+        "Een beleidsreactie op het rapport van het Rathenau Instituut over academische vrijheid;",
+        "Een update over WetenschapVeilig;",
+        "Een toelichting op de herziening van de Nationale Gedragscode Wetenschappelijke integriteit;",
+        "Een beleidsreactie op het rapport Wetenschap onder druk van het Rathenau Instituut."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een nadere uitwerking van en toelichting op de motie van de leden Boomsma en Claassen over het cv weer hanteren als honoreringscriterium voor NWO-beurzen (Kamerstuk 31288-1239), inclusief de uitkomsten van de evaluatie van het programma Erkennen en Waarderen."
+      ],
+      "bewijsfragmenten": [
+        "TZ202611-048 bevat verschillende elementen. De verschillende elementen worden in deze brief behandeld, met uitzondering van de nadere uitwerking van en toelichting op de motie van de leden Boomsma en Claassen over het cv weer hanteren als honoreringscriterium voor NWO-beurzen en de uitkomsten van de evaluatie van het programma Erkennen en Waarderen ."
+      ],
+      "motivering": "De brief behandelt bijna alle gevraagde onderdelen, zoals de beleidsreacties op de KNAW-adviezen, de reactie op de motie-Abdi, het Rathenau-rapport over academische vrijheid, WetenschapVeilig, de NGWI en de visie op wetenschapsbeleid onder druk. Echter wordt expliciet vermeld dat de uitwerking rondom de motie Boomsma en Claassen en de evaluatie van Erkennen en Waarderen in een andere Kamerbrief worden behandeld. Daarmee is de toezegging deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "TZ202611-048 bevat verschillende elementen. De verschillende elementen worden in deze brief behandeld, met uitzondering van de nadere uitwerking van en toelichting op de motie van de leden Boomsma en Claassen over het cv weer hanteren als honoreringscriterium voor NWO-beurzen en de uitkomsten van de evaluatie van het programma Erkennen en Waarderen .",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202510-155|2026D67645": {
+      "sleutel": "ocw|TZ202510-155|2026D67645",
+      "eerste_signalering": "2026-12-18T00:06:58.242519+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2025A05826",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Academische vrijheid",
+      "activiteitdatum": "2025-09-10T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202510-155",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67645",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Academische vrijheid en pluriformiteit in de wetenschap",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De herziene Nederlandse Gedragscode Wetenschappelijke Integriteit (NGWI) aan de Kamer toekomen."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De herziene versie van de NGWI treedt per 1 januari 2027 in werking. Deze deel ik met uw Kamer bij deze brief."
+      ],
+      "motivering": "De herziene Nederlandse Gedragscode Wetenschappelijke Integriteit is als bijlage bij deze brief aan de Kamer toegezonden, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De herziene versie van de NGWI treedt per 1 januari 2027 in werking. Deze deel ik met uw Kamer bij deze brief.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-031|2026D67645": {
+      "sleutel": "ocw|TZ202604-031|2026D67645",
+      "eerste_signalering": "2026-12-18T00:06:58.242532+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A01760",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-04-02T13:15:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-031",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67645",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Academische vrijheid en pluriformiteit in de wetenschap",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De vernieuwde gedragscode wetenschappelijke integriteit delen met de Kamer."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De herziene versie van de NGWI treedt per 1 januari 2027 in werking. Deze deel ik met uw Kamer bij deze brief."
+      ],
+      "motivering": "De vernieuwde gedragscode wetenschappelijke integriteit is met deze brief aan de Kamer gedeeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De herziene versie van de NGWI treedt per 1 januari 2027 in werking. Deze deel ik met uw Kamer bij deze brief.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-028|2026D67645": {
+      "sleutel": "ocw|TZ202604-028|2026D67645",
+      "eerste_signalering": "2026-12-18T00:06:58.242543+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A01760",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-04-02T13:15:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-028",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67645",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Academische vrijheid en pluriformiteit in de wetenschap",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In navolging van de motie Heite onderzoeken of het onderzoek van pluriformiteit versneld kan worden en de Kamer hierover informeren."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ik heb het Rathenau Instituut verzocht om onderzoek te doen naar de zorgen over een gebrek aan pluriformiteit in de wetenschap. Ik waardeer het dat dit onderzoek versneld is uitgevoerd en op 26 november jl. gepubliceerd is."
+      ],
+      "motivering": "De minister geeft aan dat het onderzoek naar pluriformiteit (naar aanleiding van de motie Heite) versneld is uitgevoerd en op 26 november is gepubliceerd, waarmee aan de toezegging is voldaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ik heb het Rathenau Instituut verzocht om onderzoek te doen naar de zorgen over een gebrek aan pluriformiteit in de wetenschap. Ik waardeer het dat dit onderzoek versneld is uitgevoerd en op 26 november jl. gepubliceerd is.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-030|2026D67645": {
+      "sleutel": "ocw|TZ202604-030|2026D67645",
+      "eerste_signalering": "2026-12-18T00:06:58.242552+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A01760",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-04-02T13:15:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-030",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67645",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Academische vrijheid en pluriformiteit in de wetenschap",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de uitkomsten van de monitor WetenschapVeilig en kijken wat er additioneel nodig is."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De afgelopen vijf jaar is gewerkt aan vijf bouwstenen: een website wetenschapveilig.nl, een telefonisch meldnummer, een adviesfunctie gericht op instellingen middels nieuwe landelijke netwerken, een tweejaarlijkse monitor en bestuurlijke afspraken over het op instellingsniveau aanbieden van trainingen."
+      ],
+      "motivering": "In de brief wordt ingegaan op de monitor WetenschapVeilig en de resultaten daarvan, waarmee deze toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De afgelopen vijf jaar is gewerkt aan vijf bouwstenen: een website wetenschapveilig.nl, een telefonisch meldnummer, een adviesfunctie gericht op instellingen middels nieuwe landelijke netwerken, een tweejaarlijkse monitor en bestuurlijke afspraken over het op instellingsniveau aanbieden van trainingen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-100|2026D67645": {
+      "sleutel": "ocw|TZ202604-100|2026D67645",
+      "eerste_signalering": "2026-12-18T00:06:58.242562+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00458",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Hoger onderwijs, studiefinanciering en DUO",
+      "activiteitdatum": "2026-04-08T13:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-100",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67645",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Academische vrijheid en pluriformiteit in de wetenschap",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Aandacht besteden aan sociale veiligheid in het hoger onderwijs in relatie tot vrijheid van meningsuiting."
+      ],
+      "ontbrekende_onderdelen": [
+        "Het vervolg van de wettelijke zorgplicht in het kader van sociale veiligheid."
+      ],
+      "bewijsfragmenten": [
+        "Als minister ondersteun ik de instellingen bij het nemen van deze belangrijke verantwoordelijkheid, onder andere met het wetsvoorstel zorgplicht sociale veiligheid dat ervoor moet zorgen dat de verantwoordelijkheid van de instellingen voor een veilige leer- en werkomgeving wordt verduidelijkt. Ik informeer uw Kamer hierover voor het einde van dit jaar."
+      ],
+      "motivering": "De minister meldt in de brief weliswaar dat het wetsvoorstel zorgplicht sociale veiligheid eraan komt en dat de Kamer hierover voor het einde van het jaar wordt geïnformeerd, maar de daadwerkelijke indiening of toezending van dit vervolg van de wettelijke zorgplicht is hiermee nog niet volledig afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Als minister ondersteun ik de instellingen bij het nemen van deze belangrijke verantwoordelijkheid, onder andere met het wetsvoorstel zorgplicht sociale veiligheid dat ervoor moet zorgen dat de verantwoordelijkheid van de instellingen voor een veilige leer- en werkomgeving wordt verduidelijkt. Ik informeer uw Kamer hierover voor het einde van dit jaar.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-219|2026D67287": {
+      "sleutel": "vws|TZ202606-219|2026D67287",
+      "eerste_signalering": "2026-12-18T00:07:17.562655+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A01315",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "(groot project) Pallas",
+      "activiteitdatum": "2026-06-24T14:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-219",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67287",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Vierde voortgangsrapportage PALLAS-nieuwbouwprogramma",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "Een actualisatie opnemen van de planning en de businesscase, alsmede de mogelijke gevolgen en effecten daarvan op de begroting."
+      ],
+      "bewijsfragmenten": [
+        "Op dit moment is NRG PALLAS B.V. in de afrondende fase van dit traject, waar de gevolgen van de geactualiseerde baseline op de business case worden meegenomen. Naar verwachting zal het kabinet in het tweede kwartaal van 2027 de Kamer samen met de geactualiseerde baseline informeren over de uitkomsten."
+      ],
+      "motivering": "Het document meldt dat de geactualiseerde planning en businesscase nog niet gereed zijn en dat de Kamer hierover in het tweede kwartaal van 2027 zal worden geïnformeerd. De inhoudelijke verplichting is hiermee nog niet nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op dit moment is NRG PALLAS B.V. in de afrondende fase van dit traject, waar de gevolgen van de geactualiseerde baseline op de business case worden meegenomen. Naar verwachting zal het kabinet in het tweede kwartaal van 2027 de Kamer samen met de geactualiseerde baseline informeren over de uitkomsten.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202302-017|2026D67630": {
+      "sleutel": "def|TZ202302-017|2026D67630",
+      "eerste_signalering": "2026-12-18T00:09:07.892315+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2022A09678",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Defensie Industrie Strategie",
+      "activiteitdatum": "2023-02-01T16:00:00+01:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202302-017",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67630",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage Sectoragenda Maritieme Maakindustrie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de vormgeving van de strategie maritieme maakindustrie."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Het kabinet werkt, zoals beschreven in het coalitieakkoord: ‘Aan de slag. Bouwen aan een beter Nederland’, aan een verdere versterking van de positie van de maritieme sector door uitvoering te geven aan het interdepartementale programma sectoragenda Maritieme Maakindustrie (SAMMI), No Guts, no Hollands Glorie!."
+      ],
+      "motivering": "In de brief wordt uitgebreid ingegaan op de voortgang, resultaten en de vormgeving van de sectoragenda Maritieme Maakindustrie, waarmee de inhoudelijke verplichting om de Kamer hierover te informeren volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet werkt, zoals beschreven in het coalitieakkoord: ‘Aan de slag. Bouwen aan een beter Nederland’, aan een verdere versterking van de positie van de maritieme sector door uitvoering te geven aan het interdepartementale programma sectoragenda Maritieme Maakindustrie (SAMMI), No Guts, no Hollands Glorie!.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "buza|TZ202508-016|2026D67850": {
+      "sleutel": "buza|TZ202508-016|2026D67850",
+      "eerste_signalering": "2026-12-18T00:10:00.794991+00:00",
+      "commissie_id": "4e995993-6961-4d0b-b054-ae2ab9e93b1b",
+      "commissie_afkorting": "BUZA",
+      "commissie_naam": "Vaste commissie voor Buitenlandse Zaken",
+      "commissie_slug": "buza",
+      "selectiereden": "BUZA is volgcommissie",
+      "activiteitnummer": "2025A05764",
+      "activiteitsoort": "Plenair debat (tweeminutendebat)",
+      "activiteitonderwerp": "Tweeminutendebat Situatie in Gaza (CD 7/8) voortzetting antwoord regering",
+      "activiteitdatum": "2025-08-22T22:10:00+02:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202508-016",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67850",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Nadere appreciatie van de gewijzigde motie van het lid Dobbe c.s. over mogelijk maken dat ernstig gewonde of zieke kinderen uit Gaza aangemeld worden voor evacuatie (Kamerstuk 37020-XVII-101)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de evacuaties van patiënten uit Gaza"
+      ],
+      "ontbrekende_onderdelen": [
+        "De inventarisatie van de mogelijkheden voor landen in de regio om patiënten op te nemen"
+      ],
+      "bewijsfragmenten": [
+        "Daarmee wordt de medische evacuatie van 250 zieke en zwaargewonde kinderen uit Gaza voor een medische behandeling in Jordanië mogelijk gemaakt."
+      ],
+      "motivering": "De brief gaat in op de medische evacuaties van zieke en zwaargewonde kinderen uit Gaza en de samenwerking met de WHO en Europese partnerlanden. Hiermee is het onderdeel over de evacuaties van patiënten gedeeltelijk gedekt. Het specifieke onderdeel over een inventarisatie van de mogelijkheden voor landen in de regio om patiënten op te nemen ontbreekt in de brief.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarmee wordt de medische evacuatie van 250 zieke en zwaargewonde kinderen uit Gaza voor een medische behandeling in Jordanië mogelijk gemaakt.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202609-087|2026D67843": {
+      "sleutel": "ocw|TZ202609-087|2026D67843",
+      "eerste_signalering": "2026-12-18T00:11:17.793982+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A05384",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Toetsen en examens",
+      "activiteitdatum": "2026-09-09T13:45:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202609-087",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67843",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Beleidsreactie op advies van de Onderwijsraad 'Kijk anders naar toetsing'",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De beleidsreactie op het advies van de Onderwijsraad 'Kijk anders naar toetsing'"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief geef ik invulling aan de toezeggingen om met een inhoudelijke reactie op dit advies te komen."
+      ],
+      "motivering": "Het document is een beleidsreactie op het advies van de Onderwijsraad 'Kijk anders naar toetsing' en daarmee is de inhoudelijke verplichting volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief geef ik invulling aan de toezeggingen om met een inhoudelijke reactie op dit advies te komen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-034|2026D67843": {
+      "sleutel": "ocw|TZ202606-034|2026D67843",
+      "eerste_signalering": "2026-12-18T00:11:17.793995+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00459",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderwijskansen",
+      "activiteitdatum": "2026-06-03T10:00:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-034",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67843",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Beleidsreactie op advies van de Onderwijsraad 'Kijk anders naar toetsing'",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een reactie op het advies van de Onderwijsraad 'Kijk anders naar toetsing'"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op 2 juli jl. heb ik uw Kamer schriftelijk toegezegd na de zomer met een inhoudelijke reactie op dit advies te komen"
+      ],
+      "motivering": "De brief vormt de inhoudelijke reactie op het advies van de Onderwijsraad 'Kijk anders naar toetsing'.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op 2 juli jl. heb ik uw Kamer schriftelijk toegezegd na de zomer met een inhoudelijke reactie op dit advies te komen",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202609-089|2026D67843": {
+      "sleutel": "ocw|TZ202609-089|2026D67843",
+      "eerste_signalering": "2026-12-18T00:11:17.794006+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A05384",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Toetsen en examens",
+      "activiteitdatum": "2026-09-09T13:45:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202609-089",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67843",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Beleidsreactie op advies van de Onderwijsraad 'Kijk anders naar toetsing'",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "De brief over de opdracht van de Staatscommissie, waarin ook latere selectie wordt meegenomen."
+      ],
+      "bewijsfragmenten": [
+        "Zoals toegezegd in het debat over toetsen en examens ontvangt uw Kamer uiterlijk begin volgend jaar de opdrachtformulering van de Staatscommissie funderend onderwijs, die in het regeerakkoord is aangekondigd. Deze opdracht is gericht op de langere termijn en daarbij zal ook het vraagstuk van later selecteren aan de orde komen."
+      ],
+      "motivering": "Het document kondigt aan dat de Kamer de opdrachtformulering van de Staatscommissie begin volgend jaar zal ontvangen, maar levert de brief en de opdracht zelf nog niet.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zoals toegezegd in het debat over toetsen en examens ontvangt uw Kamer uiterlijk begin volgend jaar de opdrachtformulering van de Staatscommissie funderend onderwijs, die in het regeerakkoord is aangekondigd. Deze opdracht is gericht op de langere termijn en daarbij zal ook het vraagstuk van later selecteren aan de orde komen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202609-088|2026D67843": {
+      "sleutel": "ocw|TZ202609-088|2026D67843",
+      "eerste_signalering": "2026-12-18T00:11:17.794016+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A05384",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Toetsen en examens",
+      "activiteitdatum": "2026-09-09T13:45:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202609-088",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67843",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Beleidsreactie op advies van de Onderwijsraad 'Kijk anders naar toetsing'",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [],
+      "ontbrekende_onderdelen": [
+        "Een schriftelijke reactie op hoe het nieuwe curriculum wordt verwerkt in de huidige doorstroomtoets."
+      ],
+      "bewijsfragmenten": [
+        "Ondertussen werk ik aan de doorontwikkeling van de inhoud van de doorstroomtoets, die start met de herziening van de referentieniveaus."
+      ],
+      "motivering": "Het document meldt dat wordt gewerkt aan de doorontwikkeling van de inhoud en herziening van referentieniveaus, maar geeft geen uitgewerkte schriftelijke reactie specifiek over de verwerking van het nieuwe curriculum in de huidige doorstroomtoets.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ondertussen werk ik aan de doorontwikkeling van de inhoud van de doorstroomtoets, die start met de herziening van de referentieniveaus.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
