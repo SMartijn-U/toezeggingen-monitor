@@ -7083,6 +7083,146 @@
       "onderwerp": "Stand van zaken aanpak geweld tegen vrouwen, huiselijk geweld en kindermishandeling",
       "commissie_slug": "jenv",
       "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D67981": {
+      "datum_verwerkt": "2026-12-18T19:08:30.384704+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "PISA-resultaten eindexamenresultaten en normering (motie Kisteman Kamerstuk 31293-836)",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "biza|2026D68281": {
+      "datum_verwerkt": "2026-12-18T19:08:54.084563+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Rijksbijdragen uitvoeringskosten medeoverheden Nij Begun",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "diza|2026D68217": {
+      "datum_verwerkt": "2026-12-18T19:09:37.131561+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Openstaande moties en toezeggingen op het gebied van digitalisering december 2026",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "vws|2026D67651": {
+      "datum_verwerkt": "2026-12-18T19:10:03.856865+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Stand van zaken aanpak geweld tegen vrouwen, huiselijk geweld en kindermishandeling",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ez|2026D68204": {
+      "datum_verwerkt": "2026-12-18T19:10:31.334916+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Voortgangsbrief oprichting Nationaal Agentschap voor Disruptieve Innovatie (NADI)",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "ienw|2026D67507": {
+      "datum_verwerkt": "2026-12-18T19:11:11.247791+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Verzamelbrief deelmobiliteit",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "def|2026D67870": {
+      "datum_verwerkt": "2026-12-18T19:11:33.880080+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Beheersen van fraude en corruptie bij Defensie",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "fin|2026D68011": {
+      "datum_verwerkt": "2026-12-18T19:11:55.288400+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Vooruitblik beheer staatsdeelnemingen 2027",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "szw|2026D68063": {
+      "datum_verwerkt": "2026-12-18T19:12:39.255790+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Pilot vakkrachten",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "lvvn|2026D68187": {
+      "datum_verwerkt": "2026-12-18T19:13:31.723054+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op het Rli-rapport Grond voor verbetering",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "vro|2026D68252": {
+      "datum_verwerkt": "2026-12-18T19:13:53.495533+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Taal- en werkeisen bij de toewijzing van sociale huurwoningen",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
+    },
+    "buza|2026D68302": {
+      "datum_verwerkt": "2026-12-18T19:14:16.009455+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verslag van de Raad Algemene Zaken van 15 december 2026",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "am|2026D68206": {
+      "datum_verwerkt": "2026-12-18T19:14:32.740160+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verzamelbrief opvang ontheemden Oekraïne",
+      "commissie_slug": "am",
+      "commissie_afkorting": "AM"
+    },
+    "kgg|2026D68108": {
+      "datum_verwerkt": "2026-12-18T19:14:51.743879+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Doorlooptijden vergunningverlening aardgaswinning",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "bho|2026D68063": {
+      "datum_verwerkt": "2026-12-18T19:15:08.659983+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Pilot vakkrachten",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "eu|2026D68133": {
+      "datum_verwerkt": "2026-12-18T19:15:31.519211+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verslag Raad Algemene Zaken - Cohesie 23 november 2026",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "jenv|2026D68018": {
+      "datum_verwerkt": "2026-12-18T19:16:15.502233+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over een wetgevingsplanning Q4 2026 en Caribisch Nederland",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D67552": {
+      "datum_verwerkt": "2026-12-18T19:16:55.024556+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Voortgang Lerarenstrategie december 2026",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "biza|2026D68031": {
+      "datum_verwerkt": "2026-12-18T19:17:12.479307+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Voortgangsrapportage transformatie overheidsbrede publieke dienstverlening 2026",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "diza|2026D67987": {
+      "datum_verwerkt": "2026-12-18T19:17:31.178665+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verslag van de formele Telecomraad van 1 december 2026",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
     }
   },
   "wacht_op_herhaling": {
@@ -7124,6 +7264,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "jenv"
+    "laatste_commissie_slug": "diza"
   }
 }
