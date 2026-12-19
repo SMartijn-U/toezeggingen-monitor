@@ -17271,6 +17271,272 @@
           }
         ]
       }
+    },
+    "vws|TZ202304-138|2026D67963": {
+      "sleutel": "vws|TZ202304-138|2026D67963",
+      "eerste_signalering": "2026-12-19T00:05:38.368034+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2022A09018",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Oorlogsgetroffenen",
+      "activiteitdatum": "2023-04-12T14:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202304-138",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67963",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken erkenningstraject Molukse gemeenschappen in Nederland",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over het overleg dat bewindspersonen voeren met de Molukse gemeenschappen over het erkenningstraject"
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke informatie over het overleg met betrekking tot de Molukse kindgraven"
+      ],
+      "bewijsfragmenten": [
+        "In deze brief informeer ik u, mede namens de minister-president en de ministers van Binnenlandse Zaken en Koninkrijksrelaties, Defensie, Onderwijs, Cultuur en Wetenschap en Sociale Zaken en Werkgelegenheid, over de stand van zaken hiervan."
+      ],
+      "motivering": "De brief rapporteert over de voortgang van het overleg en het traject met de Molukse gemeenschappen, maar specifiek de Molukse kindgraven worden niet expliciet benoemd of behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief informeer ik u, mede namens de minister-president en de ministers van Binnenlandse Zaken en Koninkrijksrelaties, Defensie, Onderwijs, Cultuur en Wetenschap en Sociale Zaken en Werkgelegenheid, over de stand van zaken hiervan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202411-066|2026D68164": {
+      "sleutel": "def|TZ202411-066|2026D68164",
+      "eerste_signalering": "2026-12-19T00:06:35.936037+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2024A06211",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Nederlandse en Europese defensie-industrie ",
+      "activiteitdatum": "2024-10-15T18:30:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202411-066",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68164",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Multilateraal Defensiemechanisme",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "het melden van nieuwe stappen met betrekking tot de Europese gezamenlijke inkoop van defensiematerieel middels een brief over de voortgang van de verkenning van het MDM"
+      ],
+      "ontbrekende_onderdelen": [
+        "het overige deel van de doorlopende of bredere rapportageverplichting over nieuwe stappen met betrekking tot de Europese gezamenlijke inkoop van defensiematerieel dat niet in deze specifieke brief over het Multilateraal Defensiemechanisme wordt behandeld"
+      ],
+      "bewijsfragmenten": [
+        "Met deze brief brengen wij uw Kamer op de hoogte van de voortgang van de verkenning van het MDM en de intentie van Nederland om deel te nemen aan Verdragsonderhandelingen en de uitgangspunten voor de kabinetsinzet in dat kader.",
+        "Door de vraagbundeling van deelnemende landen en financiering voor gezamenlijke defensieprojecten mogelijk te maken, kan het MDM bijdragen aan schaalvoordelen en lagere stuksprijzen, en een grotere interoperabiliteit tussen de krijgsmachten van de deelnemende landen."
+      ],
+      "motivering": "De brief informeert de Kamer over de voortgang van de verkenning van het Multilateraal Defensiemechanisme (MDM) en de kabinetsinzet op het gebied van gezamenlijke aanbestedingen en vraagbundeling, wat raakt aan de Europese gezamenlijke inkoop. Omdat de toezegging echter ziet op een breder of herhaaldelijk proces van informeren bij komende gelegenheden en niet alle mogelijke facetten van Europese gezamenlijke inkoop uitputtend dekt, is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief brengen wij uw Kamer op de hoogte van de voortgang van de verkenning van het MDM en de intentie van Nederland om deel te nemen aan Verdragsonderhandelingen en de uitgangspunten voor de kabinetsinzet in dat kader.",
+            "geldig": true
+          },
+          {
+            "fragment": "Door de vraagbundeling van deelnemende landen en financiering voor gezamenlijke defensieprojecten mogelijk te maken, kan het MDM bijdragen aan schaalvoordelen en lagere stuksprijzen, en een grotere interoperabiliteit tussen de krijgsmachten van de deelnemende landen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202610-056|2026D68172": {
+      "sleutel": "jenv|TZ202610-056|2026D68172",
+      "eerste_signalering": "2026-12-19T00:09:17.356800+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A07060",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wijziging van de Tijdelijke wet bestuurlijke maatregelen terrorismebestrijding in verband met de permanentmaking van die wet en enkele andere wijzigingen (36918)",
+      "activiteitdatum": "2026-10-05T14:30:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202610-056",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68172",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Halfjaarbericht terrorisme en extremisme",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In het vervolgtraject van de verkenning meenemen hoe gesprekken met CTER-professionals meegenomen kunnen worden bij de meldplicht"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Bij de behandeling van de permanentmaking van de wet in uw Kamer op 5 oktober jl. heb ik toegezegd in mijn verkenning van het vervolgtraject mee te nemen hoe CTER-professionals kunnen worden ingezet bij de meldplicht. Ik kan daarover aangeven dat naar aanleiding van de evaluatie van de wet door het WODC in 2024, sindsdien aan de partners die de meldplicht afnemen wordt verzocht dergelijke professionals in te zetten bij deze afspraken, om zo de meldplicht beter te kunnen benutten als contactmoment."
+      ],
+      "motivering": "De minister is in het document expliciet ingegaan op de toezegging om in de verkenning van het vervolgtraject mee te nemen hoe CTER-professionals kunnen worden ingezet bij de meldplicht. Hiermee is het inhoudelijke onderdeel volledig afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Bij de behandeling van de permanentmaking van de wet in uw Kamer op 5 oktober jl. heb ik toegezegd in mijn verkenning van het vervolgtraject mee te nemen hoe CTER-professionals kunnen worden ingezet bij de meldplicht. Ik kan daarover aangeven dat naar aanleiding van de evaluatie van de wet door het WODC in 2024, sindsdien aan de partners die de meldplicht afnemen wordt verzocht dergelijke professionals in te zetten bij deze afspraken, om zo de meldplicht beter te kunnen benutten als contactmoment.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-058|2026D67748": {
+      "sleutel": "ocw|TZ202606-058|2026D67748",
+      "eerste_signalering": "2026-12-19T00:09:35.098991+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00472",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Passend onderwijs",
+      "activiteitdatum": "2026-05-27T09:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-058",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67748",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Nazending bestuurlijke afspraken onderwijs voor leerlingen met een ernstige meervoudige beperking ",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een brief over de bestuurlijke afspraken die zij met de sector maakt over de naleving van deze afspraken"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een verzamelbrief waarin de staatssecretaris onder andere ingaat op de stand van zaken van de reeds gemaakte afspraken over toelaatbarheidsverklaringen voor leerlingen met een ernstige meervoudige beperking"
+      ],
+      "bewijsfragmenten": [
+        "Per abuis is de bijlage Bestuurlijke afspraken onderwijs voor leerlingen met een ernstige meervoudige beperking niet meegestuurd. Hierbij zend ik u deze bijlage alsnog toe."
+      ],
+      "motivering": "Het document levert de bijlage met de bestuurlijke afspraken, maar de verzamelbrief over de stand van zaken van de reeds gemaakte afspraken over toelaatbarheidsverklaringen wordt in dit document niet behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Per abuis is de bijlage Bestuurlijke afspraken onderwijs voor leerlingen met een ernstige meervoudige beperking niet meegestuurd. Hierbij zend ik u deze bijlage alsnog toe.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202609-036|2026D68240": {
+      "sleutel": "biza|TZ202609-036|2026D68240",
+      "eerste_signalering": "2026-12-19T00:10:11.874062+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2025A06109",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Versterking decentraal bestuur",
+      "activiteitdatum": "2026-09-09T13:00:00+02:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202609-036",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68240",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Visie op de regio en regionale samenwerking",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de positie van kleine gemeenten in de brief over regio's en regionale samenwerking"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Zoals ik uw Kamer heb toegezegd, wordt in de visie ook ingegaan op de veranderende positie van gemeenten en provincies en op wat regionalisering betekent voor de bestuurs- en uitvoeringskracht en de schaalgrootte van gemeenten."
+      ],
+      "motivering": "De minister heeft in de visie op de regio en regionale samenwerking expliciet aandacht besteed aan de positie van gemeenten, hun bestuurs- en uitvoeringskracht en schaalgrootte, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zoals ik uw Kamer heb toegezegd, wordt in de visie ook ingegaan op de veranderende positie van gemeenten en provincies en op wat regionalisering betekent voor de bestuurs- en uitvoeringskracht en de schaalgrootte van gemeenten.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202402-140|2026D68256": {
+      "sleutel": "vws|TZ202402-140|2026D68256",
+      "eerste_signalering": "2026-12-19T00:11:09.665807+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2024A00497",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volksgezondheid, Welzijn en Sport  (36410-XVI) antwoord 1e TK + rest",
+      "activiteitdatum": "2024-01-25T15:45:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202402-140",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68256",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Reactie onderzoek ‘’Handelingsperspectieven en knelpunten in de aanpak van vreemdelingen met een psychische zorg- en veiligheidsbehoefte’’",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over het onderzoek naar de doelgroep binnen tbs-instellingen en de zorgbehoefte.",
+        "Informatie over maatregelen in dit kader (alternatief zorgaanbod Veldzicht)."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een volledig overzicht van de maatregelen rondom de problematiek van vreemdelingen zonder rechtmatig verblijf in de tbs (deze wordt aangekondigd voor een later moment)."
+      ],
+      "bewijsfragmenten": [
+        "Zo wordt voor COA-bewoners met een psychische zorg- en veiligheidsbehoefte in een afzonderlijk traject gewerkt aan een alternatief zorgaanbod voor Veldzicht."
+      ],
+      "motivering": "Het document gaat in op de problematiek rondom Veldzicht en het alternatieve zorgaanbod voor COA-bewoners, maar meldt ten aanzien van de bredere problematiek van vreemdelingen zonder rechtmatig verblijf in de tbs dat de Kamer hierover op een later moment wordt geïnformeerd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zo wordt voor COA-bewoners met een psychische zorg- en veiligheidsbehoefte in een afzonderlijk traject gewerkt aan een alternatief zorgaanbod voor Veldzicht.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
