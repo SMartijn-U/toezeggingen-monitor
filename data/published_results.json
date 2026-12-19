@@ -18047,6 +18047,480 @@
           }
         ]
       }
+    },
+    "jenv|TZ202604-196|2026D68135": {
+      "sleutel": "jenv|TZ202604-196|2026D68135",
+      "eerste_signalering": "2026-12-19T23:44:03.602003+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A02098",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Personen- en familierecht",
+      "activiteitdatum": "2026-04-16T14:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202604-196",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68135",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Kabinetsreactie op de wetenschapstoets inzake het voorstel voor de Wet kind, draagmoederschap en afstamming en de reflectie van het lid Diederik van Dijk ",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De kabinetsreactie op de wetenschapstoets (en de reflectie van het lid Diederik van Dijk daarop) inzake het wetsvoorstel Wet kind, draagmoederschap en afstamming toezenden"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In april 2026 heb ik toegezegd uw Kamer deze kabinetsreactie zo spoedig als mogelijk toe te zenden. Met deze brief kom ik die toezegging na."
+      ],
+      "motivering": "De bewindspersoon heeft in deze brief de kabinetsreactie op de wetenschapstoets en de reflectie van het lid Diederik van Dijk inzake de Wet kind, draagmoederschap en afstamming toegezonden aan de Kamer. Daarmee is de toezegging volledig nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In april 2026 heb ik toegezegd uw Kamer deze kabinetsreactie zo spoedig als mogelijk toe te zenden. Met deze brief kom ik die toezegging na.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202606-058|2026D67462": {
+      "sleutel": "ocw|TZ202606-058|2026D67462",
+      "eerste_signalering": "2026-12-19T23:44:27.390995+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00472",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Passend onderwijs",
+      "activiteitdatum": "2026-05-27T09:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202606-058",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67462",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief moties en toezeggingen funderend onderwijs",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Stand van zaken van reeds gemaakte afspraken over toelaatbaarheidsverklaringen voor leerlingen met een ernstige meervoudige beperking."
+      ],
+      "ontbrekende_onderdelen": [
+        "Een brief over de bestuurlijke afspraken die worden gemaakt met de sector over de naleving van de afspraken omtrent toelaatbaarheidsverklaringen voor leerlingen met een ernstige meervoudige beperking."
+      ],
+      "bewijsfragmenten": [
+        "In 2019 is door de toenmalige bewindspersonen van VWS en OCW afgesproken dat - totdat gekomen is tot een meer collectief scenario voor zorg in onderwijstijd (ZiO) - er €5 miljoen per jaar vanuit het Wlz-kader wordt toegevoegd aan de aanvullende OCW-bekostigingsregeling voor leerlingen met een ernstig meervoudige beperking (EMB)."
+      ],
+      "motivering": "Het document gaat wel in op de regeling en de achtergrond voor leerlingen met een ernstig meervoudige beperking, maar bevat geen concrete informatie over de specifieke bestuurlijke afspraken met de sector over de naleving hiervan zoals toegezegd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In 2019 is door de toenmalige bewindspersonen van VWS en OCW afgesproken dat - totdat gekomen is tot een meer collectief scenario voor zorg in onderwijstijd (ZiO) - er €5 miljoen per jaar vanuit het Wlz-kader wordt toegevoegd aan de aanvullende OCW-bekostigingsregeling voor leerlingen met een ernstig meervoudige beperking (EMB).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202604-164|2026D67462": {
+      "sleutel": "ocw|TZ202604-164|2026D67462",
+      "eerste_signalering": "2026-12-19T23:44:27.391015+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A00742",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Praktijkonderwijs en vmbo",
+      "activiteitdatum": "2026-04-22T12:30:00+02:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202604-164",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67462",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief moties en toezeggingen funderend onderwijs",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De evaluatie van het wetsvoorstel doorlopende leerlijnen vmbo-mbo."
+      ],
+      "ontbrekende_onderdelen": [
+        "Het experiment met de flexibilisering van beroepsgerichte profielen in het vmbo, de aansluiting op het huidige curriculum en de samenwerking tussen vmbo-scholen.",
+        "Het vergroten van de aandacht en zichtbaarheid van de praktijkonderwijsexamens.",
+        "De systematiek van het praktijkonderwijs en een antwoord op de vraag hoe kan worden voorkomen dat er in aantallen en bekostiging wordt gestuurd op een plafond binnen het praktijkonderwijs.",
+        "De stand van zaken van het wetsvoorstel over de directe bekostiging van het praktijkonderwijs.",
+        "De stand van zaken van de aangenomen moties over de toelaatbaarheidsverklaring en de directe bekostiging van het praktijkonderwijs."
+      ],
+      "bewijsfragmenten": [
+        "In 2020 is de Wet doorlopende leerroutes vmbo-mbo in werking getreden. De wet heeft tot doel om de samenwerking en aansluiting tussen het vmbo en het mbo te verbeteren, voortijdig schoolverlaten te bestrijden en meer jongeren te helpen aan een startkwalificatie. Het Kohnstamm instituut en Regioplan hebben deze wet geëvalueerd."
+      ],
+      "motivering": "Het document behandelt de evaluatie van de wet doorlopende leerroutes vmbo-mbo, maar laat de overige vier specifieke onderwerpen over het praktijkonderwijs en de flexibilisering in het vmbo volledig onbesproken.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In 2020 is de Wet doorlopende leerroutes vmbo-mbo in werking getreden. De wet heeft tot doel om de samenwerking en aansluiting tussen het vmbo en het mbo te verbeteren, voortijdig schoolverlaten te bestrijden en meer jongeren te helpen aan een startkwalificatie. Het Kohnstamm instituut en Regioplan hebben deze wet geëvalueerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-140|2026D67638": {
+      "sleutel": "vws|TZ202606-140|2026D67638",
+      "eerste_signalering": "2026-12-19T23:45:10.550470+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03112",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Arbeidsmarktbeleid in de zorg",
+      "activiteitdatum": "2026-06-08T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-140",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67638",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Arbeidsmarktprognose zorg en welzijn 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over hoe zijinstroom (onbenutte mogelijkheden) kan worden gestimuleerd"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over de beweging naar een meer skillsgerichte arbeidsmarkt naar aanleiding van hetgeen is onderzocht met Sociale Zaken, OCW en veldpartijen"
+      ],
+      "bewijsfragmenten": [
+        "Het kabinet ondersteunt werkgevers bij het binden, boeien en behouden van hun personeel."
+      ],
+      "motivering": "De brief gaat in op het benutten van arbeidspotentieel en het opleiden van personeel, maar biedt geen concrete uitkomst of bespreking van het gezamenlijke onderzoek met Sociale Zaken, OCW en veldpartijen over een meer skillsgerichte arbeidsmarkt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet ondersteunt werkgevers bij het binden, boeien en behouden van hun personeel.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-146|2026D67638": {
+      "sleutel": "vws|TZ202606-146|2026D67638",
+      "eerste_signalering": "2026-12-19T23:45:10.550488+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03112",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Arbeidsmarktbeleid in de zorg",
+      "activiteitdatum": "2026-06-08T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-146",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67638",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Arbeidsmarktprognose zorg en welzijn 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de instroom en uitstroom binnen het arbeidsmarktbeleid voor zorgberoepen in de context van vergrijzing en passende zorg"
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke informatie gericht op het arbeidsmarktbeleid voor fysiotherapie in verband met lage instroom en hoge uitstroom"
+      ],
+      "bewijsfragmenten": [
+        "Uit tabel 2 blijkt dat voor bijna alle beroepsgroepen het verwachte tekort de komende jaren toeneemt."
+      ],
+      "motivering": "De brief behandelt de algemene arbeidsmarktproblematiek en instroom/uitstroom in de zorg, maar de fysiotherapie wordt niet specifiek uitgelicht qua instroom- en uitstroomproblematiek zoals in de toezegging is gevraagd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Uit tabel 2 blijkt dat voor bijna alle beroepsgroepen het verwachte tekort de komende jaren toeneemt.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202610-195|2026D68085": {
+      "sleutel": "jenv|TZ202610-195|2026D68085",
+      "eerste_signalering": "2026-12-19T23:47:40.635625+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2022A08637",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Arbitrage, mediation en herstelrecht",
+      "activiteitdatum": "2026-10-14T10:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202610-195",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68085",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgang maatregelen versterking toegang tot het recht",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren in de voortgangsbrief toegang tot het recht over de uitkomsten of de stand van zaken rondom de pilot over de samenwerking tussen het juridisch loket en de geschillencommissie."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Het project Warme overdracht van De Geschillencommissie en de Rechtspraak heeft als doel de overdracht voor rechtzoekenden te verbeteren."
+      ],
+      "motivering": "In de brief over de voortgang van de maatregelen ter versterking van de toegang tot het recht wordt uitgebreid ingegaan op het project 'Warme overdracht' tussen De Geschillencommissie en de Rechtspraak, waarmee voldaan is aan de inhoudelijke informatieverplichting van de toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het project Warme overdracht van De Geschillencommissie en de Rechtspraak heeft als doel de overdracht voor rechtzoekenden te verbeteren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202607-025|2026D68085": {
+      "sleutel": "jenv|TZ202607-025|2026D68085",
+      "eerste_signalering": "2026-12-19T23:47:40.635647+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A03359",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Toegang tot het recht",
+      "activiteitdatum": "2026-07-01T10:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202607-025",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68085",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgang maatregelen versterking toegang tot het recht",
+      "oordeel": "waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Terugkomen op de uitwerking van de motie over mediation."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De mediationorganisaties hebben mij bij brief van 23 november 2026 laten weten dat zij voldoende basis zien om gezamenlijk het initiatief en de regie te nemen om de contouren voor een uitwerking van de motie te verkennen."
+      ],
+      "motivering": "In de brief wordt uitgebreid gerapporteerd over de stand van zaken rondom het mediationdossier en de uitwerking naar aanleiding van de motie, waarmee de toezegging in hoofdlijnen is afgedaan ondanks het verschoven beslismoment.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De mediationorganisaties hebben mij bij brief van 23 november 2026 laten weten dat zij voldoende basis zien om gezamenlijk het initiatief en de regie te nemen om de contouren voor een uitwerking van de motie te verkennen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202610-194|2026D68085": {
+      "sleutel": "jenv|TZ202610-194|2026D68085",
+      "eerste_signalering": "2026-12-19T23:47:40.635664+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2022A08637",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Arbitrage, mediation en herstelrecht",
+      "activiteitdatum": "2026-10-14T10:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202610-194",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68085",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgang maatregelen versterking toegang tot het recht",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer in de voortgangsbrief toegang tot het recht informeren over de gesprekken over mediation en het centraal mediatorregister."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Zoals ik heb gemeld in mijn brief van 9 oktober jongstleden zijn er met organisaties uit het veld, te weten Mediatorsfederatie Nederland (MfN), ADR-register, Nederlandse vereniging Familie- en Erfrechtadvocaten en Scheidingsmediators (vFAS) en de Nederlandse Mediatorsvereniging (NMv), twee rondetafelgesprekken gevoerd."
+      ],
+      "motivering": "De brief informeert de Kamer uitgebreid over de gevoerde gesprekken met mediationorganisaties over de regie, de contourenschets en de stand van zaken omtrent het register en mediation.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zoals ik heb gemeld in mijn brief van 9 oktober jongstleden zijn er met organisaties uit het veld, te weten Mediatorsfederatie Nederland (MfN), ADR-register, Nederlandse vereniging Familie- en Erfrechtadvocaten en Scheidingsmediators (vFAS) en de Nederlandse Mediatorsvereniging (NMv), twee rondetafelgesprekken gevoerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202610-196|2026D68085": {
+      "sleutel": "jenv|TZ202610-196|2026D68085",
+      "eerste_signalering": "2026-12-19T23:47:40.635675+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2022A08637",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Arbitrage, mediation en herstelrecht",
+      "activiteitdatum": "2026-10-14T10:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202610-196",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68085",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgang maatregelen versterking toegang tot het recht",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In de voortgangsbrief toegang tot het recht terugkomen op de vraag over kennisdeling tussen de rechtspraak en de verschillende ADR-instanties."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Het project Warme overdracht van De Geschillencommissie en de Rechtspraak heeft als doel de overdracht voor rechtzoekenden te verbeteren."
+      ],
+      "motivering": "De brief behandelt diverse projecten op het snijvlak van buitengerechtelijke geschilbeslechting en de Rechtspraak (zoals de warme overdracht en de integrale ketenklantreis), waarmee invulling is gegeven aan de kennisdeling en samenwerking tussen de rechtspraak en ADR-instanties.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het project Warme overdracht van De Geschillencommissie en de Rechtspraak heeft als doel de overdracht voor rechtzoekenden te verbeteren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202601-111|2026D67630": {
+      "sleutel": "ienw|TZ202601-111|2026D67630",
+      "eerste_signalering": "2026-12-19T23:49:15.011094+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A05694",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Maritiem",
+      "activiteitdatum": "2026-01-29T10:00:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202601-111",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67630",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage Sectoragenda Maritieme Maakindustrie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De voortgangsrapportage inzake de sectoragenda 'No guts, no Hollands Glorie!' aan de Kamer doen toekomen"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief informeren wij uw Kamer over het belang van integraal maritiem industriebeleid, de voortgang en resultaten van de maritieme sectoragenda"
+      ],
+      "motivering": "De voortgangsrapportage en informatie over de sectoragenda 'No guts, no Hollands Glorie!' is met deze brief en bijbehorende bijlage aan de Kamer toegezonden. De oorspronkelijke termijn (uiterlijk in het tweede kwartaal van 2026) is verstreken, maar aangezien de inhoudelijke levering inmiddels heeft plaatsgevonden, is de toezegging daarmee in de kern nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief informeren wij uw Kamer over het belang van integraal maritiem industriebeleid, de voortgang en resultaten van de maritieme sectoragenda",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202603-097|2026D68111": {
+      "sleutel": "def|TZ202603-097|2026D68111",
+      "eerste_signalering": "2026-12-19T23:49:32.511971+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is volgcommissie",
+      "activiteitnummer": "2026A01782",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over Iran ",
+      "activiteitdatum": "2026-03-12T10:35:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202603-097",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68111",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Vertrouwelijke informatie van de minister van Justitie en Veiligheid",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een brief sturen aan de Kamer over de mogelijkheden van strafbaarstelling van opruiing en het oproepen tot aansluiting bij terroristische organisaties (i.c. de Iraanse Republikeinse Garde)"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Hierbij wordt uw Kamer de bijgevoegde vertrouwelijke brief aangeboden."
+      ],
+      "motivering": "De minister van Justitie en Veiligheid heeft een vertrouwelijke brief aangeboden aan de Tweede Kamer, waarmee de inhoudelijke verplichting om een brief te sturen over het onderwerp is nagekomen, hoewel de toezegging oorspronkelijk aan de minister van Defensie was gekoppeld en de specifieke inhoud vertrouwelijk is gedeeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Hierbij wordt uw Kamer de bijgevoegde vertrouwelijke brief aangeboden.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
