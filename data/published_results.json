@@ -17537,6 +17537,516 @@
           }
         ]
       }
+    },
+    "kgg|TZ202609-023|2026D68054": {
+      "sleutel": "kgg|TZ202609-023|2026D68054",
+      "eerste_signalering": "2026-12-19T18:45:27.736320+00:00",
+      "commissie_id": "4e2ced14-ec17-43f1-8b5f-4eadc05b4589",
+      "commissie_afkorting": "KGG",
+      "commissie_naam": "Vaste commissie voor Klimaat en Groene Groei",
+      "commissie_slug": "kgg",
+      "selectiereden": "KGG is voortouwcommissie",
+      "activiteitnummer": "2026A05607",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Circulaire economie (voortzetting, tweede termijn)",
+      "activiteitdatum": "2026-09-08T18:00:00+02:00",
+      "activiteitvoortouw": "K&GG",
+      "toezeggingnummer": "TZ202609-023",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68054",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgang beleidsprogramma Circulair Textiel 2025–2030",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de circulaire hefboom"
+      ],
+      "ontbrekende_onderdelen": [
+        "Het vervolg van de circulaire hefboom"
+      ],
+      "bewijsfragmenten": [
+        "In de kabinetsreactie op de Textieltafel heeft het kabinet aangekondigd vervolgonderzoek te doen naar een circulaire hefboom voor de productgroep textiel."
+      ],
+      "motivering": "Het document meldt wel dat er vervolgonderzoek wordt gedaan naar de circulaire hefboom en dat in het tweede kwartaal van 2027 een principebesluit wordt genomen, maar de circulaire hefboom zelf volgt nog niet definitief in dit document. De toezegging is daarmee mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de kabinetsreactie op de Textieltafel heeft het kabinet aangekondigd vervolgonderzoek te doen naar een circulaire hefboom voor de productgroep textiel.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202609-095|2026D68119": {
+      "sleutel": "jenv|TZ202609-095|2026D68119",
+      "eerste_signalering": "2026-12-19T18:46:07.780427+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A02852",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Gevangeniswezen",
+      "activiteitdatum": "2026-09-24T14:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202609-095",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68119",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage meerjarig actieplan gevangeniswezen",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Het regionaal plaatsen",
+        "Hoe het werkt met salarisuitbetaling op het moment dat gedetineerden naar een BBA gaan",
+        "Wat de gemeenten geboden kan worden om mensen te plaatsen die psychische zorg nodig hebben",
+        "Mensen met een ISD maatregel",
+        "Om binnen het functiehuis te kijken en te onderzoeken of er mogelijkheden zijn naar extra waardering voor PIW’ers",
+        "Gaat met DJI in gesprek over de mogelijkheden van oud-medewerkers van Defensie en anderen die graag willen werken in het veiligheidsdomein en komt hier schriftelijk op terug"
+      ],
+      "ontbrekende_onderdelen": [
+        "De integrale planning",
+        "De opening van de PI Almere",
+        "De detentieboot",
+        "De inzet van prefabmodules",
+        "Wat de mogelijkheden zijn in civiele procedures met betrekking tot salarisuitbetaling op een BBA"
+      ],
+      "bewijsfragmenten": [
+        "Zoals toegezegd in het Commissiedebat Gevangeniswezen wordt bij het uitwerken van deze concepten onderzocht in hoeverre het regionaal plaatsen van gedetineerden noodzakelijk en wenselijk is en of er eventuele regelgeving moet worden aangepast.",
+        "Zo heb ik toegezegd om nader in te gaan op de salarissen van gedetineerden op de BBA.",
+        "Zoals toegezegd in het Commissiedebat gevangeniswezen ga ik in op de ISD-maatregel en wat gemeenten geboden kan worden om mensen te plaatsen die psychische zorg nodig hebben."
+      ],
+      "motivering": "Het document bevat de voortgangsrapportage van het actieplan gevangeniswezen en gaat in op diverse onderdelen uit de toezegging, zoals het regionaal plaatsen, de BBA-salarissen, opvang van mensen met psychische zorg, de ISD-maatregel, de waardering binnen het functiehuis en de samenwerking met Defensie. Echter, er wordt in het document niet gerept over de integrale planning, de opening van de PI Almere, de detentieboot, de inzet van prefabmodules, en het specifieke onderdeel over de mogelijkheden in civiele procedures rondom de salarisuitbetaling. Hierdoor is de toezegging slechts deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 3,
+        "aantal_geldig": 3,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Zoals toegezegd in het Commissiedebat Gevangeniswezen wordt bij het uitwerken van deze concepten onderzocht in hoeverre het regionaal plaatsen van gedetineerden noodzakelijk en wenselijk is en of er eventuele regelgeving moet worden aangepast.",
+            "geldig": true
+          },
+          {
+            "fragment": "Zo heb ik toegezegd om nader in te gaan op de salarissen van gedetineerden op de BBA.",
+            "geldig": true
+          },
+          {
+            "fragment": "Zoals toegezegd in het Commissiedebat gevangeniswezen ga ik in op de ISD-maatregel en wat gemeenten geboden kan worden om mensen te plaatsen die psychische zorg nodig hebben.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202609-096|2026D68119": {
+      "sleutel": "jenv|TZ202609-096|2026D68119",
+      "eerste_signalering": "2026-12-19T18:46:07.780446+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A02852",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Gevangeniswezen",
+      "activiteitdatum": "2026-09-24T14:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202609-096",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68119",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsrapportage meerjarig actieplan gevangeniswezen",
+      "oordeel": "waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "In de gesprekken over de CAO kijken wat geboden kan worden aan PIW’ers wat betreft salaris",
+        "De taken die bij de PIW'er terecht zijn gekomen",
+        "Veiligheid en PTSS bij PIW'ers"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Op dit moment is een nieuw Rijksbreed functiewaarderingssysteem in ontwikkeling (FUWA-Rijk).",
+        "Verder heb ik toegezegd in te gaan op de veiligheid en PTSS bij PIW’ers."
+      ],
+      "motivering": "De brief gaat uitvoerig in op de arbeidsvoorwaarden, de functiewaardering binnen de CAO Rijk (FUWA-Rijk), de taken van casemanagers/medewerkers en de specifieke aspecten rondom veiligheid en de erkenning van PTSS als beroepsziekte voor personeel zoals PIW'ers.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Op dit moment is een nieuw Rijksbreed functiewaarderingssysteem in ontwikkeling (FUWA-Rijk).",
+            "geldig": true
+          },
+          {
+            "fragment": "Verder heb ik toegezegd in te gaan op de veiligheid en PTSS bij PIW’ers.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202612-084|2026D67976": {
+      "sleutel": "ocw|TZ202612-084|2026D67976",
+      "eerste_signalering": "2026-12-19T18:46:29.474258+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04928",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Mbo, onderwijskwaliteit en studiefinanciering",
+      "activiteitdatum": "2026-12-09T10:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202612-084",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67976",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Herziening bekostiging hoger onderwijs en onderzoek",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een brief over de start van het traject van de herziening bekostiging hoger onderwijs met daarin de hoofdlijnen van de herziening."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief deel ik mijn aanpak op hoofdlijnen met uw Kamer."
+      ],
+      "motivering": "De brief is gedateerd op 18 december 2026 (vlak voor kerst) en bevat de aanpak op hoofdlijnen voor de herziening van de bekostiging van het hoger onderwijs en onderzoek, waarmee de inhoudelijke verplichting volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief deel ik mijn aanpak op hoofdlijnen met uw Kamer.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ocw|TZ202611-047|2026D67976": {
+      "sleutel": "ocw|TZ202611-047|2026D67976",
+      "eerste_signalering": "2026-12-19T18:46:29.474269+00:00",
+      "commissie_id": "3126fff1-9188-4cfc-9bd3-8bf0edfe032a",
+      "commissie_afkorting": "OCW",
+      "commissie_naam": "Vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+      "commissie_slug": "ocw",
+      "selectiereden": "OCW is voortouwcommissie",
+      "activiteitnummer": "2026A04923",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Onderzoeks- en Wetenschapsbeleid",
+      "activiteitdatum": "2026-11-05T13:00:00+01:00",
+      "activiteitvoortouw": "OCW",
+      "toezeggingnummer": "TZ202611-047",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67976",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Herziening bekostiging hoger onderwijs en onderzoek",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een procesbrief over de herziening van de bekostiging van het hoger onderwijs."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In de nu voorliggende brief beschrijf ik de aanleiding en het vertrekpunt voor de herziening van de bekostiging van het hoger onderwijs en onderzoek, geef ik aan welke verbeteringen ik wil aanbrengen in de bekostiging en schets ik het proces en het tijdpad."
+      ],
+      "motivering": "De brief van 18 december 2026 beschrijft de procesmatige aspecten, het tijdpad en de inhoudelijke lijnen voor de herziening van de bekostiging van het hoger onderwijs, waarmee deze toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de nu voorliggende brief beschrijf ik de aanleiding en het vertrekpunt voor de herziening van de bekostiging van het hoger onderwijs en onderzoek, geef ik aan welke verbeteringen ik wil aanbrengen in de bekostiging en schets ik het proces en het tijdpad.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202612-117|2026D68035": {
+      "sleutel": "diza|TZ202612-117|2026D68035",
+      "eerste_signalering": "2026-12-19T18:47:11.802580+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2026A07260",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Digitale autonomie ",
+      "activiteitdatum": "2026-12-10T09:30:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202612-117",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68035",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Regie en financiering digitale overheid en Nederlandse Digitaliseringsstrategie",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie sturen over de digitale deals die op dat moment gesloten of ontwikkeld zijn."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In het Bestuurlijke Overleg Digitalisering (BOD) van 15 oktober 2026 hebben de medeoverheden, publieke dienstverleners en het kabinet afgesproken te gaan werken aan digitale deals.",
+        "Vervolgens is in het BOD van 14 december 2026 de verdere uitwerking vastgesteld. Deze uitwerking bevat per deal een doelomschrijving; fasering; eerste deelnemende partijen en het beoogde vervolg bij succes."
+      ],
+      "motivering": "De brief informeert de Kamer uitgebreid over de digitale deals die zijn vastgesteld in het BOD van december 2026, waarmee de inhoudelijke verplichting is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het Bestuurlijke Overleg Digitalisering (BOD) van 15 oktober 2026 hebben de medeoverheden, publieke dienstverleners en het kabinet afgesproken te gaan werken aan digitale deals.",
+            "geldig": true
+          },
+          {
+            "fragment": "Vervolgens is in het BOD van 14 december 2026 de verdere uitwerking vastgesteld. Deze uitwerking bevat per deal een doelomschrijving; fasering; eerste deelnemende partijen en het beoogde vervolg bij succes.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202510-142|2026D68035": {
+      "sleutel": "diza|TZ202510-142|2026D68035",
+      "eerste_signalering": "2026-12-19T18:47:11.802598+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2025A03825",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Nederlandse Digitaliseringsstrategie",
+      "activiteitdatum": "2025-09-29T10:00:00+02:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202510-142",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68035",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Regie en financiering digitale overheid en Nederlandse Digitaliseringsstrategie",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De verkenning naar de ontwikkeling van een soevereine overheidscloud."
+      ],
+      "ontbrekende_onderdelen": [
+        "De specifieke uitwerking of de verkenning of dit via een aanbesteding dan wel via een andere weg gaat gebeuren."
+      ],
+      "bewijsfragmenten": [
+        "Het ontwerp voor de soevereine overheidscloud"
+      ],
+      "motivering": "Het document meldt dat er een ontwerp is voor een soevereine overheidscloud en dat wordt gewerkt aan een digitale deal op dit gebied, maar de specifieke verkenning of dit via een aanbesteding of een andere weg verloopt is niet volledig uitgewerkt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het ontwerp voor de soevereine overheidscloud",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202603-090|2026D67521": {
+      "sleutel": "vws|TZ202603-090|2026D67521",
+      "eerste_signalering": "2026-12-19T18:47:32.062688+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2026A01709",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volksgezondheid, Welzijn en Sport (36800-XVI) voortzetting",
+      "activiteitdatum": "2026-03-05T10:15:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202603-090",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67521",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Uitvoering motie van het lid Kostić c.s. over oplossingen voor het op korte termijn verkorten van de wachtlijsten in de transgenderzorg (Kamerstuk 36800-XVI-137)",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de uitkomst van het gesprek met het Landelijk Platform Transgenderzorg."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief gaat het kabinet in op de stappen die zijn ondernomen en hoe uitvoering wordt gegeven aan de motie.",
+        "In de bijlage treft de Kamer het overzicht van de resultaten van deze gesprekken aan."
+      ],
+      "motivering": "Het document informeert de Kamer uitgebreid over de gesprekken met het Landelijk Platform Transgenderzorg en de resultaten daarvan naar aanleiding van de motie, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief gaat het kabinet in op de stappen die zijn ondernomen en hoe uitvoering wordt gegeven aan de motie.",
+            "geldig": true
+          },
+          {
+            "fragment": "In de bijlage treft de Kamer het overzicht van de resultaten van deze gesprekken aan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-004|2026D67521": {
+      "sleutel": "vws|TZ202606-004|2026D67521",
+      "eerste_signalering": "2026-12-19T18:47:32.062705+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03193",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefstijlpreventie",
+      "activiteitdatum": "2026-04-23T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-004",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67521",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Uitvoering motie van het lid Kostić c.s. over oplossingen voor het op korte termijn verkorten van de wachtlijsten in de transgenderzorg (Kamerstuk 36800-XVI-137)",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De kabinetsreactie op het advies van de Gezondheidsraad."
+      ],
+      "ontbrekende_onderdelen": [
+        "Het meenemen van het vraagaspect inzake de eiwittransitie."
+      ],
+      "bewijsfragmenten": [
+        "Naar aanleiding van het advies van de Gezondheidsraad ‘Transgenderzorg voor Jongeren’ heeft op 19 november jl. overleg plaatsgevonden met vertegenwoordigers van het NHG, de LHV, de Nederlandse GGZ en experts over de rol van huisartsen bij gendervragen."
+      ],
+      "motivering": "Het document behandelt de kabinetsreactie en het overleg naar aanleiding van het advies van de Gezondheidsraad over transgenderzorg, maar het onderdeel over het vraagaspect inzake de eiwittransitie ontbreekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Naar aanleiding van het advies van de Gezondheidsraad ‘Transgenderzorg voor Jongeren’ heeft op 19 november jl. overleg plaatsgevonden met vertegenwoordigers van het NHG, de LHV, de Nederlandse GGZ en experts over de rol van huisartsen bij gendervragen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "def|TZ202604-190|2026D67709": {
+      "sleutel": "def|TZ202604-190|2026D67709",
+      "eerste_signalering": "2026-12-19T18:48:30.317688+00:00",
+      "commissie_id": "524d5de6-83dd-4754-9e1e-c10fc49ad9be",
+      "commissie_afkorting": "DEF",
+      "commissie_naam": "Vaste commissie voor Defensie",
+      "commissie_slug": "def",
+      "selectiereden": "DEF is voortouwcommissie",
+      "activiteitnummer": "2025A06747",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Personeel (nader gewijzigde tijd)",
+      "activiteitdatum": "2026-04-15T15:00:00+02:00",
+      "activiteitvoortouw": "DEF",
+      "toezeggingnummer": "TZ202604-190",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67709",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "Ontwikkelingen op personeelsgebied najaar 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Gesprekken voeren met sociale partners over het behoud van beroepsmilitairen en de opschaling."
+      ],
+      "ontbrekende_onderdelen": [
+        "De Kamer informeren over de voortgang en uitkomsten van de 'reset' in de verhoudingen met de sociale partners met als doel gezamenlijk tot besluitvorming te komen."
+      ],
+      "bewijsfragmenten": [
+        "De afgelopen maanden hebben gesprekken plaatsgevonden tussen centrales en Defensie om het behoud van beroepsmilitairen te verbeteren."
+      ],
+      "motivering": "Er wordt gerapporteerd over gesprekken met vakcentrales over beroepsbehoud, maar er wordt niet expliciet ingegaan op de 'reset' van de verhoudingen en de uitkomsten daarvan met het oog op gezamenlijke besluitvorming over de opschaling zoals oorspronkelijk bedoeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De afgelopen maanden hebben gesprekken plaatsgevonden tussen centrales en Defensie om het behoud van beroepsmilitairen te verbeteren.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202603-106|2026D68026": {
+      "sleutel": "vro|TZ202603-106|2026D68026",
+      "eerste_signalering": "2026-12-19T18:49:25.656493+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2025A04175",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Staat van de Volkshuisvesting",
+      "activiteitdatum": "2026-03-11T14:00:00+01:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202603-106",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68026",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Uitkomsten Bestuurlijk Overleggen Woondeals",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Het voeren van overleg over een oplossing voor woningbouwprojecten in de gemeente Kaag en Braassem in uitvoering van de motie-Mooiman c.s."
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over specifiek de uitvoering van de motie over woningbouw in Koudekerk doorgang te laten vinden"
+      ],
+      "bewijsfragmenten": [
+        "In de provincie Zuid-Holland heb ik in uitvoering van de motie-Mooiman c.s. overleg gevoerd over een oplossing voor de woningbouwprojecten in de gemeente Kaag en Braassem."
+      ],
+      "motivering": "De minister rapporteert over het overleg in Zuid-Holland in het kader van de motie-Mooiman c.s., maar de toezegging refereert specifiek aan de uitvoering van de motie over woningbouw in Koudekerk doorgang te laten vinden. Daarmee is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de provincie Zuid-Holland heb ik in uitvoering van de motie-Mooiman c.s. overleg gevoerd over een oplossing voor de woningbouwprojecten in de gemeente Kaag en Braassem.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
