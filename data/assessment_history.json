@@ -7643,6 +7643,146 @@
       "onderwerp": "Vertrouwelijke informatie van de minister van Justitie en Veiligheid",
       "commissie_slug": "def",
       "commissie_afkorting": "DEF"
+    },
+    "fin|2026D67327": {
+      "datum_verwerkt": "2026-12-20T18:45:15.204509+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Beleidsreactie onderzoek Inspectie belastingen, toeslagen en douane (IBTD) over doorprocederen Belastingdienst",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "lvvn|2026D67574": {
+      "datum_verwerkt": "2026-12-20T18:45:34.595679+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Voortgang Groen in en om de stad 2026 (GIOS)",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "jenv|2026D68294": {
+      "datum_verwerkt": "2026-12-20T18:45:56.636295+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Fiche: Richtlijn Vereenvoudiging consumentenbescherming",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D68135": {
+      "datum_verwerkt": "2026-12-20T18:46:16.811431+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op de wetenschapstoets inzake het voorstel voor de Wet kind, draagmoederschap en afstamming en de reflectie van het lid Diederik van Dijk ",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "biza|2026D67963": {
+      "datum_verwerkt": "2026-12-20T18:46:36.498619+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Stand van zaken erkenningstraject Molukse gemeenschappen in Nederland",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "vws|2026D66407": {
+      "datum_verwerkt": "2026-12-20T18:46:58.368205+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Overzicht beleidsmatige mutaties na 2e suppletoire begroting 2026 van het Ministerie van Volksgezondheid, Welzijn en Sport (VWS)",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ez|2026D68290": {
+      "datum_verwerkt": "2026-12-20T18:47:15.516450+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Fiche: Verordening inzake Digital Fairness Act",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "ienw|2026D68101": {
+      "datum_verwerkt": "2026-12-20T18:47:33.298548+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verslag COP31 2026",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "def|2026D68077": {
+      "datum_verwerkt": "2026-12-20T18:47:52.694131+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Prioriteitsaandeel Intelic",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "fin|2026D68101": {
+      "datum_verwerkt": "2026-12-20T18:48:09.983221+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verslag COP31 2026",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "lvvn|2026D67451": {
+      "datum_verwerkt": "2026-12-20T18:48:27.750593+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Uitstel toezending reactie op de gewijzigde motie van het lid Bromet over uiterlijk eind 2026 informeren over de begrenzing, monitoring en methodiek rondom stedelijke ecosystemen en de gevolgen voor woningbouw en infrastructuur (Kamerstuk 33576-569)",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
+    },
+    "jenv|2026D68256": {
+      "datum_verwerkt": "2026-12-20T18:48:47.603205+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Reactie onderzoek ‘’Handelingsperspectieven en knelpunten in de aanpak van vreemdelingen met een psychische zorg- en veiligheidsbehoefte’’",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D67106": {
+      "datum_verwerkt": "2026-12-20T18:49:05.567334+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Verslag van de OJCS-Raad voor de onderdelen onderwijs en cultuur van 19 en 20 november 2026",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "biza|2026D68265": {
+      "datum_verwerkt": "2026-12-20T18:49:24.217455+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Aanpak Schijnzelfstandigheid NCG",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "vws|2026D67968": {
+      "datum_verwerkt": "2026-12-20T18:49:44.208632+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Nationale Klimaatadaptatiestrategie",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ez|2026D68294": {
+      "datum_verwerkt": "2026-12-20T18:50:01.165852+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Fiche: Richtlijn Vereenvoudiging consumentenbescherming",
+      "commissie_slug": "ez",
+      "commissie_afkorting": "EZ"
+    },
+    "ienw|2026D68237": {
+      "datum_verwerkt": "2026-12-20T18:50:36.371936+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Rapport drinkwaterkwaliteit 2025",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "def|2026D67963": {
+      "datum_verwerkt": "2026-12-20T18:50:55.620020+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Stand van zaken erkenningstraject Molukse gemeenschappen in Nederland",
+      "commissie_slug": "def",
+      "commissie_afkorting": "DEF"
+    },
+    "fin|2026D66912": {
+      "datum_verwerkt": "2026-12-20T18:51:19.769702+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Nieuwe fase herziening financieringsstelsel kinderopvang: op naar invoering",
+      "commissie_slug": "fin",
+      "commissie_afkorting": "FIN"
+    },
+    "lvvn|2026D67713": {
+      "datum_verwerkt": "2026-12-20T18:51:37.745321+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Aanpak van ProRail voor dassengraverij en de mogelijkheid van een generieke vergunning",
+      "commissie_slug": "lvvn",
+      "commissie_afkorting": "LVVN"
     }
   },
   "wacht_op_herhaling": {
@@ -7684,6 +7824,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "def"
+    "laatste_commissie_slug": "lvvn"
   }
 }

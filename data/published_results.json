@@ -18521,6 +18521,227 @@
           }
         ]
       }
+    },
+    "biza|TZ202611-034|2026D67963": {
+      "sleutel": "biza|TZ202611-034|2026D67963",
+      "eerste_signalering": "2026-12-20T18:46:36.498656+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2025A06095",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Slavernijverleden",
+      "activiteitdatum": "2026-10-15T13:00:00+02:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202611-034",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67963",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken erkenningstraject Molukse gemeenschappen in Nederland",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie verstrekken over de stand van zaken en het erkenningstraject Molukse gemeenschap"
+      ],
+      "ontbrekende_onderdelen": [
+        "De definitieve informatie over de uitkomsten en afronding van het erkenningstraject"
+      ],
+      "bewijsfragmenten": [
+        "In deze brief informeer ik u, mede namens de minister-president en de ministers van Binnenlandse Zaken en Koninkrijksrelaties, Defensie, Onderwijs, Cultuur en Wetenschap en Sociale Zaken en Werkgelegenheid, over de stand van zaken hiervan."
+      ],
+      "motivering": "Het document geeft een uitgebreide stand van zaken over het erkenningstraject van de Molukse gemeenschappen, waarmee de Kamer wordt geïnformeerd over de voortgang. Omdat het traject nog loopt en in deze brief vooral de plannen en tijdsschema's (zoals de onderzoeksagenda en het consultatietraject) worden uiteengezet die pas in de loop van 2027 en 2028 worden afgerond, is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief informeer ik u, mede namens de minister-president en de ministers van Binnenlandse Zaken en Koninkrijksrelaties, Defensie, Onderwijs, Cultuur en Wetenschap en Sociale Zaken en Werkgelegenheid, over de stand van zaken hiervan.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "biza|TZ202612-014|2026D68265": {
+      "sleutel": "biza|TZ202612-014|2026D68265",
+      "eerste_signalering": "2026-12-20T18:49:24.217475+00:00",
+      "commissie_id": "177eb895-6307-4268-94f6-a0f80dc3e358",
+      "commissie_afkorting": "BIZA",
+      "commissie_naam": "Vaste commissie voor Binnenlandse Zaken",
+      "commissie_slug": "biza",
+      "selectiereden": "BIZA is voortouwcommissie",
+      "activiteitnummer": "2026A07447",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Begrotingsonderdeel Herstel Groningen ",
+      "activiteitdatum": "2026-11-30T16:00:00+01:00",
+      "activiteitvoortouw": "BiZa",
+      "toezeggingnummer": "TZ202612-014",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68265",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Aanpak Schijnzelfstandigheid NCG",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De aanpak van de NCG voor de vervanging en afbouw van mogelijke schijnzelfstandigen en de alternatieven daarvoor"
+      ],
+      "ontbrekende_onderdelen": [
+        "Nadere informatie over de aanpak voor het behoud van zelfstandigen"
+      ],
+      "bewijsfragmenten": [
+        "Voor 1 april wordt het risico op schijnzelfstandigheid bij de NCG volledig weggenomen."
+      ],
+      "motivering": "Het document beschrijft de versnelde aanpak om het aantal potentiële schijnzelfstandigen bij de NCG voor 1 april 2027 af te bouwen naar nul en de alternatieven die worden onderzocht om vervangende capaciteit te regelen. Daarmee is een belangrijk deel van de toezegging over de aanpak en alternatieven behandeld. Echter wordt niet ingegaan op het specifiek toegezegde onderdeel over het 'behoud van zelfstandigen', aangezien de inzet juist is gericht op vervanging via detachering, loondienst, werving en opleiden, en uitfasering van zelfstandigen met een risico op schijnzelfstandigheid.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Voor 1 april wordt het risico op schijnzelfstandigheid bij de NCG volledig weggenomen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-174|2026D68237": {
+      "sleutel": "ienw|TZ202610-174|2026D68237",
+      "eerste_signalering": "2026-12-20T18:50:36.371956+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A05428",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefomgeving",
+      "activiteitdatum": "2026-10-06T16:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-174",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68237",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Rapport drinkwaterkwaliteit 2025",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Ingaan op de zorg voor waterkwaliteit en drinkwaterkwaliteit als significant onderdeel van het ontwerp Nationaal Waterprogramma en het beleid rondom de Europese PFAS-restrictie"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over de wijze waarop burgers door organisaties, zoals MilieuCentraal, worden geïnformeerd over de risico’s voor de volksgezondheid van PFAS",
+        "Informatie over de wenselijkheid van een rijkscoördinator"
+      ],
+      "bewijsfragmenten": [
+        "De zorg voor waterkwaliteit, en daarmee drinkwaterkwaliteit, vormt dan ook een significant onderdeel van het ontwerp Nationaal Waterprogramma."
+      ],
+      "motivering": "Het document benoemt weliswaar het Nationaal Waterprogramma en de PFAS-problematiek, maar bevat geen informatie over hoe burgers worden geïnformeerd door organisaties zoals MilieuCentraal over de risico's voor de volksgezondheid van PFAS, noch wordt er ingegaan op de wenselijkheid van een rijkscoördinator.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De zorg voor waterkwaliteit, en daarmee drinkwaterkwaliteit, vormt dan ook een significant onderdeel van het ontwerp Nationaal Waterprogramma.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202607-071|2026D68237": {
+      "sleutel": "ienw|TZ202607-071|2026D68237",
+      "eerste_signalering": "2026-12-20T18:50:36.371977+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07712",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Water",
+      "activiteitdatum": "2026-06-25T09:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202607-071",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68237",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Rapport drinkwaterkwaliteit 2025",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Ingaan op de zorg voor waterkwaliteit en drinkwaterkwaliteit als significant onderdeel van het ontwerp Nationaal Waterprogramma"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over de mogelijkheid tot het inzetten van effluent water"
+      ],
+      "bewijsfragmenten": [
+        "De zorg voor waterkwaliteit, en daarmee drinkwaterkwaliteit, vormt dan ook een significant onderdeel van het ontwerp Nationaal Waterprogramma."
+      ],
+      "motivering": "Het document vermeldt dat de zorg voor waterkwaliteit en drinkwaterkwaliteit een significant onderdeel vormt van het ontwerp Nationaal Waterprogramma, maar de specifieke mogelijkheid tot het inzetten van effluent water wordt niet in het document behandeld.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De zorg voor waterkwaliteit, en daarmee drinkwaterkwaliteit, vormt dan ook een significant onderdeel van het ontwerp Nationaal Waterprogramma.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "fin|TZ202602-044|2026D66912": {
+      "sleutel": "fin|TZ202602-044|2026D66912",
+      "eerste_signalering": "2026-12-20T18:51:19.769718+00:00",
+      "commissie_id": "d38afba0-042f-4f3b-b0c8-b2df24eba6a7",
+      "commissie_afkorting": "FIN",
+      "commissie_naam": "Vaste commissie voor Financiën",
+      "commissie_slug": "fin",
+      "selectiereden": "FIN is voortouwcommissie",
+      "activiteitnummer": "2026A01024",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Voortzetting Wet werkelijk rendement box 3",
+      "activiteitdatum": "2026-02-04T10:00:00+01:00",
+      "activiteitvoortouw": "FIN",
+      "toezeggingnummer": "TZ202602-044",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66912",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "documentonderwerp": "Nieuwe fase herziening financieringsstelsel kinderopvang: op naar invoering",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "een technische briefing aan de Kamer aanbieden"
+      ],
+      "ontbrekende_onderdelen": [
+        "meer inzicht geven in de ramingen van de financiële gevolgen van het wetsvoorstel en de veronderstellingen die daaraan ten grondslag liggen en hoe tot bedragen zijn gekomen"
+      ],
+      "bewijsfragmenten": [
+        "Graag bieden wij u een tweetal zaken aan: een technische briefing over het wetsvoorstel en een interactief werkbezoek waarbij u zelf de alphaversie van het digitale stelsel kunt testen."
+      ],
+      "motivering": "Het document biedt expliciet een technische briefing aan de Kamer aan, waarmee dat deel van de toezegging is gedekt. Het document bevat echter geen verdere inzichten of berekeningen over de ramingen van de financiële gevolgen van het wetsvoorstel, de veronderstellingen of hoe tot de bedragen is gekomen. Daarom is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Graag bieden wij u een tweetal zaken aan: een technische briefing over het wetsvoorstel en een interactief werkbezoek waarbij u zelf de alphaversie van het digitale stelsel kunt testen.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
