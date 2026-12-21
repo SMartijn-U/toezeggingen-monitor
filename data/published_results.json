@@ -19266,6 +19266,590 @@
           }
         ]
       }
+    },
+    "ienw|TZ202612-050|2026D68347": {
+      "sleutel": "ienw|TZ202612-050|2026D68347",
+      "eerste_signalering": "2026-12-21T22:16:28.942408+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A05263",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Spoor",
+      "activiteitdatum": "2026-12-03T13:00:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202612-050",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68347",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Landelijk Convenant Sociale Veiligheid in het OV",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Het Landelijk Convenant Sociale Veiligheid aan de Kamer toezenden",
+        "Benoemen indien een deel van de ondertekenaars nog niet heeft ondertekend"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met deze brief bied ik u het nieuwe Landelijk Convenant Sociale Veiligheid in het Openbaar Vervoer 2026-2031 en bijbehorend actieplan aan.",
+        "De streekvervoerders (verenigd in FMN) en vakbonden hadden eerder aangegeven tot het convenant toe te zullen treden als de uitvoering van de pilots naar Rotterdams voorbeeld verder geconcretiseerd is. De gesprekken die hierover in de afgelopen weken hebben plaatsgevonden tussen mijn ministerie, het ministerie van Justitie en Veiligheid, OV-NL en FMN geven de streekvervoerders en vakbonden vertrouwen in de uitvoering van de pilots in 2027. Ook zij hebben daarom aangegeven toe te zullen treden tot het convenant."
+      ],
+      "motivering": "De staatssecretaris heeft het Landelijk Convenant Sociale Veiligheid in december 2026 toegezonden aan de Kamer. Ook is in de brief expliciet benoemd hoe de status van de toetreding van de streekvervoerders en vakbonden is, waarmee voldaan is aan alle onderdelen van de toezegging.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met deze brief bied ik u het nieuwe Landelijk Convenant Sociale Veiligheid in het Openbaar Vervoer 2026-2031 en bijbehorend actieplan aan.",
+            "geldig": true
+          },
+          {
+            "fragment": "De streekvervoerders (verenigd in FMN) en vakbonden hadden eerder aangegeven tot het convenant toe te zullen treden als de uitvoering van de pilots naar Rotterdams voorbeeld verder geconcretiseerd is. De gesprekken die hierover in de afgelopen weken hebben plaatsgevonden tussen mijn ministerie, het ministerie van Justitie en Veiligheid, OV-NL en FMN geven de streekvervoerders en vakbonden vertrouwen in de uitvoering van de pilots in 2027. Ook zij hebben daarom aangegeven toe te zullen treden tot het convenant.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202612-051|2026D68347": {
+      "sleutel": "ienw|TZ202612-051|2026D68347",
+      "eerste_signalering": "2026-12-21T22:16:28.942422+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A05263",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Spoor",
+      "activiteitdatum": "2026-12-03T13:00:00+01:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202612-051",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68347",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Landelijk Convenant Sociale Veiligheid in het OV",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een stand van zaken geven over de gesprekken met de minister van Justitie en Veiligheid omtrent de juridische invoering van de Rotterdamse methode"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In de tussenliggende periode zullen er aanvullende pilots naar Rotterdams voorbeeld, of iets vergelijkbaars, uitgevoerd worden op enkele plekken in Nederland. Dit gebeurt in overleg met vervoerders en lokale partners, waarbij er met name gekeken zal worden naar plekken waar dit het hardst nodig is en de samenwerking een positief effect kan hebben op de veiligheid van reizigers en personeel."
+      ],
+      "motivering": "De brief geeft de stand van zaken over de aanvullende pilots naar Rotterdams voorbeeld en de afstemming hierover met lokale partners en vervoerders.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In de tussenliggende periode zullen er aanvullende pilots naar Rotterdams voorbeeld, of iets vergelijkbaars, uitgevoerd worden op enkele plekken in Nederland. Dit gebeurt in overleg met vervoerders en lokale partners, waarbij er met name gekeken zal worden naar plekken waar dit het hardst nodig is en de samenwerking een positief effect kan hebben op de veiligheid van reizigers en personeel.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202604-121|2026D68347": {
+      "sleutel": "ienw|TZ202604-121|2026D68347",
+      "eerste_signalering": "2026-12-21T22:16:28.942433+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02821",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Openbaar vervoer en taxi (voortzetting commissiedebat 1 april 2026; 1e termijn kabinet + 2e termijn)",
+      "activiteitdatum": "2026-04-15T11:15:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202604-121",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68347",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Landelijk Convenant Sociale Veiligheid in het OV",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de toegang tot het rijbewijzenregister en de strafrechtketendatabank"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een tijdpad uitgewerkt met betrekking tot de toegang tot het vreemdelingenregister",
+        "Omschrijven hoe wordt geborgd dat geen afbreuk wordt gedaan aan de sociale veiligheid in het OV",
+        "Of en hoe wordt bezien of er een mogelijkheid bestaat inzake de herinvoering van de spoorwegpolitie"
+      ],
+      "bewijsfragmenten": [
+        "De toegang van OV-boa’s tot het Rijbewijzenregister is inmiddels gerealiseerd.",
+        "Daarnaast heeft de minister van Justitie en Veiligheid de Kamer in het Eerste Halfjaarbericht politie 2026 geïnformeerd dat, in lijn met het voornemen uit de herziening van het boa-stelsel, wordt toegewerkt naar een eigenstandige toegang voor boa’s tot de strafrechtketendatabank (SKDB) en de Basisvoorziening Vreemdelingen (BVV) in 2028"
+      ],
+      "motivering": "De brief gaat in op de registertoegang, maar bevat geen uitgewerkt tijdpad voor het vreemdelingenregister als zelfstandig element, noch de specifieke borging rondom sociale veiligheid of de spoorwegpolitie.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De toegang van OV-boa’s tot het Rijbewijzenregister is inmiddels gerealiseerd.",
+            "geldig": true
+          },
+          {
+            "fragment": "Daarnaast heeft de minister van Justitie en Veiligheid de Kamer in het Eerste Halfjaarbericht politie 2026 geïnformeerd dat, in lijn met het voornemen uit de herziening van het boa-stelsel, wordt toegewerkt naar een eigenstandige toegang voor boa’s tot de strafrechtketendatabank (SKDB) en de Basisvoorziening Vreemdelingen (BVV) in 2028",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-138|2026D68347": {
+      "sleutel": "ienw|TZ202610-138|2026D68347",
+      "eerste_signalering": "2026-12-21T22:16:28.942442+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02811",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Openbaar vervoer en taxi",
+      "activiteitdatum": "2026-10-15T10:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-138",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68347",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Landelijk Convenant Sociale Veiligheid in het OV",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over registertoegang voor OV-BOA's",
+        "Informatie over geweld tegen OV-BOA's en reizigers/personeel",
+        "Informatie over zwartrijden"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over de mogelijkheden tot invoering van een fotoherkenningssysteem"
+      ],
+      "bewijsfragmenten": [
+        "De toegang van OV-boa’s tot het Rijbewijzenregister is inmiddels gerealiseerd.",
+        "NS is voornemens deze capaciteit in 2027 in te zetten in de vorm van mobiele controleteams op trajecten waar het nodig is, denk aan trajecten naar evenementen, extra drukte of waar vaker zonder geldig kaartje wordt gereisd."
+      ],
+      "motivering": "De brief behandelt de registertoegang en maatregelen rond zwartrijden en veiligheid, maar vermeldt geen informatie over de invoering van een fotoherkenningssysteem.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De toegang van OV-boa’s tot het Rijbewijzenregister is inmiddels gerealiseerd.",
+            "geldig": true
+          },
+          {
+            "fragment": "NS is voornemens deze capaciteit in 2027 in te zetten in de vorm van mobiele controleteams op trajecten waar het nodig is, denk aan trajecten naar evenementen, extra drukte of waar vaker zonder geldig kaartje wordt gereisd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202509-037|2026D68059": {
+      "sleutel": "jenv|TZ202509-037|2026D68059",
+      "eerste_signalering": "2026-12-21T22:19:31.872816+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2025A05131",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Notaoverleg Initiatiefnota van het lid Michon-Derkzen over de aanpak van voetbalgeweld (36650)",
+      "activiteitdatum": "2025-09-08T14:30:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202509-037",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68059",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgang gastvrij en veilig betaald voetbal 2026",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Het laten opstellen van een plan van aanpak voor vuurwerk"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een plan van aanpak voor vuurwerk opgesteld door de regiegroep zelf"
+      ],
+      "bewijsfragmenten": [
+        "De afspraken en de bevindingen en aanbevelingen uit het rapport van het Auditteam worden op dit moment vertaald naar een nieuw landelijk plan van aanpak voor vuurwerk in het betaald voetbal. Deze aanvullende maatregelen worden uitgewerkt door clubs en KNVB, in afstemming met gemeenten en politie."
+      ],
+      "motivering": "De minister meldt dat de afspraken worden vertaald naar een nieuw landelijk plan van aanpak voor vuurwerk en dat dit wordt uitgewerkt door clubs en KNVB in afstemming met gemeenten en politie. Het definitieve plan van aanpak van de regiegroep zelf is in het document echter nog niet volledig opgeleverd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De afspraken en de bevindingen en aanbevelingen uit het rapport van het Auditteam worden op dit moment vertaald naar een nieuw landelijk plan van aanpak voor vuurwerk in het betaald voetbal. Deze aanvullende maatregelen worden uitgewerkt door clubs en KNVB, in afstemming met gemeenten en politie.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202501-015|2026D68290": {
+      "sleutel": "diza|TZ202501-015|2026D68290",
+      "eerste_signalering": "2026-12-21T22:20:29.196731+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2024A06961",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Online kinderrechten ",
+      "activiteitdatum": "2024-12-19T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202501-015",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68290",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Fiche: Verordening inzake Digital Fairness Act",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de kabinetsinzet ten aanzien van de Digital Fairness Act."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Het kabinet heeft zich in aanloop naar de DFA ingezet om in de EU aandacht te vragen voor het belang om ook in de digitale omgeving een hoog niveau van consumentenbescherming te waarborgen."
+      ],
+      "motivering": "Het document bevat een uitgebreide beschrijving van de Nederlandse positie en inzet ten aanzien van de Digital Fairness Act, waarmee de toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet heeft zich in aanloop naar de DFA ingezet om in de EU aandacht te vragen voor het belang om ook in de digitale omgeving een hoog niveau van consumentenbescherming te waarborgen.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "diza|TZ202603-010|2026D68290": {
+      "sleutel": "diza|TZ202603-010|2026D68290",
+      "eerste_signalering": "2026-12-21T22:20:29.196754+00:00",
+      "commissie_id": "807e03a0-df3f-49a1-9618-996f6fb7e24f",
+      "commissie_afkorting": "DiZa",
+      "commissie_naam": "Vaste commissie voor Digitale Zaken",
+      "commissie_slug": "diza",
+      "selectiereden": "DiZa is voortouwcommissie",
+      "activiteitnummer": "2025A06618",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetgevingsoverleg commissie Digitale Zaken ter behandeling van de ontwerpbegrotingen BZK, EZ en J&V, voor zover het onderwerpen betreft die zien op digitale zaken",
+      "activiteitdatum": "2026-03-02T10:00:00+01:00",
+      "activiteitvoortouw": "DiZa",
+      "toezeggingnummer": "TZ202603-010",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68290",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Fiche: Verordening inzake Digital Fairness Act",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de aanpak van in-gameaankopen in aanloop naar de Digital Fairness Act."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Het kabinet is eveneens positief over de inzet van de Commissie om variabele beloningssystemen, zoals loot boxes, aan te pakken in de DFA."
+      ],
+      "motivering": "Het document gaat in op de aanpak van in-gameaankopen (zoals loot boxes en virtuele valuta) in het kader van de Digital Fairness Act, maar er is geen bewijs dat dit specifiek via een geannoteerde agenda is verlopen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet is eveneens positief over de inzet van de Commissie om variabele beloningssystemen, zoals loot boxes, aan te pakken in de DFA.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-237|2026D66363": {
+      "sleutel": "vws|TZ202606-237|2026D66363",
+      "eerste_signalering": "2026-12-21T22:20:50.074210+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A05471",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Zorgverzekeringsstelsel (incl. Pakketbeheer)",
+      "activiteitdatum": "2026-06-10T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-237",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D66363",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "documentonderwerp": "Meerjarenbeleidsplan Inspectie Gezondheidszorg en Jeugd (IGJ) 2027-2030 & Jaarplan IGJ 2027",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over de transitie naar en de focus op passende zorg"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een brede brief over de kwaliteit en toegankelijkheid van passende zorg zoals toegezegd"
+      ],
+      "bewijsfragmenten": [
+        "Het kabinet zet volop in op de transitie naar passende zorg."
+      ],
+      "motivering": "Het document behandelt weliswaar aspecten van passende zorg in het kader van het IGJ-beleid, maar het betreft specifiek een meerjarenbeleidsplan en jaarplan van de inspectie en niet de brede brief over kwaliteit en toegankelijkheid van passende zorg.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Het kabinet zet volop in op de transitie naar passende zorg.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-139|2026D68512": {
+      "sleutel": "ienw|TZ202610-139|2026D68512",
+      "eerste_signalering": "2026-12-21T22:21:13.084609+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02811",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Openbaar vervoer en taxi",
+      "activiteitdatum": "2026-10-15T10:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-139",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68512",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Vervoerplan NS 2027 en Addendum beheerplan ProRail 2026-2027",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In gesprek gaan met NS over de (zichtbare) invulling van taakstraffen bij de vervoerder"
+      ],
+      "ontbrekende_onderdelen": [
+        "In gesprek gaan met andere diverse vervoerders dan NS over de mogelijkheden met betrekking tot de (zichtbare) invulling van taakstraffen en het daarover terugkoppelen aan de Kamer"
+      ],
+      "bewijsfragmenten": [
+        "Tijdens het commissiedebat Openbaar Vervoer en taxi van 15 oktober jl. is aan het lid Goudzwaard (JA21) toegezegd om met NS in gesprek te gaan over de (zichtbare) invulling van taakstraffen bij NS. Naar aanleiding van deze toezegging heeft IenW de aandachtspunten van het lid Goudzwaard doorgeleid aan NS en daar vervolgens met NS over gesproken."
+      ],
+      "motivering": "De staatssecretaris heeft gerapporteerd over het gesprek met NS over de invulling van taakstraffen. Echter ging de oorspronkelijke toezegging over het in gesprek gaan met de diverse vervoerders in meervoud, en het document beperkt zich uitsluitend tot NS.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het commissiedebat Openbaar Vervoer en taxi van 15 oktober jl. is aan het lid Goudzwaard (JA21) toegezegd om met NS in gesprek te gaan over de (zichtbare) invulling van taakstraffen bij NS. Naar aanleiding van deze toezegging heeft IenW de aandachtspunten van het lid Goudzwaard doorgeleid aan NS en daar vervolgens met NS over gesproken.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202604-121|2026D68512": {
+      "sleutel": "ienw|TZ202604-121|2026D68512",
+      "eerste_signalering": "2026-12-21T22:21:13.084636+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02821",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Openbaar vervoer en taxi (voortzetting commissiedebat 1 april 2026; 1e termijn kabinet + 2e termijn)",
+      "activiteitdatum": "2026-04-15T11:15:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202604-121",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68512",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Vervoerplan NS 2027 en Addendum beheerplan ProRail 2026-2027",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Toegang tot het rijbewijzenregister is gerealiseerd"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een tijdpad uitwerken met betrekking tot de toegang tot de strafrechtketendatabank en het vreemdelingenregister",
+        "Omschrijven hoe wordt geborgd dat geen afbreuk wordt gedaan aan de sociale veiligheid in het OV",
+        "Inziet of er een mogelijkheid bestaat inzake de herinvoering van de spoorwegpolitie"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast heeft IenW samen met het ministerie van Justitie en Veiligheid gewerkt aan het openstellen van het rijbewijzenregister voor OV-boa’s. Dit is per 1 oktober 2026 gerealiseerd."
+      ],
+      "motivering": "Het document rapporteert over de openstelling van het rijbewijzenregister en noemt dat wordt gewerkt aan toegang tot de SKDB en BVV, maar de overige elementen uit de brede toezegging (zoals het volledige tijdpad, de borging van de sociale veiligheid en de spoorwegpolitie) ontbreken.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast heeft IenW samen met het ministerie van Justitie en Veiligheid gewerkt aan het openstellen van het rijbewijzenregister voor OV-boa’s. Dit is per 1 oktober 2026 gerealiseerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202610-138|2026D68512": {
+      "sleutel": "ienw|TZ202610-138|2026D68512",
+      "eerste_signalering": "2026-12-21T22:21:13.084657+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2026A02811",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Openbaar vervoer en taxi",
+      "activiteitdatum": "2026-10-15T10:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202610-138",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68512",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Vervoerplan NS 2027 en Addendum beheerplan ProRail 2026-2027",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Het uitbreiden van de registertoegang voor ov-BOA’s"
+      ],
+      "ontbrekende_onderdelen": [
+        "De mogelijkheden tot invoering van een fotoherkenningssysteem",
+        "Informatie over zwartrijders",
+        "Informatie over geweld tegen ov-BOA's"
+      ],
+      "bewijsfragmenten": [
+        "Daarnaast heeft IenW samen met het ministerie van Justitie en Veiligheid gewerkt aan het openstellen van het rijbewijzenregister voor OV-boa’s. Dit is per 1 oktober 2026 gerealiseerd."
+      ],
+      "motivering": "Het document behandelt wel de registertoegang voor OV-boa's, maar gaat in geheel niet in op de mogelijkheden van een fotoherkenningssysteem, zwartrijders of geweld tegen ov-boa's.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarnaast heeft IenW samen met het ministerie van Justitie en Veiligheid gewerkt aan het openstellen van het rijbewijzenregister voor OV-boa’s. Dit is per 1 oktober 2026 gerealiseerd.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202507-064|2026D68512": {
+      "sleutel": "ienw|TZ202507-064|2026D68512",
+      "eerste_signalering": "2026-12-21T22:21:13.084674+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A03681",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wijziging van de begrotingsstaten van het Ministerie van Infrastructuur en Waterstaat (XII) en Mobiliteitsfonds (A) voor het jaar 2025 (wijziging samenhangende met de Voorjaarsnota)",
+      "activiteitdatum": "2025-06-26T13:00:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202507-064",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68512",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Vervoerplan NS 2027 en Addendum beheerplan ProRail 2026-2027",
+      "oordeel": "waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Maatregelen op het gebied van de infrastructurele weerbaarheid voortkomend uit de nieuwe NAVO-norm nader toelichten"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Met de prioritering stelt het ministerie € 197 miljoen beschikbaar voor weerbaarheidsmaatregelen op het spoor en het TEN-T spoorgoederenvervoer."
+      ],
+      "motivering": "Het document besteedt uitgebreid aandacht aan de fysieke en digitale weerbaarheid van het spoor en meldt dat er via prioritering € 197 miljoen beschikbaar is gesteld voor weerbaarheidsmaatregelen op het spoor en TEN-T goederenvervoer, waarmee de gevraagde informatie over infrastructurele weerbaarheid in brede zin is verstrekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Met de prioritering stelt het ministerie € 197 miljoen beschikbaar voor weerbaarheidsmaatregelen op het spoor en het TEN-T spoorgoederenvervoer.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "ienw|TZ202607-071|2026D68336": {
+      "sleutel": "ienw|TZ202607-071|2026D68336",
+      "eerste_signalering": "2026-12-21T22:22:42.358979+00:00",
+      "commissie_id": "44c341a0-ae41-4f51-9c81-1f94d2fd1107",
+      "commissie_afkorting": "I&W",
+      "commissie_naam": "Vaste commissie voor Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "selectiereden": "I&W is voortouwcommissie",
+      "activiteitnummer": "2025A07712",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Water",
+      "activiteitdatum": "2026-06-25T09:30:00+02:00",
+      "activiteitvoortouw": "I&W",
+      "toezeggingnummer": "TZ202607-071",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68336",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "documentonderwerp": "Ontwerpprogramma's onder de omgevingswet NWP, SGBP, ORBP en BOG",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In het Nationaal Waterprogramma ingaan op de mogelijkheid tot het inzetten van effluent water."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In het NWP wordt ingegaan op zowel kennisontwikkeling voor waterbeschikbaarheid als hergebruik van effluent vanuit rioolwaterzuiveringsinstallaties. Met het publiceren van het Ontwerp-NWP beschouwen wij deze toezeggingen aan uw Kamer dan ook als afgedaan."
+      ],
+      "motivering": "In de brief wordt aangegeven dat het Ontwerp-Nationaal Waterprogramma is toegezonden en dat daarin wordt ingegaan op het hergebruik van effluent, waarmee de inhoudelijke toezegging volledig is nagekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In het NWP wordt ingegaan op zowel kennisontwikkeling voor waterbeschikbaarheid als hergebruik van effluent vanuit rioolwaterzuiveringsinstallaties. Met het publiceren van het Ontwerp-NWP beschouwen wij deze toezeggingen aan uw Kamer dan ook als afgedaan.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

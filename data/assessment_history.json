@@ -7923,6 +7923,146 @@
       "onderwerp": "Reactie op verzoek commissie over de notitie ‘Paramedische zorg: meer hulpvragen, weinig waardering’",
       "commissie_slug": "vws",
       "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D68347": {
+      "datum_verwerkt": "2026-12-21T22:16:28.942390+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Landelijk Convenant Sociale Veiligheid in het OV",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "szw|2026D68351": {
+      "datum_verwerkt": "2026-12-21T22:16:48.798473+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Verslag van de formele Raad Werkgelegenheid en Sociaal Beleid van 7 december 2026",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "bho|2026D68509": {
+      "datum_verwerkt": "2026-12-21T22:17:06.731151+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Verslag van de Europese Raad van 16 december 2026",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "buza|2026D68509": {
+      "datum_verwerkt": "2026-12-21T22:17:25.238501+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Verslag van de Europese Raad van 16 december 2026",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "eu|2026D68509": {
+      "datum_verwerkt": "2026-12-21T22:17:42.503872+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Verslag van de Europese Raad van 16 december 2026",
+      "commissie_slug": "eu",
+      "commissie_afkorting": "EU"
+    },
+    "kgg|2026D68475": {
+      "datum_verwerkt": "2026-12-21T22:18:18.116977+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "RIVM-rapport monitoring IJmond",
+      "commissie_slug": "kgg",
+      "commissie_afkorting": "KGG"
+    },
+    "kr|2026D68014": {
+      "datum_verwerkt": "2026-12-21T22:18:56.042595+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Reactie op jaarverslag 2025 Nationale ombudsman",
+      "commissie_slug": "kr",
+      "commissie_afkorting": "KR"
+    },
+    "jenv|2026D68059": {
+      "datum_verwerkt": "2026-12-21T22:19:31.872798+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Voortgang gastvrij en veilig betaald voetbal 2026",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "ocw|2026D68383": {
+      "datum_verwerkt": "2026-12-21T22:19:50.379296+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Voortgangsbrief Einstein Telescope",
+      "commissie_slug": "ocw",
+      "commissie_afkorting": "OCW"
+    },
+    "biza|2026D67355": {
+      "datum_verwerkt": "2026-12-21T22:20:08.042324+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Voorzitter Herdenkingscomité Slavernijverleden",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "diza|2026D68290": {
+      "datum_verwerkt": "2026-12-21T22:20:29.196714+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Fiche: Verordening inzake Digital Fairness Act",
+      "commissie_slug": "diza",
+      "commissie_afkorting": "DiZa"
+    },
+    "vws|2026D66363": {
+      "datum_verwerkt": "2026-12-21T22:20:50.074189+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Meerjarenbeleidsplan Inspectie Gezondheidszorg en Jeugd (IGJ) 2027-2030 & Jaarplan IGJ 2027",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D68512": {
+      "datum_verwerkt": "2026-12-21T22:21:13.084590+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Vervoerplan NS 2027 en Addendum beheerplan ProRail 2026-2027",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D67408": {
+      "datum_verwerkt": "2026-12-21T22:21:48.345337+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Tweede halfjaarbericht politie 2026",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "biza|2026D67993": {
+      "datum_verwerkt": "2026-12-21T22:22:05.630291+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Europese Digitale Identiteit (EDI) stelsel",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "vws|2026D66923": {
+      "datum_verwerkt": "2026-12-21T22:22:24.438930+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Vervolg maatregelen gunstbetoon",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D68336": {
+      "datum_verwerkt": "2026-12-21T22:22:42.358961+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Ontwerpprogramma's onder de omgevingswet NWP, SGBP, ORBP en BOG",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D67765": {
+      "datum_verwerkt": "2026-12-21T22:23:20.749265+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Verslag van de 25e zitting van de Vergadering van verdragspartijen bij het Statuut van Rome inzake het Internationaal Strafhof",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "biza|2026D67968": {
+      "datum_verwerkt": "2026-12-21T22:23:38.949659+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Nationale Klimaatadaptatiestrategie",
+      "commissie_slug": "biza",
+      "commissie_afkorting": "BIZA"
+    },
+    "vws|2026D66405": {
+      "datum_verwerkt": "2026-12-21T22:24:00.263691+00:00",
+      "documentdatum": "2026-12-15T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op pakketadvies kinderbrillen",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
     }
   },
   "wacht_op_herhaling": {
