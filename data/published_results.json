@@ -18742,6 +18742,530 @@
           }
         ]
       }
+    },
+    "jenv|TZ202406-010|2026D68095": {
+      "sleutel": "jenv|TZ202406-010|2026D68095",
+      "eerste_signalering": "2026-12-21T00:06:10.777438+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2024A04356",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Nationale veiligheid, brandweer en crisisbeheersing",
+      "activiteitdatum": "2024-06-04T18:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202406-010",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68095",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief brandweer crisisbeheersing en meldkamers",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De toekomstvisie met transitiepad van de vernieuwing missiekritische communicatie"
+      ],
+      "ontbrekende_onderdelen": [
+        "Maatregelen die genomen worden om meer vrouwelijke vrijwilligers bij de brandweer aan te trekken",
+        "Het 20-jaar-beleid en de mogelijke uitzonderingen daarop",
+        "De motie van Nispen inzake het Periodiek Preventief Medisch Onderzoek",
+        "Kwantumveiligheid van vitale systemen"
+      ],
+      "bewijsfragmenten": [
+        "Daarom is er de afgelopen jaren samen met de betrokken hulpdiensten door mijn ministerie een breed gedragen visie opgesteld over de vernieuwing van missiekritische communicatie (VMX)."
+      ],
+      "motivering": "Het document bevat wel informatie over de vernieuwing van missiekritische communicatie (VMX), maar de overige onderdelen over vrouwelijke vrijwilligers, het 20-jaar-beleid, het PPMO en kwantumveiligheid komen in deze brief niet aan bod.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daarom is er de afgelopen jaren samen met de betrokken hulpdiensten door mijn ministerie een breed gedragen visie opgesteld over de vernieuwing van missiekritische communicatie (VMX).",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202501-127|2026D68095": {
+      "sleutel": "jenv|TZ202501-127|2026D68095",
+      "eerste_signalering": "2026-12-21T00:06:10.777462+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is volgcommissie",
+      "activiteitnummer": "2025A00170",
+      "activiteitsoort": "Plenair debat (debat)",
+      "activiteitonderwerp": "Debat over de ongeregeldheden tijdens de jaarwisseling ",
+      "activiteitdatum": "2025-01-28T16:30:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202501-127",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68095",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief brandweer crisisbeheersing en meldkamers",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Maatregelen rondom de communicatie en oproepen om 112 alleen bij levensgevaar te bellen tijdens de jaarwisseling"
+      ],
+      "ontbrekende_onderdelen": [
+        "Een volledig overzicht van alle overige maatregelen die genomen worden naar aanleiding van de ongeregeldheden tijdens de jaarwisseling"
+      ],
+      "bewijsfragmenten": [
+        "Mijn ministerie coördineert met alle betrokken hulpdiensten een krachtige boodschap om via eigen sociale media kanalen uit te dragen aan alle burgers: bel 112 uitsluitend bij spoedeisende hulp."
+      ],
+      "motivering": "Het document noemt specifieke maatregelen rondom de communicatie en de inzet van NL-Alert rond de jaarwisseling, maar biedt niet een algeheel overzicht van alle maatregelen naar aanleiding van de ongeregeldheden.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Mijn ministerie coördineert met alle betrokken hulpdiensten een krachtige boodschap om via eigen sociale media kanalen uit te dragen aan alle burgers: bel 112 uitsluitend bij spoedeisende hulp.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202607-052|2026D68095": {
+      "sleutel": "jenv|TZ202607-052|2026D68095",
+      "eerste_signalering": "2026-12-21T00:06:10.777481+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A04048",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Nationale veiligheid, weerbaarheid, brandweer en crisisbeheersing",
+      "activiteitdatum": "2026-06-10T18:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202607-052",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68095",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief brandweer crisisbeheersing en meldkamers",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De Kamer nader informeren over de regie inzake noodstroomvoorziening bij de brandweer"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ik heb uw verzoek dan ook onder de aandacht van de veiligheidsregio’s gebracht tijdens het Veiligheidsberaad van 7 december j.l. Via het Veiligheidsberaad voeren de veiligheidsregio’s gezamenlijk regie op collectieve vraagstukken die de taken van de veiligheidsregio’s raken. In dit kader worden door de veiligheidsregio’s gezamenlijk stappen gezet om zaken als noodstroom- en brandstofvoorziening aan te pakken. Ik heb naar aanleiding van een verzoek vanuit het Veiligheidsberaad recent een passende incidentele bijdrage toegezegd om juist de coördinatie op vraagstukken als gezamenlijke aandacht voor noodstroom- en brandstofvoorziening meerjarig te versterken."
+      ],
+      "motivering": "De minister informeert de Kamer in deze brief uitgebreid over de regie en acties rondom de noodstroom- en brandstofvoorziening bij brandweerkazernes via het Veiligheidsberaad.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ik heb uw verzoek dan ook onder de aandacht van de veiligheidsregio’s gebracht tijdens het Veiligheidsberaad van 7 december j.l. Via het Veiligheidsberaad voeren de veiligheidsregio’s gezamenlijk regie op collectieve vraagstukken die de taken van de veiligheidsregio’s raken. In dit kader worden door de veiligheidsregio’s gezamenlijk stappen gezet om zaken als noodstroom- en brandstofvoorziening aan te pakken. Ik heb naar aanleiding van een verzoek vanuit het Veiligheidsberaad recent een passende incidentele bijdrage toegezegd om juist de coördinatie op vraagstukken als gezamenlijke aandacht voor noodstroom- en brandstofvoorziening meerjarig te versterken.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202302-042|2026D68095": {
+      "sleutel": "jenv|TZ202302-042|2026D68095",
+      "eerste_signalering": "2026-12-21T00:06:10.777499+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2022A06075",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Brandweer en crisisbeheersing",
+      "activiteitdatum": "2023-02-01T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202302-042",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68095",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Verzamelbrief brandweer crisisbeheersing en meldkamers",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informatie over de herziening en het wetgevingstraject van de Wet veiligheidsregio’s"
+      ],
+      "ontbrekende_onderdelen": [
+        "Extra informatie die specifiek voor het in consultatie gaan van het wetsvoorstel naar de Kamer zou worden gestuurd"
+      ],
+      "bewijsfragmenten": [
+        "De herziening van de Wet veiligheidsregio’s gebeurt in tranches, zoals mijn ambtsvoorganger uw Kamer eerder heeft geïnformeerd. Op dit moment wordt gewerkt aan de afronding van de eerste tranche."
+      ],
+      "motivering": "De brief geeft wel een stand van zaken over het wetgevingstraject van de Wet veiligheidsregio’s, maar dit betreft de huidige stand en niet specifiek de extra informatie voorafgaand aan de consultatie zoals destijds toegezegd.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De herziening van de Wet veiligheidsregio’s gebeurt in tranches, zoals mijn ambtsvoorganger uw Kamer eerder heeft geïnformeerd. Op dit moment wordt gewerkt aan de afronding van de eerste tranche.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-010|2026D68149": {
+      "sleutel": "vws|TZ202606-010|2026D68149",
+      "eerste_signalering": "2026-12-21T00:07:08.838757+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03193",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Leefstijlpreventie",
+      "activiteitdatum": "2026-04-23T10:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-010",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68149",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse moties en toezeggingen: kerst 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De brief Nationale klimaatadaptatiestrategie met de verdere uitwerking van het hitteplan in relatie tot diverse acties ter attentie van groen in de buurt en/of op scholen."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Toezegging over samenhang klimaatadaptatiestrategie, hitteplan en groen in de buurt en/ of op scholen"
+      ],
+      "motivering": "In de bijlage wordt expliciet vermeld dat er een passage is opgenomen over de samenhang tussen de klimaatadaptatiestrategie, het hitteplan en groen in de buurt en/of op scholen, waarmee aan de inhoudelijke verplichting is voldaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Toezegging over samenhang klimaatadaptatiestrategie, hitteplan en groen in de buurt en/ of op scholen",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-143|2026D68149": {
+      "sleutel": "vws|TZ202606-143|2026D68149",
+      "eerste_signalering": "2026-12-21T00:07:08.838779+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03112",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Arbeidsmarktbeleid in de zorg",
+      "activiteitdatum": "2026-06-08T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-143",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68149",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse moties en toezeggingen: kerst 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer berichten over de verdeling van opleidingsplekken voor medisch specialisten."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Toezegging over verdeling opleidingsplaatsen medisch specialisten"
+      ],
+      "motivering": "Het document bevat een expliciete vermelding van de passage over de verdeling van opleidingsplaatsen voor medisch specialisten in de bijlage.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Toezegging over verdeling opleidingsplaatsen medisch specialisten",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202603-080|2026D68149": {
+      "sleutel": "vws|TZ202603-080|2026D68149",
+      "eerste_signalering": "2026-12-21T00:07:08.838794+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2026A01709",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volksgezondheid, Welzijn en Sport (36800-XVI) voortzetting",
+      "activiteitdatum": "2026-03-05T10:15:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202603-080",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68149",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse moties en toezeggingen: kerst 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer nader berichten over het vraagstuk omtrent de inrichting/uitwerking van ketenverantwoordelijkheid in het geval van misstanden in de zorg."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Toezegging over de ketenverantwoordelijkheid in het geval van misstanden in de zorg"
+      ],
+      "motivering": "De bijlage van het document bevat een specifieke passage over de ketenverantwoordelijkheid bij misstanden in de zorg, waarmee de informatie is verstrekt.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Toezegging over de ketenverantwoordelijkheid in het geval van misstanden in de zorg",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202610-231|2026D68149": {
+      "sleutel": "vws|TZ202610-231|2026D68149",
+      "eerste_signalering": "2026-12-21T00:07:08.838813+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A04937",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Goed bestuur en toezicht in de zorg (+IGJ en Zorgfraude)",
+      "activiteitdatum": "2026-09-24T17:30:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202610-231",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68149",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse moties en toezeggingen: kerst 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de uitkomst van het gesprek met de collega-bewindspersoon van JenV over het snelrecht en de vraag of zorgfraude-inspecteurs van de zorgverzekering een boa-status zouden kunnen krijgen."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Toezegging over het snelrecht en mogelijkheid boa-status voor zorgfraude-inspecteurs van de zorgverzekeraars"
+      ],
+      "motivering": "De bijlage bevat een passage over het snelrecht en de mogelijke boa-status voor zorgfraude-inspecteurs, waarmee de toezegging is afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Toezegging over het snelrecht en mogelijkheid boa-status voor zorgfraude-inspecteurs van de zorgverzekeraars",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202612-137|2026D68149": {
+      "sleutel": "vws|TZ202612-137|2026D68149",
+      "eerste_signalering": "2026-12-21T00:07:08.838832+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A01175",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Langdurige zorg ",
+      "activiteitdatum": "2026-12-02T13:30:00+01:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202612-137",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68149",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse moties en toezeggingen: kerst 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De definitieve regeling meerzorg in december 2026 naar de Kamer sturen en voorleggen aan cliëntenorganisaties."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Aanbieding van wijziging van de Regeling langdurige zorg in verband met verduidelijken van het referentiepunt voor meer zorg"
+      ],
+      "motivering": "Het document biedt expliciet de wijziging van de Regeling langdurige zorg aan (betreffende meer zorg), waarmee aan deze verplichting is voldaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Aanbieding van wijziging van de Regeling langdurige zorg in verband met verduidelijken van het referentiepunt voor meer zorg",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202612-132|2026D68149": {
+      "sleutel": "vws|TZ202612-132|2026D68149",
+      "eerste_signalering": "2026-12-21T00:07:08.838882+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2025A01175",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Langdurige zorg ",
+      "activiteitdatum": "2026-12-02T13:30:00+01:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202612-132",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68149",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Stand van zaken diverse moties en toezeggingen: kerst 2026",
+      "oordeel": "zeer_waarschijnlijk_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In de verzamelbrief in december terugkomen op de rol van buurtverbinders."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Toezegging Buurtverbinders en Gemeenschapsfonds"
+      ],
+      "motivering": "In de bijlage van deze decemberbrief is een specifieke passage over de Buurtverbinders opgenomen, waarmee op de rol hiervan wordt teruggekomen.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Toezegging Buurtverbinders en Gemeenschapsfonds",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202611-108|2026D68065": {
+      "sleutel": "jenv|TZ202611-108|2026D68065",
+      "eerste_signalering": "2026-12-21T00:08:04.408001+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A07332",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Juridische beroepen",
+      "activiteitdatum": "2026-11-04T11:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202611-108",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68065",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgang stuurgroep verschoningsrecht",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "De Kamer informeren over de werkzaamheden van de Stuurgroep verschoningsrecht.",
+        "De Kamer informeren over de gesprekken met partijen in het kader van oplossingen voor het verschoningsrecht.",
+        "De rol van de rechter-commissaris meenemen."
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over mogelijke tussenoplossingen in afwachting van de inwerkingtreding van het nieuwe Wetboek van Strafvordering."
+      ],
+      "bewijsfragmenten": [
+        "Tijdens het Commissiedebat juridische beroepen op 4 november jl. heb ik toegezegd uw Kamer voor het kerstreces te informeren over de voortgang van de werkzaamheden die binnen de stuurgroep Verschoningsrecht worden verricht.",
+        "Daarin is besloten om begin januari 2027 weer bijeen te komen. Dan zal worden gesproken over de wijze waarop een werkbare oplossing kan worden verkend waarmee tegemoet kan worden gekomen aan de zorgen van de NOvA en KNB en welke partijen daarbij nodig zijn."
+      ],
+      "motivering": "De staatssecretaris heeft de Kamer geïnformeerd over de voortgang en de herstart van de stuurgroep Verschoningsrecht en de gesprekken met partijen zoals de NOvA, KNB, Rvdr, OM en politie, waarbij tevens expliciet is ingegaan op de rol van de rechter-commissaris in de filteringsprocedure. Echter, over mogelijke tussenoplossingen in afwachting van de inwerkingtreding van het nieuwe Wetboek van Strafvordering wordt in de brief aangegeven dat dit pas besproken zal worden tijdens de bijeenkomst van begin januari 2027. Daarmee is dit specifieke onderdeel nog niet geleverd en is de toezegging mogelijk deels afgedaan.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Tijdens het Commissiedebat juridische beroepen op 4 november jl. heb ik toegezegd uw Kamer voor het kerstreces te informeren over de voortgang van de werkzaamheden die binnen de stuurgroep Verschoningsrecht worden verricht.",
+            "geldig": true
+          },
+          {
+            "fragment": "Daarin is besloten om begin januari 2027 weer bijeen te komen. Dan zal worden gesproken over de wijze waarop een werkbare oplossing kan worden verkend waarmee tegemoet kan worden gekomen aan de zorgen van de NOvA en KNB en welke partijen daarbij nodig zijn.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202606-146|2026D67991": {
+      "sleutel": "vws|TZ202606-146|2026D67991",
+      "eerste_signalering": "2026-12-21T00:12:18.908367+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2026A03112",
+      "activiteitsoort": "Notaoverleg",
+      "activiteitonderwerp": "Arbeidsmarktbeleid in de zorg",
+      "activiteitdatum": "2026-06-08T13:00:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202606-146",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67991",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Reactie op verzoek commissie over de notitie ‘Paramedische zorg: meer hulpvragen, weinig waardering’",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Informatie over marktonderzoeken in de paramedie en de toegankelijkheid en toekomstbestendigheid van de sector"
+      ],
+      "ontbrekende_onderdelen": [
+        "Specifieke informatie over het arbeidsmarktbeleid voor fysiotherapie, in het bijzonder de lage instroom, de hoge uitstroom en de toenemende vergrijzing"
+      ],
+      "bewijsfragmenten": [
+        "De notitie vraagt aandacht voor de toenemende hulpvragen en de druk op de toegankelijkheid van de paramedische zorg. Daarbij worden onder meer knelpunten rondom de capaciteit, wachtlijsten, financiële positie en organisatie van de sector benoemd."
+      ],
+      "motivering": "Het document gaat wel in op de algemene knelpunten en marktonderzoeken in de paramedische zorg, maar behandelt niet specifiek de gevraagde punten rondom het arbeidsmarktbeleid voor fysiotherapie, zoals de lage instroom, hoge uitstroom en de vergrijzing.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De notitie vraagt aandacht voor de toenemende hulpvragen en de druk op de toegankelijkheid van de paramedische zorg. Daarbij worden onder meer knelpunten rondom de capaciteit, wachtlijsten, financiële positie en organisatie van de sector benoemd.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
