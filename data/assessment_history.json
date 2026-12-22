@@ -8063,6 +8063,146 @@
       "onderwerp": "Kabinetsreactie op pakketadvies kinderbrillen",
       "commissie_slug": "vws",
       "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D68475": {
+      "datum_verwerkt": "2026-12-22T02:34:27.354073+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "RIVM-rapport monitoring IJmond",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D68228": {
+      "datum_verwerkt": "2026-12-22T02:34:53.650931+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Beleidsreactie WODC-rapporten selectiviteit in de strafrechtketen",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D66765": {
+      "datum_verwerkt": "2026-12-22T02:35:15.040063+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Diverse onderwerpen met betrekking tot het vaccinatiebeleid",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D67968": {
+      "datum_verwerkt": "2026-12-22T02:36:00.090814+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Nationale Klimaatadaptatiestrategie",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D68198": {
+      "datum_verwerkt": "2026-12-22T02:36:23.226127+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Dreigingsbeeld Terrorisme Nederland",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D67698": {
+      "datum_verwerkt": "2026-12-22T02:36:40.837278+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "CW 3.1 kaders voor coalitieakkoordmiddelen en gordelroos",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "ienw|2026D68518": {
+      "datum_verwerkt": "2026-12-22T02:37:08.797402+00:00",
+      "documentdatum": "2026-12-21T00:00:00+01:00",
+      "onderwerp": "Interim-rapport Audit Dienst Rijk 2026 met betrekking tot het ministerie van Infrastructuur en Waterstaat",
+      "commissie_slug": "ienw",
+      "commissie_afkorting": "I&W"
+    },
+    "jenv|2026D68233": {
+      "datum_verwerkt": "2026-12-22T02:37:32.570291+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Noodmaatregelen justitiële jeugdinrichtingen en capaciteitsuitbreiding in Harreveld",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D66916": {
+      "datum_verwerkt": "2026-12-22T02:37:56.407568+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Stand van zaken beleid medische technologie in de gezondheidszorg 2026",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D68161": {
+      "datum_verwerkt": "2026-12-22T02:38:34.290769+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Laatste stand van zaken traject COA-bewoners en CTP Veldzicht",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D67738": {
+      "datum_verwerkt": "2026-12-22T02:39:00.861731+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Kabinetsreactie op het onderzoek ‘Concrete eisen voor geschilleninstanties in de zorg en Minimum caseload’",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D68050": {
+      "datum_verwerkt": "2026-12-22T02:39:22.444626+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Landelijk Crisisplan Elektriciteit",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D68146": {
+      "datum_verwerkt": "2026-12-22T02:39:59.233840+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verslag eerste internetconsultatie suikerbelastingen",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D68225": {
+      "datum_verwerkt": "2026-12-22T02:40:39.395972+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Voortgangsbrief strafrechtketen en aanbieding factsheet Strafrechtketenmonitor",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D66969": {
+      "datum_verwerkt": "2026-12-22T02:41:19.575288+00:00",
+      "documentdatum": "2026-12-16T00:00:00+01:00",
+      "onderwerp": "Tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D67968": {
+      "datum_verwerkt": "2026-12-22T02:41:46.689029+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Nationale Klimaatadaptatiestrategie",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D68029": {
+      "datum_verwerkt": "2026-12-22T02:42:19.218459+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Reactie op verzoek commissie over de petitie ‘Geef de Inreda AP een toekomst’ ",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D68202": {
+      "datum_verwerkt": "2026-12-22T02:42:51.983503+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Onderzoeksrapport Informatie als bescherming. Internationale ervaringen en Nederlandse perspectieven op Clare's Law",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "vws|2026D68101": {
+      "datum_verwerkt": "2026-12-22T02:43:14.600885+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Verslag COP31 2026",
+      "commissie_slug": "vws",
+      "commissie_afkorting": "VWS"
+    },
+    "jenv|2026D68067": {
+      "datum_verwerkt": "2026-12-22T02:43:38.272596+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Uitvoering van de motie van het lid Schalk c.s. over een sneltoets van amendementen op integrale wetgevingskwaliteit ",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
     }
   },
   "wacht_op_herhaling": {
@@ -8104,6 +8244,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "vws"
+    "laatste_commissie_slug": "jenv"
   }
 }

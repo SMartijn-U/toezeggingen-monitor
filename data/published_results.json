@@ -19850,6 +19850,183 @@
           }
         ]
       }
+    },
+    "jenv|TZ202611-102|2026D68228": {
+      "sleutel": "jenv|TZ202611-102|2026D68228",
+      "eerste_signalering": "2026-12-22T02:34:53.650954+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2024A03670",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Rechtspraak",
+      "activiteitdatum": "2026-11-11T10:00:00+01:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202611-102",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68228",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Beleidsreactie WODC-rapporten selectiviteit in de strafrechtketen",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Een reactie op de aanbevelingen van het WODC-rapport over selectiviteit in de strafrechtketen door de staatssecretaris samen met de minister van Justitie en Veiligheid"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De Minister van Justitie en Veiligheid,\nD.M. van Weel",
+        "De Staatssecretaris van Justitie en Veiligheid,\nClaudia van Bruggen"
+      ],
+      "motivering": "De brief is gezamenlijk opgesteld en ondertekend door de Minister en de Staatssecretaris van Justitie en Veiligheid en bevat de reactie op de WODC-rapporten.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 2,
+        "aantal_geldig": 2,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De Minister van Justitie en Veiligheid,\nD.M. van Weel",
+            "geldig": true
+          },
+          {
+            "fragment": "De Staatssecretaris van Justitie en Veiligheid,\nClaudia van Bruggen",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202304-141|2026D67698": {
+      "sleutel": "vws|TZ202304-141|2026D67698",
+      "eerste_signalering": "2026-12-22T02:36:40.837300+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is voortouwcommissie",
+      "activiteitnummer": "2023A02413",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Sportbeleid",
+      "activiteitdatum": "2023-04-05T15:30:00+02:00",
+      "activiteitvoortouw": "VWS",
+      "toezeggingnummer": "TZ202304-141",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67698",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "CW 3.1 kaders voor coalitieakkoordmiddelen en gordelroos",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "De toepassing van de BOSA-regeling"
+      ],
+      "ontbrekende_onderdelen": [
+        "De uitkomsten van de evaluatie van de BOSA-regeling"
+      ],
+      "bewijsfragmenten": [
+        "BOSA-regeling (onderdeel coalitieakkoordmaatregel Sport)"
+      ],
+      "motivering": "Het document bevat wel een CW3.1-kader over de BOSA-regeling, maar de uitkomsten van de evaluatie van de BOSA-regeling worden in de brief niet expliciet vermeld of toegelicht.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "BOSA-regeling (onderdeel coalitieakkoordmaatregel Sport)",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vws|TZ202603-069|2026D67698": {
+      "sleutel": "vws|TZ202603-069|2026D67698",
+      "eerste_signalering": "2026-12-22T02:36:40.837317+00:00",
+      "commissie_id": "befe416e-ca1b-4804-97d0-7aca1dcba888",
+      "commissie_afkorting": "VWS",
+      "commissie_naam": "Vaste commissie voor Volksgezondheid, Welzijn en Sport",
+      "commissie_slug": "vws",
+      "selectiereden": "VWS is volgcommissie",
+      "activiteitnummer": "2026A01709",
+      "activiteitsoort": "Plenair debat (wetgeving)",
+      "activiteitonderwerp": "Begroting Volksgezondheid, Welzijn en Sport (36800-XVI) voortzetting",
+      "activiteitdatum": "2026-03-05T10:15:00+01:00",
+      "activiteitvoortouw": "TK",
+      "toezeggingnummer": "TZ202603-069",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D67698",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "documentonderwerp": "CW 3.1 kaders voor coalitieakkoordmiddelen en gordelroos",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Een beleidsbrief VWS met invulling en uitwerking van de voorgenomen plannen uit het coalitieakkoord"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "In deze brief informeert het kabinet de Kamer over vijf beleidskeuzes uit het coalitieakkoord en de Voorjaarsnota met financiële gevolgen van € 20 miljoen of meer in enig jaar."
+      ],
+      "motivering": "De brief informeert de Kamer over beleidskeuzes en coalitieakkoordmiddelen en levert hiermee de toegezegde invulling en uitwerking van de voorgenomen plannen uit het coalitieakkoord.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "In deze brief informeert het kabinet de Kamer over vijf beleidskeuzes uit het coalitieakkoord en de Voorjaarsnota met financiële gevolgen van € 20 miljoen of meer in enig jaar.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "jenv|TZ202606-205|2026D68225": {
+      "sleutel": "jenv|TZ202606-205|2026D68225",
+      "eerste_signalering": "2026-12-22T02:40:39.395993+00:00",
+      "commissie_id": "14cac666-51cb-4154-80da-9b0e2eeb5014",
+      "commissie_afkorting": "J&V",
+      "commissie_naam": "Vaste commissie voor Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "selectiereden": "J&V is voortouwcommissie",
+      "activiteitnummer": "2026A02471",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Jaarverslag en Slotwet 2025 ministerie Justitie en Veiligheid",
+      "activiteitdatum": "2026-06-23T17:00:00+02:00",
+      "activiteitvoortouw": "J&V",
+      "toezeggingnummer": "TZ202606-205",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68225",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "documentonderwerp": "Voortgangsbrief strafrechtketen en aanbieding factsheet Strafrechtketenmonitor",
+      "oordeel": "mogelijk_deels_afgedaan",
+      "rapportagecategorie": "Mogelijk gedeeltelijk afgedaan",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "Informeren over de prestaties en ontwikkelingen van de strafrechtketen aan de hand van de Strafrechtketenmonitor en de factsheet"
+      ],
+      "ontbrekende_onderdelen": [
+        "Informatie over het dashboard voor jeugd-, zeden- en veelvoorkomende criminaliteitszaken binnen de strafrechtketen"
+      ],
+      "bewijsfragmenten": [
+        "Daartoe bieden wij u met deze brief de Strafrechtketenmonitor over de eerste helft van 2026 aan."
+      ],
+      "motivering": "De brief biedt de Strafrechtketenmonitor en bijbehorende informatie aan ter opvolging van het wetgevingsoverleg over het Jaarverslag en de Slotwet, maar er wordt in de tekst niet specifiek ingegaan op het dashboard voor jeugd-, zeden- en vvc-zaken.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Daartoe bieden wij u met deze brief de Strafrechtketenmonitor over de eerste helft van 2026 aan.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }
