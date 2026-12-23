@@ -20027,6 +20027,90 @@
           }
         ]
       }
+    },
+    "szw|TZ202405-012|2026D68745": {
+      "sleutel": "szw|TZ202405-012|2026D68745",
+      "eerste_signalering": "2026-12-23T20:09:08.124827+00:00",
+      "commissie_id": "b18e6abf-15b8-445f-a177-e1823ee63424",
+      "commissie_afkorting": "SZW",
+      "commissie_naam": "Vaste commissie voor Sociale Zaken en Werkgelegenheid",
+      "commissie_slug": "szw",
+      "selectiereden": "SZW is voortouwcommissie",
+      "activiteitnummer": "2024A02615",
+      "activiteitsoort": "Commissiedebat",
+      "activiteitonderwerp": "Participatiewet",
+      "activiteitdatum": "2024-05-14T16:30:00+02:00",
+      "activiteitvoortouw": "SZW",
+      "toezeggingnummer": "TZ202405-012",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68745",
+      "documentsoort": "Memorie van toelichting",
+      "documentdatum": "2026-12-22T00:00:00+01:00",
+      "documentonderwerp": "Memorie van toelichting",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": false,
+      "gedekte_onderdelen": [
+        "Inzicht geven in de opties die er zijn omtrent financiering van beschut werk, waaronder financiering op basis van realisatie"
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "De kosten van de loonkostensubsidies worden al op basis van het aandeel in de realisaties verdeeld over gemeenten. Per 1 januari 2027 wordt daarnaast het nieuwe verdeelmodel van de rijksbijdrage beschut werk, gefaseerd, ingevoerd. De nieuwe verdeelsleutel baseert zich op het aandeel in de daadwerkelijk gerealiseerde werkplekken en aantallen positieve adviezen voor een indicatie beschut werk."
+      ],
+      "motivering": "Het document geeft uitgebreid inzicht in de financiering van beschut werk, inclusief de verdeling op basis van realisatie en het nieuwe verdeelmodel gebaseerd op gerealiseerde werkplekken.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "De kosten van de loonkostensubsidies worden al op basis van het aandeel in de realisaties verdeeld over gemeenten. Per 1 januari 2027 wordt daarnaast het nieuwe verdeelmodel van de rijksbijdrage beschut werk, gefaseerd, ingevoerd. De nieuwe verdeelsleutel baseert zich op het aandeel in de daadwerkelijk gerealiseerde werkplekken en aantallen positieve adviezen voor een indicatie beschut werk.",
+            "geldig": true
+          }
+        ]
+      }
+    },
+    "vro|TZ202603-101|2026D68672": {
+      "sleutel": "vro|TZ202603-101|2026D68672",
+      "eerste_signalering": "2026-12-23T20:09:26.828608+00:00",
+      "commissie_id": "48c117dc-4dd3-410e-ac30-14437c2a2f08",
+      "commissie_afkorting": "VRO",
+      "commissie_naam": "Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+      "commissie_slug": "vro",
+      "selectiereden": "VRO is voortouwcommissie",
+      "activiteitnummer": "2026A00425",
+      "activiteitsoort": "Wetgevingsoverleg",
+      "activiteitonderwerp": "Wetsvoorstel novelle Wet versterking regie volkshuisvesting (TK 36881)",
+      "activiteitdatum": "2026-03-16T15:00:00+01:00",
+      "activiteitvoortouw": "VRO",
+      "toezeggingnummer": "TZ202603-101",
+      "status_registratie": "Openstaand",
+      "documentnummer": "2026D68672",
+      "documentsoort": "Brief regering",
+      "documentdatum": "2026-12-23T00:00:00+01:00",
+      "documentonderwerp": "Inwerkingtreding Besluit en Regeling versterking regie volkshuisvesting",
+      "oordeel": "zeker_afgedaan",
+      "rapportagecategorie": "Hoge zekerheid: mogelijke afdoening",
+      "expliciete_verwijzing": true,
+      "gedekte_onderdelen": [
+        "In overleg treden met belangenbehartigers voor daklozen, zoals Valente en Dakloosheid Voorbij, voor de uitwerking van de regeling met betrekking tot het aangenomen amendement over de urgentie voor dakloze gezinnen met kinderen."
+      ],
+      "ontbrekende_onderdelen": [],
+      "bewijsfragmenten": [
+        "Ook ben ik, zoals toegezegd, in overleg getreden met belangenbehartigers voor daklozen, zoals Valente en Dakloosheid Voorbij."
+      ],
+      "motivering": "De minister heeft in de brief expliciet gerapporteerd dat hij, zoals toegezegd, in overleg is getreden met belangenbehartigers voor daklozen, zoals Valente en Dakloosheid Voorbij, in het kader van de urgentieregeling en de kinderrechtentoets.",
+      "bewijsvalidatie": {
+        "aantal_fragmenten": 1,
+        "aantal_geldig": 1,
+        "alle_geldig": true,
+        "fragmenten": [
+          {
+            "fragment": "Ook ben ik, zoals toegezegd, in overleg getreden met belangenbehartigers voor daklozen, zoals Valente en Dakloosheid Voorbij.",
+            "geldig": true
+          }
+        ]
+      }
     }
   }
 }

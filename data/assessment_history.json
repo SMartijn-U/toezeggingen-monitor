@@ -8238,6 +8238,20 @@
       "onderwerp": "Vertrouwelijke informatie van de minister van Justitie en Veiligheid",
       "commissie_slug": "jenv",
       "commissie_afkorting": "J&V"
+    },
+    "szw|2026D68745": {
+      "datum_verwerkt": "2026-12-23T20:09:08.124805+00:00",
+      "documentdatum": "2026-12-22T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting",
+      "commissie_slug": "szw",
+      "commissie_afkorting": "SZW"
+    },
+    "vro|2026D68672": {
+      "datum_verwerkt": "2026-12-23T20:09:26.828591+00:00",
+      "documentdatum": "2026-12-23T00:00:00+01:00",
+      "onderwerp": "Inwerkingtreding Besluit en Regeling versterking regie volkshuisvesting",
+      "commissie_slug": "vro",
+      "commissie_afkorting": "VRO"
     }
   },
   "wacht_op_herhaling": {
@@ -8279,6 +8293,6 @@
     }
   },
   "round_robin": {
-    "laatste_commissie_slug": "jenv"
+    "laatste_commissie_slug": "vro"
   }
 }
