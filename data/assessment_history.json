@@ -8203,6 +8203,41 @@
       "onderwerp": "Uitvoering van de motie van het lid Schalk c.s. over een sneltoets van amendementen op integrale wetgevingskwaliteit ",
       "commissie_slug": "jenv",
       "commissie_afkorting": "J&V"
+    },
+    "bho|2026D68530": {
+      "datum_verwerkt": "2026-12-23T00:53:55.302030+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting ",
+      "commissie_slug": "bho",
+      "commissie_afkorting": "BHO"
+    },
+    "buza|2026D68547": {
+      "datum_verwerkt": "2026-12-23T00:54:16.011811+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting ",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "jenv|2026D68194": {
+      "datum_verwerkt": "2026-12-23T00:54:32.993223+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Interim-auditrapport JenV & AenM 2026 van de Auditdienst Rijk",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
+    },
+    "buza|2026D68530": {
+      "datum_verwerkt": "2026-12-23T00:54:52.047745+00:00",
+      "documentdatum": "2026-12-17T00:00:00+01:00",
+      "onderwerp": "Memorie van toelichting ",
+      "commissie_slug": "buza",
+      "commissie_afkorting": "BUZA"
+    },
+    "jenv|2026D68111": {
+      "datum_verwerkt": "2026-12-23T00:55:09.249564+00:00",
+      "documentdatum": "2026-12-18T00:00:00+01:00",
+      "onderwerp": "Vertrouwelijke informatie van de minister van Justitie en Veiligheid",
+      "commissie_slug": "jenv",
+      "commissie_afkorting": "J&V"
     }
   },
   "wacht_op_herhaling": {
